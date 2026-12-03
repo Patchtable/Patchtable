@@ -35,8 +35,10 @@ fn ev(off: usize, accent: bool, slide: bool, hold: usize) -> NoteEvent {
     NoteEvent { offset: off, step: Some(0), note: 60.0, velocity: 0.9, accent, slide, hold_frames: hold, ratchet: (0, 1), off: false }
 }
 
-/// Triggers hits and renders in blocks; counts the allocations in the period after warm-up
-fn run(ty: &str, var: usize, c: f32, track: bool) -> u64 {
+/// Triggers hits and renders in blocks; counts the allocations in the period after warm-up.
+/// When `single_voice` is true (used for CPU cost comparison), the pool is cleared before each trigger so
+/// non-choking long hits (e.g. crash) are not benchmarked with 8× polyphony against choking single-voice variants.
+fn run(ty: &str, var: usize, c: f32, track: bool, single_voice: bool) -> u64 {
     let pk = puck(ty, var, c);
     let mut src = voices::create(ty, 48000.0).unwrap();
     let cx = ctx();
@@ -49,7 +51,14 @@ fn run(ty: &str, var: usize, c: f32, track: bool) -> u64 {
     TRACK.with(|t| t.set(track));
     COUNT.with(|c| c.set(0));
     for k in 0..200 {
-        if k % 25 == 0 { for e in &events { src.trigger(&cx, &pk, &p, e); } }
+        if k % 25 == 0 {
+            if single_voice {
+                src.silence();
+                src.trigger(&cx, &pk, &p, &events[(k / 25) % events.len()]);
+            } else {
+                for e in &events { src.trigger(&cx, &pk, &p, e); }
+            }
+        }
         l.iter_mut().for_each(|x| *x = 0.0);
         r.iter_mut().for_each(|x| *x = 0.0);
         src.render(&cx, &pk, &p, &mut l, &mut r);
@@ -64,7 +73,7 @@ fn audio_path_does_not_allocate() {
         for v in 0..n {
             for c in [0.0f32, 1.0] {
                 if c > 0.0 && v < lv::count(ty) { continue; }
-                let allocs = run(ty, v, c, true);
+                let allocs = run(ty, v, c, true, false);
                 assert_eq!(allocs, 0, "{ty} v{v} c{c}: {allocs} Speicherzuweisungen im Audiopfad");
             }
         }
@@ -75,7 +84,7 @@ fn time_of(ty: &str, var: usize, c: f32) -> f64 {
     let mut best = f64::MAX;
     for _ in 0..5 {
         let t = Instant::now();
-        run(ty, var, c, false);
+        run(ty, var, c, false, true);
         best = best.min(t.elapsed().as_secs_f64());
     }
     best

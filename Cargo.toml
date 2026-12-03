@@ -28,3 +28,7 @@ codegen-units = 4
 codegen-units = 1
 [profile.release.package.pt-core]
 codegen-units = 1
+
+# DSP benchmarks/tests (e.g. drums_variants) need inlining so they measure real audio cost instead of debug call overhead
+[profile.test.package.pt-audio]
+opt-level = 2

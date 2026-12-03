@@ -32,7 +32,7 @@ param(
   [ValidateSet("release", "debug")][string]$AndroidKind = "release",
   [string]$Abis = "arm64-v8a,armeabi-v7a,x86_64,x86",   # Android: all four (ARM 32/64, Intel 32/64 = tablets, phones, Chromebooks, emulator)
   [int]$VersionCode = 0,                                 # Android version code (must rise with every Play upload); 0 = minutes since 2026-01-01
-  [string]$ShareDir = "",                                # exchange folder of the VMs; empty = D:\VMs\Austausch
+  [string]$ShareDir = "",                                # exchange folder of the VMs (contains "dist") or that "dist" folder itself; empty = D:\VMs\Austausch
   [switch]$Test
 )
 $ErrorActionPreference = "Stop"
@@ -158,11 +158,17 @@ function Find-ShareDir {
 }
 function Collect($platform, $hint) {
   $sd = Find-ShareDir
-  if (-not $sd -or -not (Test-Path (Join-Path $sd "dist"))) { return "SKIP: Austausch-Ordner nicht gefunden (-ShareDir angeben). $hint" }
-  $files = Get-ChildItem (Join-Path $sd "dist") -File -Filter "patchtable-$Version-$platform-*" -ErrorAction SilentlyContinue
-  if (-not $files) { return "SKIP: in $sd\dist liegt nichts für $Version. $hint" }
+  # -ShareDir may be the exchange folder (contains "dist") or the "dist" folder itself
+  $distDir = ""
+  if ($sd) {
+    if (Test-Path (Join-Path $sd "dist")) { $distDir = Join-Path $sd "dist" }
+    elseif ((Split-Path $sd -Leaf) -eq "dist" -and (Test-Path $sd)) { $distDir = $sd }
+  }
+  if (-not $distDir) { return "SKIP: Austausch-Ordner nicht gefunden (-ShareDir angeben, z. B. den Ordner, der 'dist' enthaelt). $hint" }
+  $files = Get-ChildItem $distDir -File -Filter "patchtable-$Version-$platform-*" -ErrorAction SilentlyContinue
+  if (-not $files) { return "SKIP: in $distDir liegt nichts für $Version. $hint" }
   foreach ($f in $files) { Copy-Item $f.FullName (Join-Path $Dist $f.Name) -Force }
-  return "$($files.Count) Dateien aus $sd\dist"
+  return "$($files.Count) Dateien aus $distDir"
 }
 Step "linux" { Collect "linux" "In der Ubuntu-VM:  pt-build" }
 Step "macos" { Collect "macos" "In der macOS-VM:  bash '/Volumes/VMware Shared Folders/austausch/guest-build-macos.sh'" }

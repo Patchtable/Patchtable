@@ -79,6 +79,8 @@ serverdaten*
 # Generated demo tables, sound examples (FLAC) and key figures from pt-audio/examples
 /demos/
 # Internal notes, audit reports and planning documents
+/NOTES.md
+/push.txt
 /STATUS.md
 /QA-BERICHT.md
 /RUST-PLAN.md

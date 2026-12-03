@@ -1,0 +1,25 @@
+{
+  "id": "adv-mod-1",
+  "level": "advanced",
+  "chapter": "advanced-modulation",
+  "kind": "lesson",
+  "title": {"de": "Hüllkurven: Anstieg und Abfall", "en": "Envelopes: rise and fall"},
+  "minutes": 10,
+  "intro": {"de": "Eine Hüllkurve beschreibt, wie ein Ton lauter wird und verklingt: Anstieg (Attack), Abfall (Decay), Halten (Sustain) und Ausklingen (Release). Du formst sie auf zwei Wegen: im Hüllkurven-Editor eines Pucks und mit dem ENV-Puck, der bei jedem Schlag einen Regler öffnet.", "en": "An envelope describes how a tone swells and fades: attack, decay, sustain and release. You shape it in two ways: in a puck’s envelope editor and with the ENV puck, which opens a control on every hit."},
+  "steps": [
+    {"text": {"de": "Klicke den BASS an und klappe im Inspector den Bereich „Hüllkurve“ auf. Ziehe den Attack-Punkt nach rechts, bis der Anstieg über der Mitte liegt: Der Bass setzt weicher ein.", "en": "Click the BASS and unfold the “Envelope” section in the inspector. Drag the attack point to the right until the rise is past the middle: the bass starts softer."}, "hint": {"de": "Unter „Feineinstellung“ gibt es für Attack, Decay, Sustain und Release je einen Schieber. „Anhören“ spielt eine Note mit der Kurve.", "en": "Under “Fine tuning” there is one slider each for attack, decay, sustain and release. “Listen” plays a note with the curve."}, "highlight": "envelope", "goals": [0]},
+    {"text": {"de": "Verlängere ebenso das Ausklingen (Release): Schieber über der Mitte. Der Ton hängt jetzt nach.", "en": "Lengthen the release in the same way: slider past the middle. The tone now trails off."}, "goals": [1]},
+    {"text": {"de": "Wechsle zum Reiter „Modulation“ und lege einen ENV-Puck dicht neben den FILTER rechts unten, nicht neben den Bass. Bei jedem Schlag der Quellen, die im Filter landen (hier der Bass), startet der ENV eine Hüllkurve und bewegt damit den Cutoff.", "en": "Switch to the “Modulation” tab and place an ENV puck close to the FILTER at the bottom right, not next to the bass. On every hit of the sources feeding the filter (here the bass) the ENV starts an envelope and moves the cutoff with it."}, "hint": {"de": "Ein Modulator bewegt den Hauptregler des nächsten Pucks in Reichweite. Beim Filter ist das der Cutoff.", "en": "A modulator moves the main control of the nearest puck in reach. For a filter that is the cutoff."}, "highlight": "env", "goals": [2]},
+    {"text": {"de": "Stelle am ENV den Abfall (Rand) über 65 %: Der Filter schließt langsam nach jedem Schlag.", "en": "Set the ENV’s fall (rim) above 65 %: the filter closes slowly after every hit."}, "hint": {"de": "Der Außenring ist die Tiefe, der dritte Regler im Inspector der Anstieg.", "en": "The outer ring is the depth, the third slider in the inspector is the rise."}, "goals": [3]},
+    {"text": {"de": "Starte den Takt und höre, wie Hüllkurve und ENV zusammenarbeiten.", "en": "Start the beat and hear how envelope and ENV work together."}, "highlight": "play", "goals": [4]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -120, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 200, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "filter", "x": 330, "y": 250, "a": 0.6, "b": 0.25, "c": 0.17, "level": 0.8, "mute": false, "bypass": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Der Anstieg (Attack) des Basses ist länger (über der Mitte)", "en": "The bass attack is longer (past the middle)"}, "check": {"goal": "env", "puck": "bass", "which": "a", "min": 0.5}},
+    {"text": {"de": "Das Ausklingen (Release) des Basses ist länger", "en": "The bass release is longer"}, "check": {"goal": "env", "puck": "bass", "which": "r", "min": 0.6}},
+    {"text": {"de": "Ein ENV moduliert den Filter", "en": "An ENV modulates the filter"}, "check": {"goal": "mod", "from": "env", "to": "filter"}},
+    {"text": {"de": "Der Abfall des ENV ist lang (über 65 %)", "en": "The ENV fall is long (above 65 %)"}, "check": {"goal": "param", "puck": "env", "which": "a", "min": 0.65}},
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}}
+  ],
+  "badge": {"de": "Hüllkurven-Former", "en": "Envelope shaper"}
+}

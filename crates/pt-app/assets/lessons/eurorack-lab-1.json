@@ -1,0 +1,87 @@
+{
+  "id": "eurorack-lab-1",
+  "level": "expert",
+  "chapter": "eurorack-lab",
+  "kind": "lesson",
+  "title": {"de":"Reso und Ring: Metall aus Rauschen","en":"Reso and Ring: metal from noise"},
+  "minutes": 10,
+  "intro": {"de":"Die Eurorack-Module gibt es nur in der Ansicht „Experte“. RESO macht aus Rauschen und Hi-Hats einen gestimmten Ton, RING multipliziert ein Signal mit einem Träger und erzeugt metallische Seitenbänder. Beides probierst du an einem kleinen Takt.","en":"The Eurorack modules only exist in the “Expert” view. RESO turns noise and hi-hats into a tuned tone, RING multiplies a signal with a carrier and creates metallic sidebands. You try both on a small beat."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Öffne den Reiter „Klang & Mix“ und lege einen RESO in die Nähe der Hat (links oben). Ein Effekt in Reichweite nimmt eine Quelle von selbst auf.","en":"Open the “Tone & mix” tab and place a RESO close to the Hat (top left). An effect within range picks up a source by itself."},
+      "hint": {"de":"Der gestrichelte Kreis um den ausgewählten Puck zeigt die Reichweite. Alternativ: Kabel-Modus (K) und ein Kabel von der Hat auf den RESO ziehen.","en":"The dashed circle around the selected puck shows the range. Alternatively: cable mode (K) and drag a cable from the Hat to the RESO."},
+      "highlight": "reso",
+      "goals": [1]
+    },
+    {
+      "text": {"de":"Drehe den Außenring des RESO (Abklingen) auf mindestens 60 %. Die Hat klingt jetzt wie eine angeschlagene Metallplatte. Der Rand wählt die Tonhöhe als Stufe der Tonleiter.","en":"Turn the outer ring of the RESO (Decay) to at least 60 %. The Hat now sounds like a struck metal plate. The rim picks the pitch as a step of the scale."},
+      "hint": {"de":"Beim Drehen zeigt der Puck den Wert. Der Resonator folgt Tonart und Skala des Tisches.","en":"The puck shows the value while you turn. The resonator follows the key and scale of the table."},
+      "goals": [2]
+    },
+    {
+      "text": {"de":"Lege einen RING neben den Arp (rechts oben). Er multipliziert den Arp mit einem eigenen Träger.","en":"Place a RING next to the Arp (top right). It multiplies the Arp with a carrier of its own."},
+      "highlight": "ring",
+      "goals": [3]
+    },
+    {
+      "text": {"de":"Stelle den Träger (dritter Regler im Inspector) auf Rechteck, also etwa 50 bis 70 %, und drehe den Rand (Frequenz) auf mindestens 60 %. Höher klingt es heller und schärfer.","en":"Set the carrier (third control in the inspector) to square, i.e. about 50 to 70 %, and turn the rim (Frequency) to at least 60 %. Higher sounds brighter and sharper."},
+      "hint": {"de":"Die vier Träger sind Sinus, Dreieck, Rechteck und Sägezahn, in dieser Reihenfolge von links nach rechts.","en":"The four carriers are sine, triangle, square and sawtooth, from left to right."},
+      "goals": [4,5]
+    },
+    {
+      "text": {"de":"Höre dem Ergebnis eine Weile zu und schalte die Effekte mit einem Klick auf „Bypass“ im Inspector ein und aus, um den Unterschied zu hören.","en":"Listen to the result for a while and switch the effects on and off with “Bypass” in the inspector to hear the difference."},
+      "goals": [6]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.38181818181818183,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-320,"y":190,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"hat","x":-330,"y":-170,"a":0.14,"b":0.15,"c":0.5,"level":0.8,"mute":false,"steps":"1010101010101010"},
+      {"type":"arp","x":330,"y":-160,"a":0.45,"b":0.5,"c":0.125,"level":0.8,"mute":false}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Die Hat läuft durch einen RESO","en":"The Hat runs through a RESO"},
+      "check": {"goal":"cable","from":"hat","to":"reso"}
+    },
+    {
+      "text": {"de":"RESO: Abklingen steht bei mindestens 60 %","en":"RESO: Decay is at least 60 %"},
+      "check": {"goal":"param","puck":"reso","which":"b","min":0.6}
+    },
+    {
+      "text": {"de":"Der Arp läuft durch einen RING","en":"The Arp runs through a RING"},
+      "check": {"goal":"cable","from":"arp","to":"ring"}
+    },
+    {
+      "text": {"de":"RING: Träger steht auf Rechteck (50 bis 74 %)","en":"RING: carrier is square (50 to 74 %)"},
+      "check": {"goal":"param","puck":"ring","which":"c","min":0.5,"max":0.74}
+    },
+    {
+      "text": {"de":"RING: Frequenz mindestens 60 %","en":"RING: frequency at least 60 %"},
+      "check": {"goal":"param","puck":"ring","which":"a","min":0.6}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Aus Rauschen wird Ton","en":"Noise becomes tone"}
+}

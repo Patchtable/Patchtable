@@ -1,0 +1,242 @@
+{
+  "id": "am-finale",
+  "level": "advanced",
+  "chapter": "adv-moddeep",
+  "kind": "finale",
+  "title": {
+    "de": "Dein Modulations-Tisch",
+    "en": "Your modulation table"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss lässt du einen LFO den Cutoff eines Filters bewegen und RANDOM den Arp verändern. Danach folgen drei Fragen zum Kapitel.",
+    "en": "To finish, let an LFO move the cutoff of a filter and RANDOM change the arp. Then come three questions about the chapter."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege einen LFO neben den FILTER, näher an ihm als am Bass. Wähle in „Variante“ → „Form“ eine andere Form als Sinus und stelle die Rate unter 30 %.",
+        "en": "Place an LFO next to the FILTER, closer to it than to the bass. In “Variant” → “Shape” pick a shape other than sine and set the rate below 30 %."
+      },
+      "goals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege RANDOM dicht neben den Arp, näher an ihm als an allen anderen Pucks. Stelle die Glätte auf mindestens 50 %.",
+        "en": "Place RANDOM right next to the arp, closer to it than to any other puck. Set the smoothness to at least 50 %."
+      },
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt und höre beide Bewegungen.",
+        "en": "Start the beat and hear both movements."
+      },
+      "highlight": "play",
+      "goals": [
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": 0,
+        "y": 330,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -330,
+        "y": 140,
+        "a": 0.4,
+        "b": 0.45,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "filter",
+        "x": -330,
+        "y": -20,
+        "a": 0.5,
+        "b": 0.3,
+        "c": 0.17,
+        "level": 0.8,
+        "mute": false,
+        "bypass": false
+      },
+      {
+        "type": "arp",
+        "x": 300,
+        "y": 140,
+        "a": 0.3,
+        "b": 0.55,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Ein LFO bewegt den Filter",
+        "en": "An LFO moves the filter"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "lfo",
+        "to": "filter"
+      }
+    },
+    {
+      "text": {
+        "de": "Der LFO hat eine andere Form als Sinus",
+        "en": "The LFO uses a shape other than sine"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "lfo",
+        "key": "shape",
+        "min": 1,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Die Rate des LFO steht unter 30 %",
+        "en": "The LFO rate is below 30 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "lfo",
+        "which": "a",
+        "max": 0.3
+      }
+    },
+    {
+      "text": {
+        "de": "RANDOM bewegt den Arp",
+        "en": "RANDOM moves the arp"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "random",
+        "to": "arp"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Glätte von RANDOM steht auf mindestens 50 %",
+        "en": "The RANDOM smoothness is at least 50 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "random",
+        "which": "c",
+        "min": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Was ändert die Form eines LFO?",
+        "en": "What does the shape of an LFO change?"
+      },
+      "options": [
+        {
+          "de": "Die Tonart des Tisches",
+          "en": "The key of the table"
+        },
+        {
+          "de": "Wie der Wert verläuft: sanft, schlagartig oder in Stufen",
+          "en": "How the value moves: softly, abruptly or in steps"
+        },
+        {
+          "de": "Wie viele Pucks er bewegt",
+          "en": "How many pucks it moves"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Wann startet ein ENV seine Hüllkurve?",
+        "en": "When does an ENV start its envelope?"
+      },
+      "options": [
+        {
+          "de": "Bei jedem Schlag der Quellen im Ziel",
+          "en": "On every hit of the sources in its target"
+        },
+        {
+          "de": "Nur einmal beim Start des Tisches",
+          "en": "Only once when the table starts"
+        },
+        {
+          "de": "Nur wenn du den Puck anklickst",
+          "en": "Only when you click the puck"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Was bewirkt die Glätte bei RANDOM?",
+        "en": "What does smoothness do on RANDOM?"
+      },
+      "options": [
+        {
+          "de": "Sie macht das Echo länger",
+          "en": "It makes the echo longer"
+        },
+        {
+          "de": "Sie senkt das Tempo",
+          "en": "It lowers the tempo"
+        },
+        {
+          "de": "Die Werte gleiten ineinander statt zu springen",
+          "en": "The values glide into each other instead of jumping"
+        }
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {
+    "de": "Modulations-Meister",
+    "en": "Modulation master"
+  }
+}

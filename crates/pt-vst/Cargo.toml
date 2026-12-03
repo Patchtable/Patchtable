@@ -1,0 +1,33 @@
+[package]
+name = "pt-vst"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false # never on crates.io; makes path dependencies without a version acceptable for cargo-deny
+
+[features]
+default = []
+# Editor window of the plugin (platform dependent, see src/editor.rs). Only type-checked in the Linux sandbox.
+editor = []
+
+[dependencies]
+pt-core = { path = "../pt-core" }
+pt-audio = { path = "../pt-audio" }
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+log.workspace = true
+base64.workspace = true
+vst3 = "0.3"
+libloading = "0.8"
+parking_lot = "0.12"
+crossbeam-channel = "0.5"
+
+[[bin]]
+name = "pt-vst-scan"
+path = "src/bin/pt-vst-scan.rs"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+core-foundation = "0.10"
+
+[dev-dependencies]

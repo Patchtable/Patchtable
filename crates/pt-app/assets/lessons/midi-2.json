@@ -1,0 +1,144 @@
+{
+ "id": "midi-2",
+ "level": "advanced",
+ "chapter": "adv-midi",
+ "kind": "lesson",
+ "title": {
+  "de": "Noten aufnehmen: Live und Schritt für Schritt",
+  "en": "Recording notes: live and step by step"
+ },
+ "minutes": 8,
+ "intro": {
+  "de": "Diese Lektion ist optional: MIDI-Geräte hat nicht jeder. Alle Ziele lassen sich auch ohne Controller mit dem Computer-Klavier erreichen. Du spielst Noten auf den Step-Ring des Basses, erst Schritt für Schritt bei stehendem Takt, dann live zum laufenden Beat.",
+  "en": "This lesson is optional: not everybody has MIDI devices. All goals can also be reached without a controller, using the computer piano. You play notes onto the step ring of the bass, first step by step with the beat stopped, then live to the running beat."
+ },
+ "steps": [
+  {
+   "text": {
+    "de": "Öffne den Reiter „MIDI“ und klicke den BASS an. Sein Step-Ring ist leer; dorthin landen die Noten, die du aufnimmst.",
+    "en": "Open the “MIDI” tab and click the BASS. Its step ring is empty; the notes you record land there."
+   },
+   "highlight": "bass",
+   "goals": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": {
+    "de": "Starte „Noten aufnehmen“ (Reiter MIDI, Tisch-Menü oder Befehlspalette), solange der Takt steht. Das ist die Schritt-Eingabe: Jede gespielte Note füllt den nächsten Schritt. Spiele mindestens vier Töne mit dem Computer-Klavier.",
+    "en": "Start “Record notes” (MIDI tab, table menu or command palette) while the beat is stopped. This is step entry: each note you play fills the next step. Play at least four notes with the computer piano."
+   },
+   "hint": {
+    "de": "Pfeil rechts macht eine Pause, Pfeil links geht einen Schritt zurück, Esc beendet die Eingabe. Der nächste Schritt steht in der Seitenleiste.",
+    "en": "Right arrow makes a rest, left arrow goes one step back, Esc ends the entry. The next step is shown in the sidebar."
+   },
+   "goals": [
+    2
+   ]
+  },
+  {
+   "text": {
+    "de": "Beende die Eingabe mit Esc, starte den Takt und höre dein Muster. Die ganze Aufnahme ist ein einziger Verlaufsschritt: Ein Rückgängig nimmt alles zurück.",
+    "en": "End the entry with Esc, start the beat and listen to your pattern. The whole recording is a single history step: one Undo takes everything back."
+   },
+   "highlight": "play",
+   "goals": [
+    3,
+    4
+   ]
+  },
+  {
+   "text": {
+    "de": "Live aufnehmen: Bei laufendem Takt landen gespielte Töne auf dem Schritt, der gerade klingt. „Muster zuerst leeren“ räumt vorher auf. Schlagzeug-Pucks nehmen Anschläge als gesetzte Schritte auf, ein Akzent entsteht ab Anschlagstärke 100.",
+    "en": "Recording live: with the beat running, played notes land on the step that is sounding. “Clear pattern first” tidies up beforehand. Drum pucks record hits as set steps, an accent appears from velocity 100."
+   },
+   "hint": {
+    "de": "Probiere es auf dem laufenden Beat ruhig ein paarmal aus; Rückgängig ist da.",
+    "en": "Feel free to try it a few times on the running beat; Undo is there."
+   },
+   "goals": []
+  }
+ ],
+ "start": {
+  "v": 4,
+  "key": 9,
+  "scale": "minor",
+  "prog": "off",
+  "master": {
+   "a": 0.4,
+   "b": 0.8,
+   "c": 0
+  },
+  "pucks": [
+   {
+    "type": "kick",
+    "x": -380,
+    "y": 200,
+    "steps": "1000100010001000"
+   },
+   {
+    "type": "bass",
+    "x": -380,
+    "y": -200,
+    "steps": "0000000000000000"
+   }
+  ]
+ },
+ "goals": [
+  {
+   "text": {
+    "de": "Der Reiter MIDI ist offen",
+    "en": "The MIDI tab is open"
+   },
+   "check": {
+    "goal": "event",
+    "name": "tab_midi"
+   }
+  },
+  {
+   "text": {
+    "de": "Der BASS ist angewählt",
+    "en": "The BASS is selected"
+   },
+   "check": {
+    "goal": "selected",
+    "type": "bass"
+   }
+  },
+  {
+   "text": {
+    "de": "Der BASS hat mindestens vier belegte Schritte",
+    "en": "The BASS has at least four filled steps"
+   },
+   "check": {
+    "goal": "steps_count",
+    "puck": "bass",
+    "min": 4
+   }
+  },
+  {
+   "text": {
+    "de": "Der Takt läuft",
+    "en": "The beat is running"
+   },
+   "check": {
+    "goal": "playing"
+   }
+  },
+  {
+   "text": {
+    "de": "Es klingt",
+    "en": "It sounds"
+   },
+   "check": {
+    "goal": "heard",
+    "min_db": -25
+   }
+  }
+ ],
+ "badge": {
+  "de": "Notenschreiber",
+  "en": "Note recorder"
+ }
+}

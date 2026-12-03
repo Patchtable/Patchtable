@@ -1,0 +1,235 @@
+{
+  "id": "am-env-random",
+  "level": "advanced",
+  "chapter": "adv-moddeep",
+  "kind": "lesson",
+  "title": {
+    "de": "Env und Random im Detail",
+    "en": "Env and random in detail"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zwei Modulatoren, zwei Charaktere: Der ENV öffnet bei jedem Schlag der Quellen im Ziel und fällt dann ab. RANDOM würfelt in festen Abständen einen neuen Wert. Du stellst alle drei Regler beider Pucks ein.",
+    "en": "Two modulators, two characters: the ENV opens on every hit of the sources in its target and then falls. RANDOM rolls a new value at fixed intervals. You set all three controls of both pucks."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Der ENV neben dem Filter öffnet bei jedem Bass-Schlag den Cutoff. RANDOM neben dem Arp bewegt dessen Pegel. Starte den Takt und höre beide.",
+        "en": "The ENV next to the filter opens the cutoff on every bass hit. RANDOM next to the arp moves its level. Start the beat and hear both."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des ENV heißt „Abfall“: wie lange es dauert, bis er nach dem Schlag wieder zurückfällt. Drehe ihn auf mindestens 75 %.",
+        "en": "The rim of the ENV is called “Fall”: how long it takes to drop back after the hit. Turn it to at least 75 %."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler „Anstieg“ (Inspector, Reiter „Klang“) bestimmt, wie lange er zum Öffnen braucht. Drehe ihn auf mindestens 50 %: Der Cutoff öffnet sich träge.",
+        "en": "The third control “Rise” (inspector, “Sound” tab) sets how long it takes to open. Turn it to at least 50 %: the cutoff opens sluggishly."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Tiefe“. Die Mitte ist null, rechts wirkt der ENV positiv. Drehe ihn unter 30 %: Die Wirkung kehrt sich um, der Cutoff geht bei jedem Schlag nach unten statt nach oben.",
+        "en": "The outer ring is called “Depth”. The middle is zero, to the right the ENV acts positively. Turn it below 30 %: the effect reverses, the cutoff goes down on every hit instead of up."
+      },
+      "hint": {
+        "de": "Wo die Mitte liegt, siehst du an der Anzeige neben dem Regler im Inspector.",
+        "en": "You can see where the middle is on the readout next to the control in the inspector."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Nun zu RANDOM. Der Rand heißt „Rate“: Er rastet auf feste Notenwerte zwischen 1/16 und zwei Takten und bestimmt, wie oft ein neuer Zufallswert kommt. Stelle ihn über 70 %. Der Außenring „Tiefe“: wie weit der Wert ausschlägt. Mindestens 70 %.",
+        "en": "Now RANDOM. The rim is called “Rate”: it snaps to fixed note values between 1/16 and two bars and sets how often a new random value arrives. Set it above 70 %. The outer ring “Depth”: how far the value swings. At least 70 %."
+      },
+      "goals": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler „Glätte“ (Inspector) macht aus den Sprüngen Übergänge: Bei 0 springt der Wert, weiter oben gleitet er. Stelle ihn auf mindestens 70 %. Zielt RANDOM auf die Tonhöhe (ab Experte), kann er sie auf eine Skala einrasten lassen: der Quantisierer.",
+        "en": "The third control “Smoothness” (inspector) turns the jumps into glides: at 0 the value jumps, higher up it glides. Set it to at least 70 %. If RANDOM targets pitch (from Expert), it can snap the pitch to a scale: the quantiser."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": 0,
+        "y": 330,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -330,
+        "y": 140,
+        "a": 0.4,
+        "b": 0.45,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "filter",
+        "x": -330,
+        "y": -20,
+        "a": 0.5,
+        "b": 0.3,
+        "c": 0.17,
+        "level": 0.8,
+        "mute": false,
+        "bypass": false
+      },
+      {
+        "type": "env",
+        "x": -190,
+        "y": -120,
+        "a": 0.45,
+        "b": 0.8,
+        "c": 0
+      },
+      {
+        "type": "arp",
+        "x": 300,
+        "y": 140,
+        "a": 0.3,
+        "b": 0.55,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "random",
+        "x": 340,
+        "y": -20,
+        "a": 0.3,
+        "b": 0.5,
+        "c": 0
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Abfall des ENV steht auf mindestens 75 %",
+        "en": "The ENV fall is at least 75 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "env",
+        "which": "a",
+        "min": 0.75
+      }
+    },
+    {
+      "text": {
+        "de": "Der Anstieg des ENV steht auf mindestens 50 %",
+        "en": "The ENV rise is at least 50 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "env",
+        "which": "c",
+        "min": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "Die Tiefe des ENV steht unter 30 % (umgekehrt)",
+        "en": "The ENV depth is below 30 % (reversed)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "env",
+        "which": "b",
+        "max": 0.3
+      }
+    },
+    {
+      "text": {
+        "de": "Die Rate von RANDOM steht über 70 %",
+        "en": "The RANDOM rate is above 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "random",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Die Tiefe von RANDOM steht auf mindestens 70 %",
+        "en": "The RANDOM depth is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "random",
+        "which": "b",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Die Glätte von RANDOM steht auf mindestens 70 %",
+        "en": "The RANDOM smoothness is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "random",
+        "which": "c",
+        "min": 0.7
+      }
+    }
+  ],
+  "badge": {
+    "de": "Zufall und Hüllkurve",
+    "en": "Chance and envelope"
+  }
+}

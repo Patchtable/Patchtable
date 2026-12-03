@@ -1,0 +1,185 @@
+{
+  "id": "pf-filter",
+  "level": "beginner",
+  "chapter": "pucks-fx",
+  "kind": "lesson",
+  "title": {
+    "de": "Filter: Cutoff, Resonanz, Typ",
+    "en": "Filter: cutoff, resonance, type"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Ein Filter lässt manche Töne durch und nimmt andere weg. Er hat drei Regler: Cutoff, Resonanz und Typ. Außerdem siehst du, wie ein Effekt durch Nähe zu seiner Quelle findet.",
+    "en": "A filter lets some tones through and removes others. It has three controls: cutoff, resonance and type. You also see how an effect finds its source just by being close."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Auf dem Tisch liegen Kick, Bass und ein FILTER. Der Filter liegt noch weit weg vom Bass, der Bass läuft darum direkt zum Master. Starte den Takt.",
+        "en": "On the table are a Kick, a Bass and a FILTER. The filter is still far from the bass, so the bass goes straight to the master. Start the beat."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle den Bass an: Ein gestrichelter Kreis zeigt seine Reichweite. Schiebe den Filter in diesen Kreis. Jetzt läuft der Bass durch den Filter, ganz ohne Kabel.",
+        "en": "Select the Bass: a dashed circle shows its range. Move the filter into that circle. Now the bass runs through the filter, without any cable."
+      },
+      "hint": {
+        "de": "Eine Quelle schickt ihr Signal an den nächsten Effekt in Reichweite. Ziehst du den Filter wieder weg, läuft der Bass direkt zum Master.",
+        "en": "A source sends its signal to the nearest effect in range. If you move the filter away again, the bass goes straight to the master."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des Filters heißt „Cutoff“. Er legt fest, ab wo der Filter Töne wegnimmt. Drehe ihn unter 25 %: Der Bass klingt dumpf, denn der Tiefpass nimmt die Höhen weg.",
+        "en": "The rim of the filter is called “Cutoff”. It sets where the filter starts removing tones. Turn it below 25 %: the bass sounds dull, because the low-pass removes the highs."
+      },
+      "hint": {
+        "de": "Das Mausrad über dem Puck geht auch. Nach rechts öffnet sich der Klang wieder.",
+        "en": "The mouse wheel over the puck works too. Turning right opens the sound again."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Resonanz“. Er betont die Töne rund um den Cutoff. Drehe ihn auf mindestens 80 % und bewege dann den Cutoff: Der betonte Bereich wandert mit.",
+        "en": "The outer ring is called “Resonance”. It emphasises the tones around the cutoff. Turn it to at least 80 % and then move the cutoff: the emphasised area travels with it."
+      },
+      "hint": {
+        "de": "Wird es dir zu schrill, nimm die Resonanz wieder etwas zurück.",
+        "en": "If it gets too shrill, turn the resonance back a little."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler heißt „Typ“. Du findest ihn im Inspector (rechte Seitenleiste, Reiter „Puck“ → „Klang“) als Auswahlfeld mit sechs Typen. Probiere sie durch und lass am Ende einen Leiter-Typ stehen.",
+        "en": "The third control is called “Type”. You find it in the inspector (right sidebar, “Puck” tab → “Sound”) as a selection box with six types. Try them and leave a ladder type selected at the end."
+      },
+      "hint": {
+        "de": "Zwei Bauarten, SVF und Leiter (nach dem Moog-Filter), je als Tiefpass (lässt Tiefen durch), Hochpass (lässt Höhen durch) und Bandpass (lässt nur ein Band durch). Beim Hochpass nimmt der Cutoff die Tiefen weg.",
+        "en": "Two designs, SVF and ladder (modelled on the Moog filter), each as low-pass (lets lows through), high-pass (lets highs through) and band-pass (lets only a band through). With the high-pass the cutoff removes the lows."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Zum Vergleichen gibt es „Bypass“ in der Kopfzeile des Inspectors: Dann läuft der Bass am Filter vorbei. Schalte ihn ein und wieder aus und höre, was der Filter bewirkt.",
+        "en": "For comparing there is “Bypass” in the inspector header: the bass then runs past the filter. Switch it on and off again and hear what the filter does."
+      },
+      "goals": []
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": 0,
+        "y": 320,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -330,
+        "y": 110
+      },
+      {
+        "type": "filter",
+        "x": 330,
+        "y": -120,
+        "a": 0.6,
+        "b": 0.25,
+        "c": 0.17
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Bass läuft durch den Filter",
+        "en": "The bass runs through the filter"
+      },
+      "check": {
+        "goal": "cable",
+        "from": "bass",
+        "to": "filter"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Cutoff des Filters steht unter 25 %",
+        "en": "The filter cutoff is below 25 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "filter",
+        "which": "a",
+        "max": 0.25
+      }
+    },
+    {
+      "text": {
+        "de": "Die Resonanz des Filters steht auf mindestens 80 %",
+        "en": "The filter resonance is at least 80 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "filter",
+        "which": "b",
+        "min": 0.8
+      }
+    },
+    {
+      "text": {
+        "de": "Der Filter hat einen Leiter-Typ",
+        "en": "The filter uses a ladder type"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "filter",
+        "which": "c",
+        "min": 0.5
+      }
+    }
+  ],
+  "badge": {
+    "de": "Filter-Kenner",
+    "en": "Filter fan"
+  }
+}

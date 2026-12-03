@@ -1,0 +1,157 @@
+{
+ "id": "midi-3",
+ "level": "advanced",
+ "chapter": "adv-midi",
+ "kind": "lesson",
+ "title": {
+  "de": "Regler, Takt und Szenen per MIDI",
+  "en": "Controls, clock and scenes via MIDI"
+ },
+ "minutes": 8,
+ "intro": {
+  "de": "Diese Lektion ist optional: MIDI-Geräte hat nicht jeder. Alle Ziele lassen sich auch ohne Controller mit dem Computer-Klavier erreichen. Hier geht es um die Zuweisungen: Regler lernen, Folge-Regler, MIDI-Takt, Programmwechsel für Szenen. Ohne Controller liest du die Schritte nach und erledigst die Ziele am Tisch.",
+  "en": "This lesson is optional: not everybody has MIDI devices. All goals can also be reached without a controller, using the computer piano. This is about assignments: learning controls, follow controls, MIDI clock, program change for scenes. Without a controller you read through the steps and complete the goals on the table."
+ },
+ "steps": [
+  {
+   "text": {
+    "de": "Öffne den Reiter „MIDI“ und suche den Bereich „Regler-Zuweisungen“. Wähle Puck, Regler (Hauptregler, Zweiter, Dritter oder Pegel), Kanal und CC und drücke „Zuweisen“. Oder drücke „Lernen“ und drehe am Controller: Er wird erkannt. Mit ✕ entfernst du eine Zuweisung. Die Zuordnungen werden mit dem Tisch gespeichert.",
+    "en": "Open the “MIDI” tab and find “Control assignments”. Pick puck, control (main, second, third or level), channel and CC and press “Assign”. Or press “Learn” and turn a knob on your controller: it is recognised. ✕ removes an assignment. The assignments are saved with the table."
+   },
+   "goals": [
+    0
+   ]
+  },
+  {
+   "text": {
+    "de": "Daneben gibt es den „Folge-Regler“: Ein CC dreht immer den Puck, den du gerade angewählt hast (Hauptregler, Zweiter, Dritter oder Pegel). Jedes CC kannst du einzeln ein- oder ausschalten. Aftertouch und CC 74 steuern den TOUCH-Modulator.",
+    "en": "There is also the “follow control”: one CC always turns the puck you have selected (main, second, third or level). You can switch each CC on or off separately. Aftertouch and CC 74 steer the TOUCH modulator."
+   },
+   "goals": []
+  },
+  {
+   "text": {
+    "de": "Takt und Szenen: „MIDI-Takt folgen“ lässt den Tisch einer externen Uhr folgen, „MIDI-Takt senden“ gibt seine Uhr aus. Mit „Programmwechsel ruft Szenen ab“ schalten die Programme 0 bis 7 die Szenen 1 bis 8 um. ",
+    "en": "Clock and scenes: “Follow MIDI clock” lets the table follow an external clock, “Send MIDI clock” outputs its own. With “Program change recalls scenes”, programs 0 to 7 switch scenes 1 to 8."
+   },
+   "goals": []
+  },
+  {
+   "text": {
+    "de": "Probiere Szenen aus: Speichere die erste, ändere etwas (zum Beispiel den Bass) und speichere eine zweite. Wechsle danach zwischen beiden.",
+    "en": "Try scenes: store the first, change something (for example the bass) and store a second. Then switch between the two."
+   },
+   "hint": {
+    "de": "Szenen findest du im Reiter „Szenen“ der Seitenleiste.",
+    "en": "You find scenes in the “Scenes” tab of the sidebar."
+   },
+   "goals": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": {
+    "de": "Zum Schluss noch „Tonart per Taste“ (Einstellungen → MIDI): Tasten unter einer wählbaren Note (oder alle Noten eines Kanals) wechseln die Tonart des Tisches, statt Töne zu spielen, auf Wunsch erst am nächsten Taktanfang. Starte den Takt.",
+    "en": "Finally “Key by note” (Settings → MIDI): notes below a chosen note (or all notes of a channel) change the table’s key instead of playing, if you like only at the next bar. Start the beat."
+   },
+   "highlight": "play",
+   "goals": [
+    3
+   ]
+  }
+ ],
+ "start": {
+  "v": 4,
+  "key": 9,
+  "scale": "minor",
+  "prog": "off",
+  "master": {
+   "a": 0.4,
+   "b": 0.8,
+   "c": 0
+  },
+  "pucks": [
+   {
+    "type": "kick",
+    "x": -380,
+    "y": 200,
+    "steps": "1000100010001000"
+   },
+   {
+    "type": "bass",
+    "x": -380,
+    "y": -200,
+    "steps": "1010101110101010",
+    "notes": [
+     0,
+     null,
+     0,
+     null,
+     3,
+     null,
+     0,
+     5,
+     3,
+     null,
+     0,
+     null,
+     7,
+     null,
+     5,
+     null
+    ]
+   },
+   {
+    "type": "arp",
+    "x": 380,
+    "y": -200
+   }
+  ]
+ },
+ "goals": [
+  {
+   "text": {
+    "de": "Der Reiter MIDI ist offen",
+    "en": "The MIDI tab is open"
+   },
+   "check": {
+    "goal": "event",
+    "name": "tab_midi"
+   }
+  },
+  {
+   "text": {
+    "de": "Eine Szene ist gespeichert",
+    "en": "A scene is stored"
+   },
+   "check": {
+    "goal": "event",
+    "name": "scene_store"
+   }
+  },
+  {
+   "text": {
+    "de": "Du hast zwischen Szenen gewechselt",
+    "en": "You switched between scenes"
+   },
+   "check": {
+    "goal": "event",
+    "name": "scene_switch"
+   }
+  },
+  {
+   "text": {
+    "de": "Der Takt läuft",
+    "en": "The beat is running"
+   },
+   "check": {
+    "goal": "playing"
+   }
+  }
+ ],
+ "badge": {
+  "de": "Regler-Lerner",
+  "en": "Control learner"
+ }
+}

@@ -1,0 +1,212 @@
+{
+  "id": "ad-perc-noise",
+  "level": "advanced",
+  "chapter": "adv-drums",
+  "kind": "lesson",
+  "title": {
+    "de": "Perc und Noise im Detail",
+    "en": "Perc and noise in detail"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "PERC spielt Percussion-Instrumente (16 Varianten), NOISE rhythmisches Rauschen (14 Varianten). Bei beiden stellst du Schläge am Rand ein, den Klang am Außenring und wählst das Instrument bzw. die Variante im Inspector. Du startest mit einer Kick, einer Perc und einer Noise.",
+    "en": "PERC plays percussion instruments (16 variants), NOISE plays rhythmic noise (14 variants). On both you set the hits on the rim and the sound on the outer ring, and pick the instrument or variant in the inspector. You start with a kick, a perc and a noise."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt. Die PERC spielt zuerst eine Tom. Der Rand „Schläge“ legt fest, wie viele Schritte spielen, der Außenring „Stimmung“, wie hoch das Instrument klingt. Stelle Schläge auf mindestens 60 % und Stimmung auf mindestens 70 %.",
+        "en": "Start the beat. The PERC starts with a tom. The rim “Hits” sets how many steps play, the outer ring “Tuning” how high the instrument sounds. Set hits to at least 60 % and tuning to at least 70 %."
+      },
+      "hint": {
+        "de": "Mit S (Solo) hörst du nur den gewählten Puck.",
+        "en": "S (solo) plays only the selected puck."
+      },
+      "highlight": "perc",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler „Instrument“ ist das Auswahlfeld „Klangvariante“ im Reiter „Klang“, mit 16 Einträgen. Wähle „Triangle“: ein heller Ring. Sein Charakter-Regler „Dämpfung“: 0 klingt lang, 100 % kurz und abgedämpft. Stelle ihn auf mindestens 70 %.",
+        "en": "The third control “Instrument” is the “Sound variant” box in the “Tone” tab, with 16 entries. Pick “Triangle”: a bright ring. Its character control “Damping”: 0 rings long, 100 % short and muted. Set it to at least 70 %."
+      },
+      "hint": {
+        "de": "Die ersten neun: Tom · Rimshot · Cowbell · Offenes Hat · Clave · Conga · Bongo · Tamburin · Woodblock. Neu: Agogo (Länge) · Triangle (Dämpfung) · Guiro (Rillendichte) · Taiko (Schlägelhärte) · Timbales (Ringanteil) · Fingerschnipser (Körper) · Wassertropfen (Gleittiefe).",
+        "en": "The first nine: Tom · Rimshot · Cowbell · Open hat · Clave · Conga · Bongo · Tambourine · Woodblock. New: Agogo (Length) · Triangle (Damping) · Guiro (Groove density) · Taiko (Mallet hardness) · Timbales (Ring amount) · Finger snap (Body) · Water drop (Glide depth)."
+      },
+      "goals": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Die NOISE spielt Rausch-Schläge. Rand „Schläge“: wie viele. Außenring „Klang“: je kleiner, desto dunkler das Rauschen. Stelle Schläge auf mindestens 60 % und Klang auf höchstens 30 %.",
+        "en": "The NOISE plays noise hits. Rim “Hits”: how many. Outer ring “Tone”: the lower, the darker the noise. Set hits to at least 60 % and tone to 30 % or less."
+      },
+      "hint": {
+        "de": "Noise startet mit „Bandpass (klassisch)“. Dunkles Rauschen eignet sich als Wind, helles als Becken.",
+        "en": "Noise starts with “Bandpass (classic)”. Dark noise works as wind, bright noise as a cymbal."
+      },
+      "highlight": "noise",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Noise hat als dritten Regler ebenfalls das Auswahlfeld „Klangvariante“, mit 14 Einträgen. Wähle „Crash“: ein beckenartiger Rauschstoß mit langem Ausklang. Sein Charakter-Regler heißt „Helligkeit“: ziehe ihn auf mindestens 70 %.",
+        "en": "Noise also has the “Sound variant” box as its third control, with 14 entries. Pick “Crash”: a cymbal-like noise burst with a long fade. Its character control is called “Brightness”: pull it to at least 70 %."
+      },
+      "hint": {
+        "de": "Die ersten neun: Weiß · Bandpass (klassisch) · Rosa · Braun · Sweep auf · Sweep ab · Riser · Vinyl-Knistern · Wind. Neu: Crash (Helligkeit) · Zap (Sweep-Tiefe) · Rumble (Verzerrung) · Dampf (Pulsieren) · Radio-Statik (Dichte).",
+        "en": "The first nine: White · Bandpass (classic) · Pink · Brown · Sweep up · Sweep down · Riser · Vinyl crackle · Wind. New: Crash (Brightness) · Zap (Sweep depth) · Rumble (Distortion) · Steam (Pulsing) · Radio static (Density)."
+      },
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -220,
+        "y": 140,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "perc",
+        "x": 190,
+        "y": 150,
+        "steps": null
+      },
+      {
+        "type": "noise",
+        "x": -120,
+        "y": -190,
+        "steps": null
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Perc hat viele Schläge (mind. 60 %) und ist hoch gestimmt (mind. 70 %)",
+        "en": "The perc has many hits (at least 60 %) and is tuned high (at least 70 %)"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "perc",
+            "which": "a",
+            "min": 0.6
+          },
+          {
+            "goal": "param",
+            "puck": "perc",
+            "which": "b",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Die Perc nutzt „Triangle“",
+        "en": "The perc uses “Triangle”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "perc",
+        "index": 10
+      }
+    },
+    {
+      "text": {
+        "de": "Die Dämpfung der Perc steht bei mindestens 70 %",
+        "en": "The perc’s damping is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "perc",
+        "which": "c",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Die Noise hat viele Schläge (mind. 60 %) und klingt dunkel (höchstens 30 %)",
+        "en": "The noise has many hits (at least 60 %) and sounds dark (30 % or less)"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "noise",
+            "which": "a",
+            "min": 0.6
+          },
+          {
+            "goal": "param",
+            "puck": "noise",
+            "which": "b",
+            "max": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Die Noise nutzt „Crash“",
+        "en": "The noise uses “Crash”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "noise",
+        "index": 9
+      }
+    },
+    {
+      "text": {
+        "de": "Die Helligkeit der Noise steht bei mindestens 70 %",
+        "en": "The noise’s brightness is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "noise",
+        "which": "c",
+        "min": 0.7
+      }
+    }
+  ],
+  "badge": {
+    "de": "Rausch-Meister",
+    "en": "Noise master"
+  }
+}

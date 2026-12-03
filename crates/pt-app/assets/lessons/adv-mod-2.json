@@ -1,0 +1,25 @@
+{
+  "id": "adv-mod-2",
+  "level": "advanced",
+  "chapter": "advanced-modulation",
+  "kind": "lesson",
+  "title": {"de": "LFO und Zufall", "en": "LFO and random"},
+  "minutes": 10,
+  "intro": {"de": "Modulatoren bewegen Regler von selbst. Der LFO schwingt gleichmäßig auf und ab, Random würfelt immer neue Werte. Beide bewegen den Hauptregler des Pucks, der ihnen am nächsten liegt; bei einem Filter ist das der Cutoff.", "en": "Modulators move controls on their own. The LFO swings evenly up and down, Random rolls new values again and again. Both move the main control of the puck nearest to them; for a filter that is the cutoff."},
+  "steps": [
+    {"text": {"de": "Lege einen LFO (Reiter „Modulation“) dicht neben den unteren FILTER, der am Bass hängt. Der Cutoff schwankt jetzt gleichmäßig.", "en": "Place an LFO (tab “Modulation”) close to the lower FILTER, which sits on the bass. The cutoff now swings evenly."}, "hint": {"de": "Hörbar wird es, wenn die Quelle hinter dem Filter spielt. Schalte zum Hören die anderen Pucks mit M stumm.", "en": "You hear it when the source behind the filter plays. Mute the other pucks with M to listen."}, "highlight": "lfo", "goals": [0]},
+    {"text": {"de": "Verlangsame ihn: Rate (Rand) unter 25 %. Daraus wird ein langer Sweep.", "en": "Slow it down: rate (rim) below 25 %. That makes a long sweep."}, "goals": [1]},
+    {"text": {"de": "Lege einen RANDOM neben den oberen FILTER, der am Arp hängt. Random wählt in einem Raster immer neue Werte (Sample & Hold), also wilde Sprünge statt sanfter Wellen.", "en": "Place a RANDOM next to the upper FILTER, which sits on the arp. Random picks new values on a grid (sample & hold): wild jumps instead of smooth waves."}, "highlight": "random", "goals": [2]},
+    {"text": {"de": "Mache die Übergänge sanft: Glätte (dritter Regler im Inspector) über 70 %. Dann gleitet der Wert, statt zu springen.", "en": "Make the transitions soft: smoothness (third slider in the inspector) above 70 %. The value then glides instead of jumping."}, "goals": [3]},
+    {"text": {"de": "Starte den Takt und höre den Unterschied zwischen LFO und Random.", "en": "Start the beat and hear the difference between LFO and Random."}, "highlight": "play", "goals": [4]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 200, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "filter", "x": 330, "y": 250, "a": 0.6, "b": 0.25, "c": 0.17, "level": 0.8, "mute": false, "bypass": false, "steps": null}, {"type": "arp", "x": 160, "y": -180, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "filter", "x": 330, "y": -260, "a": 0.6, "b": 0.25, "c": 0.17, "level": 0.8, "mute": false, "bypass": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Ein LFO moduliert einen Filter", "en": "An LFO modulates a filter"}, "check": {"goal": "mod", "from": "lfo", "to": "filter"}},
+    {"text": {"de": "Der LFO ist langsam (Rate unter 25 %)", "en": "The LFO is slow (rate below 25 %)"}, "check": {"goal": "param", "puck": "lfo", "which": "a", "max": 0.25}},
+    {"text": {"de": "Ein RANDOM moduliert einen Filter", "en": "A RANDOM modulates a filter"}, "check": {"goal": "mod", "from": "random", "to": "filter"}},
+    {"text": {"de": "Das RANDOM ist geglättet (über 70 %)", "en": "The RANDOM is smoothed (above 70 %)"}, "check": {"goal": "param", "puck": "random", "which": "c", "min": 0.7}},
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}}
+  ],
+  "badge": {"de": "Wellenreiter", "en": "Wave rider"}
+}

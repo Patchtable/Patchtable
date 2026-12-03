@@ -1,0 +1,286 @@
+{
+  "id": "xm-finale",
+  "level": "expert",
+  "chapter": "ex-moddeep",
+  "kind": "finale",
+  "title": {
+    "de": "Dein Modulations-Tisch",
+    "en": "Your modulation table"
+  },
+  "minutes": 12,
+  "intro": {
+    "de": "Zum Abschluss verteilst du drei Modulatoren auf einem kleinen Tisch: STEP CV und FOLLOW am Filter, GATE an der Hat. Jeder bekommt seinen eigenen Ziel-Regler und seine eigenen Einstellungen. Danach folgen drei Fragen.",
+    "en": "To finish, you distribute three modulators on a small table: STEP CV and FOLLOW on the filter, GATE on the Hat. Each gets its own target control and its own settings. Then come three questions."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Play“.",
+        "en": "Start the beat with “Play”."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege STEP CV (Reiter „Modulation“) neben den Filter links und wähle im Inspector unter „Eigenschaften“ als „Ziel-Regler“ die Resonanz. Stelle das Gleiten (Außenring) auf mindestens 40 %.",
+        "en": "Place STEP CV (“Modulation” tab) next to the filter on the left and pick resonance as “Target control” under “Properties” in the inspector. Set the glide (outer ring) to at least 40 %."
+      },
+      "hint": {
+        "de": "Ein Modulator wirkt auf den nächsten Puck in Reichweite. Lege ihn deshalb näher an den Filter als an den Bass.",
+        "en": "A modulator acts on the nearest puck in range. So place it closer to the filter than to the Bass."
+      },
+      "goals": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege FOLLOW neben den Filter, aber auf die andere Seite von STEP CV. Wähle als Ziel-Regler den „Pegel“ und stelle die Tiefe (Außenring) auf höchstens 35 %: laut → leiser.",
+        "en": "Place FOLLOW next to the filter, but on the other side of STEP CV. Pick “Level” as target control and set the depth (outer ring) to 35 % at most: loud → quieter."
+      },
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege GATE neben die Hat rechts und stelle die Wahrscheinlichkeit (Rand) auf höchstens 75 %.",
+        "en": "Place GATE next to the Hat on the right and set the probability (rim) to 75 % at most."
+      },
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.44,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "bass",
+        "x": -340,
+        "y": 110,
+        "a": 0.4,
+        "b": 0.45,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1010101110101010",
+        "notes": [
+          0,
+          null,
+          0,
+          null,
+          3,
+          null,
+          0,
+          5,
+          3,
+          null,
+          0,
+          null,
+          7,
+          null,
+          5,
+          null
+        ]
+      },
+      {
+        "type": "filter",
+        "x": -340,
+        "y": -90,
+        "a": 0.4,
+        "b": 0.3,
+        "c": 0.17,
+        "level": 0.8,
+        "mute": false,
+        "bypass": false
+      },
+      {
+        "type": "hat",
+        "x": 340,
+        "y": 110,
+        "a": 0.14,
+        "b": 0.15,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1111111111111111"
+      },
+      {
+        "type": "kick",
+        "x": 0,
+        "y": 270,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1000100010001000"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "STEP CV bewegt die Resonanz des Filters",
+        "en": "STEP CV moves the filter’s resonance"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "stepcv",
+        "to": "filter",
+        "param": "b"
+      }
+    },
+    {
+      "text": {
+        "de": "STEP CV: Gleiten mindestens 40 %",
+        "en": "STEP CV: glide at least 40 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "stepcv",
+        "which": "b",
+        "min": 0.4
+      }
+    },
+    {
+      "text": {
+        "de": "FOLLOW bewegt den Pegel des Filters",
+        "en": "FOLLOW moves the filter’s level"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "follow",
+        "to": "filter",
+        "param": "level"
+      }
+    },
+    {
+      "text": {
+        "de": "FOLLOW: Tiefe höchstens 35 %",
+        "en": "FOLLOW: depth 35 % at most"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "follow",
+        "which": "b",
+        "max": 0.35
+      }
+    },
+    {
+      "text": {
+        "de": "GATE lichtet die Hat",
+        "en": "GATE thins out the Hat"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "gate",
+        "to": "hat"
+      }
+    },
+    {
+      "text": {
+        "de": "GATE: Wahrscheinlichkeit höchstens 75 %",
+        "en": "GATE: probability 75 % at most"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "gate",
+        "which": "a",
+        "max": 0.75
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "In welchem Bereich liegt der Wert je Schritt bei STEP CV?",
+        "en": "What range does the value per step of STEP CV cover?"
+      },
+      "options": [
+        {
+          "de": "0 bis 100 %",
+          "en": "0 to 100 %"
+        },
+        {
+          "de": "−7 bis +7",
+          "en": "−7 to +7"
+        },
+        {
+          "de": "Nur an oder aus",
+          "en": "Only on or off"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Was bedeutet beim GATE eine Wahrscheinlichkeit von 100 %?",
+        "en": "What does a probability of 100 % mean on the GATE?"
+      },
+      "options": [
+        {
+          "de": "Jeder Schritt der Hat spielt, es fällt nichts aus",
+          "en": "Every step of the Hat plays, nothing drops out"
+        },
+        {
+          "de": "Alle Schritte fallen aus",
+          "en": "All steps drop out"
+        },
+        {
+          "de": "Das Gate schaltet auf Zufall um",
+          "en": "The gate switches to random"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Welche Quellen kann TOUCH über den dritten Regler wählen?",
+        "en": "Which sources can TOUCH pick with its third control?"
+      },
+      "options": [
+        {
+          "de": "Cutoff oder Resonanz",
+          "en": "Cutoff or resonance"
+        },
+        {
+          "de": "Druck (Aftertouch) oder Slide (CC 74)",
+          "en": "Pressure (aftertouch) or Slide (CC 74)"
+        },
+        {
+          "de": "Kick oder Snare",
+          "en": "Kick or Snare"
+        }
+      ],
+      "correct": 1
+    }
+  ],
+  "badge": {
+    "de": "Modulations-Meister",
+    "en": "Modulation master"
+  }
+}

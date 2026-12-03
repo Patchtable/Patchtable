@@ -1,0 +1,265 @@
+{
+  "id": "xe-finale",
+  "level": "expert",
+  "chapter": "ex-fxdeep",
+  "kind": "finale",
+  "title": {
+    "de": "Dein Eurorack-Sound",
+    "en": "Your Eurorack sound"
+  },
+  "minutes": 12,
+  "intro": {
+    "de": "Zum Abschluss baust du aus den Einstellungen des Kapitels einen eigenen Klang: einen RESO für die Hat und einen FORMANT für das Pad, beide mit eigener Auswahl im Inspector. Danach folgen drei Fragen.",
+    "en": "To finish, you build a sound of your own from the settings of this chapter: a RESO for the Hat and a FORMANT for the Pad, both with their own choice in the inspector. Then come three questions."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Play“. Hat und Pad laufen noch trocken.",
+        "en": "Start the beat with “Play”. Hat and Pad still run dry."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen RESO (Reiter „Klang & Mix“) in die Nähe der Hat links oben. Wähle im Inspector bei „Teiltöne“ die Einstellung „Moll“ und drehe das Abklingen (Außenring) auf mindestens 60 %.",
+        "en": "Place a RESO (“Tone & mix” tab) close to the Hat at the top left. In the inspector pick “Minor” under “Partials” and turn the decay (outer ring) to at least 60 %."
+      },
+      "hint": {
+        "de": "Der gestrichelte Kreis um den ausgewählten Puck zeigt die Reichweite.",
+        "en": "The dashed circle around the selected puck shows the range."
+      },
+      "goals": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen FORMANT in die Nähe des Pads rechts oben. Wähle die Stimme „Kind“ und drehe den Vokal (Rand) auf mindestens 70 %.",
+        "en": "Place a FORMANT close to the Pad at the top right. Pick the voice “Child” and turn the vowel (rim) to at least 70 %."
+      },
+      "goals": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Höre dir das Ergebnis an und schalte zum Vergleich mit „Bypass“ einzelne Effekte aus.",
+        "en": "Listen to the result and switch single effects off with “Bypass” for comparison."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": 0,
+        "y": 260,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "hat",
+        "x": -340,
+        "y": -170,
+        "a": 0.14,
+        "b": 0.15,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1010101010101010"
+      },
+      {
+        "type": "pad",
+        "x": 340,
+        "y": -170,
+        "a": 0.4,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat läuft durch einen RESO",
+        "en": "The Hat runs through a RESO"
+      },
+      "check": {
+        "goal": "cable",
+        "from": "hat",
+        "to": "reso"
+      }
+    },
+    {
+      "text": {
+        "de": "RESO: Teiltöne „Moll“ und Abklingen mindestens 60 %",
+        "en": "RESO: partials “Minor” and decay at least 60 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "reso",
+            "key": "mode",
+            "value": 5,
+            "default": 0
+          },
+          {
+            "goal": "param",
+            "puck": "reso",
+            "which": "b",
+            "min": 0.6
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Das Pad läuft durch einen FORMANT",
+        "en": "The Pad runs through a FORMANT"
+      },
+      "check": {
+        "goal": "cable",
+        "from": "pad",
+        "to": "formant"
+      }
+    },
+    {
+      "text": {
+        "de": "FORMANT: Stimme „Kind“",
+        "en": "FORMANT: voice “Child”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "formant",
+        "key": "voice",
+        "value": 2,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "FORMANT: Vokal mindestens 70 %",
+        "en": "FORMANT: vowel at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "formant",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Du hörst etwas",
+        "en": "You hear something"
+      },
+      "check": {
+        "goal": "heard"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Was wählst du mit dem Auswahlfeld „Teiltöne“ am RESO?",
+        "en": "What do you pick with the “Partials” choice on the RESO?"
+      },
+      "options": [
+        {
+          "de": "Welche Teiltöne der Resonator anregt, von Harmonisch bis Trommelfell",
+          "en": "Which partials the resonator excites, from Harmonic to Drum head"
+        },
+        {
+          "de": "Das Tempo, in dem der Resonator schwingt",
+          "en": "The tempo at which the resonator rings"
+        },
+        {
+          "de": "Ob der Resonator vor oder nach der Hat sitzt",
+          "en": "Whether the resonator sits before or after the Hat"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Wo steht die Verschiebung des SHIFT auf „aus“?",
+        "en": "Where is the SHIFT’s shift set to “off”?"
+      },
+      "options": [
+        {
+          "de": "Ganz links",
+          "en": "All the way left"
+        },
+        {
+          "de": "In der Mitte, nach links senkt sie, nach rechts hebt sie",
+          "en": "In the middle; to the left it lowers, to the right it raises"
+        },
+        {
+          "de": "Ganz rechts",
+          "en": "All the way right"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Wozu dient das Auswahlfeld „Intervall“ am SHIMMER zusätzlich zum dritten Regler?",
+        "en": "What is the SHIMMER’s “Interval” choice for in addition to the third control?"
+      },
+      "options": [
+        {
+          "de": "Es schaltet den Hall aus",
+          "en": "It switches the reverb off"
+        },
+        {
+          "de": "Es setzt das Tempo des Halls",
+          "en": "It sets the tempo of the reverb"
+        },
+        {
+          "de": "Es bietet weitere feste Intervalle wie +7, +17, −5 und −24",
+          "en": "It offers more fixed intervals such as +7, +17, −5 and −24"
+        }
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {
+    "de": "Eurorack-Feinschmecker",
+    "en": "Eurorack connoisseur"
+  }
+}

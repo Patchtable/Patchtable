@@ -1,0 +1,171 @@
+{
+  "id": "rhythm-2",
+  "level": "beginner",
+  "chapter": "rhythm",
+  "kind": "lesson",
+  "title": {
+    "de": "Muster zeichnen",
+    "en": "Draw a pattern"
+  },
+  "minutes": 7,
+  "intro": {
+    "de": "Der Step-Ring zeigt, wann ein Puck spielt: 16 Schritte sind ein Takt. Hier zeichnest du das klassische Muster selbst: Kick auf jedem Viertel, Snare auf Schlag 2 und 4, Hat dazwischen.",
+    "en": "The step ring shows when a puck plays: 16 steps make one bar. Here you draw the classic pattern yourself: kick on every quarter note, snare on beats 2 and 4, hat in between."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Noch ist es still, denn alle drei Pucks haben ein leeres Muster.",
+        "en": "Start the beat with “Start”. It is still silent, because all three pucks have an empty pattern."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Kick: Schalte die Schritte 1, 5, 9 und 13 ein. Schritt 1 ist der Punkt oben im Ring, dann zählst du im Uhrzeigersinn weiter.",
+        "en": "Kick: switch on steps 1, 5, 9 and 13. Step 1 is the dot at the top of the ring, then you count clockwise."
+      },
+      "hint": {
+        "de": "Wähle den Puck an: Im Inspector erscheint ein Raster mit den Schritten 1 bis 16. Dort klickst du die Schritte bequem mit Nummer an.",
+        "en": "Select the puck: the inspector shows a grid of steps 1 to 16. You can click the steps there with their numbers."
+      },
+      "highlight": "kick",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Snare: Schalte Schritt 5 und 13 ein, nur diese beiden. Das sind Schlag 2 und 4, die Betonung.",
+        "en": "Snare: switch on steps 5 and 13, only those two. These are beats 2 and 4, the accent."
+      },
+      "highlight": "snare",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Hat: Schalte die Schritte 3, 7, 11 und 15 ein, genau zwischen den Kick-Schlägen. Dazu kommen mindestens zwei weitere Schritte nach Geschmack.",
+        "en": "Hat: switch on steps 3, 7, 11 and 15, right between the kick hits. Add at least two more steps of your choice."
+      },
+      "hint": {
+        "de": "Ein erneutes Tippen schaltet einen Schritt wieder aus. Probiere zum Beispiel Schritt 16 oder Schritt 8 dazu.",
+        "en": "Tapping again switches a step off. Try adding step 16 or step 8, for instance."
+      },
+      "highlight": "hat",
+      "goals": [
+        3,
+        4
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 110,
+        "steps": "0000000000000000"
+      },
+      {
+        "type": "snare",
+        "x": 230,
+        "y": 110,
+        "steps": "0000000000000000"
+      },
+      {
+        "type": "hat",
+        "x": 0,
+        "y": -240,
+        "steps": "0000000000000000"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick spielt genau auf 1, 5, 9 und 13",
+        "en": "The Kick plays exactly on 1, 5, 9 and 13"
+      },
+      "check": {
+        "goal": "pattern",
+        "puck": "kick",
+        "steps": [
+          1,
+          5,
+          9,
+          13
+        ],
+        "exact": true
+      }
+    },
+    {
+      "text": {
+        "de": "Die Snare spielt genau auf 5 und 13",
+        "en": "The Snare plays exactly on 5 and 13"
+      },
+      "check": {
+        "goal": "pattern",
+        "puck": "snare",
+        "steps": [
+          5,
+          13
+        ],
+        "exact": true
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat hat mindestens sechs Schritte",
+        "en": "The Hat has at least six steps"
+      },
+      "check": {
+        "goal": "steps_count",
+        "puck": "hat",
+        "min": 6
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat spielt auf 3, 7, 11 und 15",
+        "en": "The Hat plays on 3, 7, 11 and 15"
+      },
+      "check": {
+        "goal": "pattern",
+        "puck": "hat",
+        "steps": [
+          3,
+          7,
+          11,
+          15
+        ]
+      }
+    }
+  ],
+  "badge": {
+    "de": "Schrittmacher",
+    "en": "Step maker"
+  }
+}

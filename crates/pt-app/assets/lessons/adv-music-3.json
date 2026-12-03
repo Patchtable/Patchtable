@@ -1,0 +1,23 @@
+{
+  "id": "adv-music-3",
+  "level": "advanced",
+  "chapter": "advanced-music",
+  "kind": "lesson",
+  "title": {"de": "Akkordfolge und Groove", "en": "Chord progression and groove"},
+  "minutes": 10,
+  "intro": {"de": "Eine Akkordfolge lässt Bass, Arp, Pad, FM und Akkord gemeinsam taktweise durch die Stufen der Tonleiter wandern. Eine Groove-Vorlage verschiebt jede der 16 Positionen im Takt ein kleines Stück: So klingt der Tisch menschlicher.", "en": "A chord progression makes Bass, Arp, Pad, FM and Chord travel together through the scale degrees, bar by bar. A groove template nudges each of the 16 positions in the bar a little: the table sounds more human."},
+  "steps": [
+    {"text": {"de": "Wähle in der Leiste oben die Tonart A und die Skala „Natürlich Moll“. Mit Dur, Moll oder Dorisch klingen Akkordfolgen am richtigsten.", "en": "In the bar at the top choose the key A and the scale “Natural minor”. Chord progressions sound most right with major, minor or dorian."}, "hint": {"de": "Die beiden Auswahlfelder heißen „Tonart“ und „Skala“.", "en": "The two selectors are called “Key” and “Scale”."}, "highlight": "key", "goals": [0]},
+    {"text": {"de": "Wähle bei „Folge“ eine Akkordfolge, etwa „i – VI – III – VII“. Der Master zeigt die Takte als Punkte, der aktuelle leuchtet.", "en": "Pick a chord progression at “Prog”, for example “i – VI – III – VII”. The master shows the bars as dots, the current one lights up."}, "hint": {"de": "Mit dem Stift-Knopf daneben baust du eine eigene Folge aus 1 bis 8 Takten.", "en": "The pencil button next to it builds your own progression of 1 to 8 bars."}, "highlight": "prog", "goals": [1]},
+    {"text": {"de": "Starte den Takt und höre vier Takte lang zu, wie die Stufen wandern.", "en": "Start the beat and listen for four bars as the degrees move."}, "highlight": "play", "goals": [2]},
+    {"text": {"de": "Klicke den MASTER an und wähle im Inspector eine Groove-Vorlage, zum Beispiel „MPC 58 %“ oder „Locker“. Die Stärke blendet von gerade bis zur vollen Vorlage.", "en": "Click the MASTER and pick a groove template in the inspector, for example “MPC 58 %” or “Loose”. The amount blends from straight to the full template."}, "hint": {"de": "Zusätzlich kannst du beim PAD „Folgt der Akkordfolge“ abschalten: Er bleibt dann in der Grundtonart wie ein Bordun.", "en": "You can also switch off “Follows the progression” on the PAD: it then stays in the home key like a drone."}, "highlight": "inspector", "goals": [3]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -120, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 200, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "arp", "x": 160, "y": -180, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "pad", "x": -120, "y": 320, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Die Tonart ist A-Moll", "en": "The key is A minor"}, "check": {"goal": "key", "root": "A", "scale": "minor"}},
+    {"text": {"de": "Eine Akkordfolge ist gewählt", "en": "A chord progression is chosen"}, "check": {"goal": "prog"}},
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}},
+    {"text": {"de": "Eine Groove-Vorlage ist gewählt", "en": "A groove template is chosen"}, "check": {"goal": "groove"}}
+  ],
+  "badge": {"de": "Akkord-Wanderer", "en": "Chord wanderer"}
+}

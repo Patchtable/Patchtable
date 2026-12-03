@@ -1,0 +1,93 @@
+{
+  "id": "mod-dynamics-1",
+  "level": "expert",
+  "chapter": "mod-dynamics",
+  "kind": "lesson",
+  "title": {"de":"Mod-Matrix: Was bewegt der Modulator?","en":"Mod matrix: what does the modulator move?"},
+  "minutes": 12,
+  "intro": {"de":"Ein Modulator bewegt normalerweise den Hauptregler seines Ziels. In der Mod-Matrix (Experte) wählst du im Inspector unter „Eigenschaften → Ziel“ stattdessen einen anderen Regler: die Resonanz eines Filters, das Feedback eines Delays, den Pegel. Du baust zwei solche Verbindungen.","en":"A modulator normally moves the main control of its target. In the mod matrix (Expert) you pick another control instead, under “Properties → Target” in the inspector: a filter’s resonance, a delay’s feedback, the level. You build two such connections."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Lege einen LFO (Reiter „Modulation“) direkt neben den Filter links, näher am Filter als am Bass. Der LFO bewegt nun den Cutoff des Filters.","en":"Place an LFO (“Modulation” tab) right next to the filter on the left, closer to the filter than to the bass. The LFO now moves the filter’s cutoff."},
+      "hint": {"de":"Ein Modulator wirkt auf den nächsten Puck in Reichweite. Im Kabel-Modus kannst du ihn auch mit einem Kabel fest auf den Filter legen.","en":"A modulator acts on the nearest puck in range. In cable mode you can also fix it to the filter with a cable."},
+      "highlight": "lfo",
+      "goals": [1]
+    },
+    {
+      "text": {"de":"Wähle den LFO, öffne im Inspector „Eigenschaften“ und stelle bei „Ziel“ die Resonanz ein statt des Hauptreglers.","en":"Select the LFO, open “Properties” in the inspector and set “Target” to resonance instead of the main control."},
+      "hint": {"de":"Die Liste zeigt die Reglernamen des Ziels. Regler, die das Muster bestimmen oder nur beim Anschlag gelesen werden, stehen nicht darin.","en":"The list shows the names of the target’s controls. Controls that define the pattern or are only read at the attack are not in it."},
+      "highlight": "props",
+      "goals": [2]
+    },
+    {
+      "text": {"de":"Drehe die Tiefe des LFO (Außenring) auf mindestens 60 %. Der Rand bestimmt die Geschwindigkeit.","en":"Turn the LFO’s depth (outer ring) to at least 60 %. The rim sets the speed."},
+      "goals": [3]
+    },
+    {
+      "text": {"de":"Lege eine ENV neben das Delay rechts. Sie öffnet bei jedem Schlag der Quellen im Ziel. Wähle unter „Ziel“ das Feedback.","en":"Place an ENV next to the delay on the right. It opens on every hit of the sources in its target. Under “Target” pick feedback."},
+      "highlight": "env",
+      "goals": [4]
+    },
+    {
+      "text": {"de":"Stelle die Tiefe der ENV (Außenring) auf mindestens 70 %. Die Mitte wäre 0, rechts davon wirkt sie positiv. Feedback und Filtergüte bleiben dabei in sicheren Grenzen.","en":"Set the ENV’s depth (outer ring) to at least 70 %. The middle would be 0, to the right it acts positively. Feedback and filter Q stay within safe limits."},
+      "goals": [5]
+    },
+    {
+      "text": {"de":"Höre dir beide Bewegungen an.","en":"Listen to both movements."},
+      "goals": [6]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.43636363636363634,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"bass","x":-360,"y":110,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]},
+      {"type":"filter","x":-360,"y":-90,"a":0.35,"b":0.3,"c":0.17,"level":0.8,"mute":false,"bypass":false},
+      {"type":"arp","x":360,"y":110,"a":0.5,"b":0.45,"c":0.125,"level":0.8,"mute":false},
+      {"type":"delay","x":360,"y":-90,"a":0.5,"b":0.35,"c":0.5,"level":0.8,"mute":false,"bypass":false},
+      {"type":"kick","x":0,"y":270,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Ein LFO moduliert den Filter","en":"An LFO modulates the filter"},
+      "check": {"goal":"mod","from":"lfo","to":"filter"}
+    },
+    {
+      "text": {"de":"Der LFO bewegt die Resonanz des Filters","en":"The LFO moves the filter’s resonance"},
+      "check": {"goal":"mod","from":"lfo","to":"filter","param":"b"}
+    },
+    {
+      "text": {"de":"LFO: Tiefe mindestens 60 %","en":"LFO: depth at least 60 %"},
+      "check": {"goal":"param","puck":"lfo","which":"b","min":0.6}
+    },
+    {
+      "text": {"de":"Eine ENV bewegt das Feedback des Delays","en":"An ENV moves the delay’s feedback"},
+      "check": {"goal":"mod","from":"env","to":"delay","param":"b"}
+    },
+    {
+      "text": {"de":"ENV: Tiefe mindestens 70 %","en":"ENV: depth at least 70 %"},
+      "check": {"goal":"param","puck":"env","which":"b","min":0.7}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Matrix-Verdrahter","en":"Matrix patcher"}
+}

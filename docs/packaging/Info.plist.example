@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Patchtable.app/Contents/Info.plist (Vorlage, Werte pruefen)
+  Aufbau des Pakets: siehe BUILD.md, Abschnitt "macOS".
+    Contents/MacOS/patchtable        (das Programm)
+    Contents/MacOS/pt-vst-scan       (Hilfsprogramm fuer die VST3-Suche)
+    Contents/Resources/Patchtable.icns
+  Hinweis (Stand 22.11.2026): macOS liefert Dateien per Apple Event, nicht per
+  Kommandozeile; die App wertet das noch nicht aus (siehe BUILD.md, Abschnitt "Dateizuordnung").
+-->
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Patchtable</string>
+  <key>CFBundleDisplayName</key><string>Patchtable</string>
+  <key>CFBundleIdentifier</key><string>net.patchtable.app</string>
+  <key>CFBundleExecutable</key><string>patchtable</string>
+  <key>CFBundleIconFile</key><string>Patchtable</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleShortVersionString</key><string>0.1.1</string>
+  <key>CFBundleVersion</key><string>0.1.1</string>
+  <key>LSMinimumSystemVersion</key><string>10.13</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.music</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSSupportsAutomaticGraphicsSwitching</key><true/>
+
+  <!-- Dokumenttyp: .ptbl (und alte Endung .ptable) -->
+  <key>CFBundleDocumentTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleTypeName</key><string>Patchtable-Tisch</string>
+      <key>CFBundleTypeRole</key><string>Editor</string>
+      <key>LSHandlerRank</key><string>Owner</string>
+      <key>LSItemContentTypes</key>
+      <array><string>net.patchtable.ptbl</string></array>
+      <key>CFBundleTypeIconFile</key><string>Patchtable</string>
+    </dict>
+  </array>
+
+  <!-- eigener Dateityp (UTI) fuer .ptbl, MIME application/x-patchtable -->
+  <key>UTExportedTypeDeclarations</key>
+  <array>
+    <dict>
+      <key>UTTypeIdentifier</key><string>net.patchtable.ptbl</string>
+      <key>UTTypeDescription</key><string>Patchtable-Tisch</string>
+      <key>UTTypeConformsTo</key>
+      <array><string>public.data</string></array>
+      <key>UTTypeTagSpecification</key>
+      <dict>
+        <key>public.filename-extension</key>
+        <array><string>ptbl</string><string>ptable</string></array>
+        <key>public.mime-type</key>
+        <array><string>application/x-patchtable</string></array>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>

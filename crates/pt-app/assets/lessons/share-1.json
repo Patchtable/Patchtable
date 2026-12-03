@@ -1,0 +1,131 @@
+{
+  "id": "share-1",
+  "level": "beginner",
+  "chapter": "save-share",
+  "kind": "lesson",
+  "title": {
+    "de": "Rückgängig und Wiederholen",
+    "en": "Undo and redo"
+  },
+  "minutes": 5,
+  "intro": {
+    "de": "Fehler gehören dazu. Mit Rückgängig machst du fast alles am Tisch wieder ungeschehen: Löschen, Verschieben, Regler drehen. Mit Wiederholen holst du es zurück. Es gehen bis zu 100 Schritte, und eine Geste, etwa ein ganzes Reglerdrehen, zählt als ein Schritt.",
+    "en": "Mistakes happen. With Undo you reverse almost anything on the table: deleting, moving, turning controls. With Redo you bring it back. Up to 100 steps are kept, and one gesture, such as a whole turn of a control, counts as one step."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lösche die Snare: Wähle sie aus und drücke Entf (oder klicke mit der rechten Maustaste auf den Puck).",
+        "en": "Delete the snare: select it and press Delete (or right-click the puck)."
+      },
+      "highlight": "snare",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Hoppla! Drücke Strg+Z (oder den Pfeil ↶ oben), und die Snare ist zurück.",
+        "en": "Oops! Press Ctrl+Z (or the arrow ↶ at the top) and the snare is back."
+      },
+      "highlight": "undo"
+    },
+    {
+      "text": {
+        "de": "Wiederholen: Strg+Y (oder der Pfeil ↷) löscht sie wieder. Bringe sie danach mit Strg+Z noch einmal zurück. Am Ende soll die Snare auf dem Tisch liegen.",
+        "en": "Redo: Ctrl+Y (or the arrow ↷) deletes it again. Then bring it back once more with Ctrl+Z. In the end the snare should be on the table."
+      },
+      "hint": {
+        "de": "Die beiden Pfeile oben in der Leiste sind ausgegraut, solange es nichts zurückzunehmen oder zu wiederholen gibt.",
+        "en": "The two arrows in the top bar are greyed out as long as there is nothing to undo or redo."
+      },
+      "highlight": "redo",
+      "goals": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 110,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "snare",
+        "x": 230,
+        "y": 110,
+        "steps": "0000100000001000"
+      },
+      {
+        "type": "hat",
+        "x": 0,
+        "y": -240,
+        "steps": "0010001000100010"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Du hast einen Puck gelöscht",
+        "en": "You deleted a puck"
+      },
+      "check": {
+        "goal": "event",
+        "name": "delete",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast mindestens zwei Mal Rückgängig benutzt",
+        "en": "You used Undo at least twice"
+      },
+      "check": {
+        "goal": "event",
+        "name": "undo",
+        "min": 2
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast Wiederholen benutzt",
+        "en": "You used Redo"
+      },
+      "check": {
+        "goal": "event",
+        "name": "redo",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Die Snare liegt am Ende auf dem Tisch",
+        "en": "The Snare is on the table at the end"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "snare",
+        "min": 1
+      }
+    }
+  ],
+  "badge": {
+    "de": "Zurückgespult",
+    "en": "Rewound"
+  }
+}

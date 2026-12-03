@@ -1,0 +1,232 @@
+{
+  "id": "as-bass-arp",
+  "level": "advanced",
+  "chapter": "adv-synth",
+  "kind": "lesson",
+  "title": {
+    "de": "Bass und Arp: 14 Klangvarianten",
+    "en": "Bass and arp: 14 sound variants"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Bass und Arp haben je 14 Klangvarianten. Die ersten acht kennst du (intern wählt sie der Regler c), sechs neue stehen am Ende der Liste. Du wählst alle im Inspector, Reiter „Klang“, im Auswahlfeld „Klangvariante“. Darunter sitzt bei vielen Varianten ein Charakter-Regler. Du startest mit Kick, Bass und Arp.",
+    "en": "Bass and arp each have 14 sound variants. You know the first eight (internally the control c picks them), six new ones are at the end of the list. You pick all of them in the inspector, “Tone” tab, in the “Sound variant” box. Below it many variants show a character control. You start with a kick, a bass and an arp."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt. Der BASS: Rand „Noten“ (wie viele Schritte spielen), Außenring „Cutoff“ (zurückgedreht klingt er dumpf), dritter Regler c: die Klangvariante. Stelle Noten auf mindestens 70 % und Cutoff auf höchstens 25 %.",
+        "en": "Start the beat. The BASS: rim “Notes” (how many steps play), outer ring “Cutoff” (turned back it sounds dull), third control c: the sound variant. Set notes to at least 70 % and cutoff to 25 % or less."
+      },
+      "hint": {
+        "de": "Mit S (Solo) hörst du den Bass allein.",
+        "en": "S (solo) plays the bass alone."
+      },
+      "highlight": "bass",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle im Auswahlfeld „Klangvariante“ des Basses „Acid (303)“, eine der ersten acht. Darunter steht der Charakter-Regler „Resonanz“: mehr davon macht den Filter spitzer. Probiere ihn aus; Slide und Akzent aus „Noten malen“ passen gut dazu.",
+        "en": "In the bass’s “Sound variant” box pick “Acid (303)”, one of the first eight. Below it is the character control “Resonance”: more of it makes the filter sharper. Try it; slide and accent from “Noten malen” (note editing) go well with it."
+      },
+      "hint": {
+        "de": "Die ersten acht: Sub-Sinus (Obertonanteil) · Sägezahn + Sub · Rechteck + Sub (Pulsbreite) · Reese (Verstimmung) · Acid (303) (Resonanz) · FM-Bass (FM-Index) · Saw-Stack (Breite) · Pluck-Bass (Länge).",
+        "en": "The first eight: Sub sine (Harmonics amount) · Saw + sub · Square + sub (Pulse width) · Reese (Detune) · Acid (303) (Resonance) · FM bass (FM index) · Saw stack (Width) · Pluck bass (Length)."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Die sechs neuen Bässe: Sub-Reese, Wobble, Donk, Moog-Leiter, Funk-Slap, Detune-Rechteck. Wähle „Wobble“: Der Filter schwingt im Takt eines LFO. Der Charakter-Regler „Wobble-Tempo“ reicht von 0,8 bis 9 Hz. Ziehe ihn auf mindestens 70 %.",
+        "en": "The six new basses: Sub reese, Wobble, Donk, Moog ladder, Funk slap, Detuned square. Pick “Wobble”: the filter swings in time with an LFO. The character control “Wobble rate” goes from 0.8 to 9 Hz. Pull it to at least 70 %."
+      },
+      "hint": {
+        "de": "Charakter-Regler der neuen: Sub-Reese (Schwebung) · Wobble (Wobble-Tempo) · Donk (Resonanzlage) · Moog-Leiter (Filterhub) · Funk-Slap (Schlagstärke) · Detune-Rechteck (Verstimmung).",
+        "en": "Character controls of the new ones: Sub reese (Beating) · Wobble (Wobble rate) · Donk (Resonance position) · Moog ladder (Filter sweep) · Funk slap (Slap strength) · Detuned square (Detune)."
+      },
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Der ARP: Rand „Grundton“ (wie hoch er spielt), Außenring „Dichte“ (wie viele Töne), dritter Regler c: die Klangvariante. Stelle Grundton auf mindestens 60 % und Dichte auf mindestens 80 %.",
+        "en": "The ARP: rim “Root” (how high it plays), outer ring “Density” (how many notes), third control c: the sound variant. Set root to at least 60 % and density to at least 80 %."
+      },
+      "hint": {
+        "de": "Die ersten acht: PWM-Puls · Rechteck + Saw · Saw-Detune (Verstimmung) · Supersaw-Pluck (Breite) · Glocken-Arp · Dreieck · Sinus · Chip.",
+        "en": "The first eight: PWM pulse · Square + saw · Saw detune (Detune) · Supersaw pluck (Width) · Bell arp · Triangle · Sine · Chip."
+      },
+      "highlight": "arp",
+      "goals": [
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle beim ARP „Vokal (Formanten)“, eine der sechs neuen: Zwei Sägen laufen durch Formant-Filter. Der Charakter-Regler „Vokal (a–u)“ läuft von a über e, i, o bis u. Stelle ihn auf mindestens 80 %.",
+        "en": "For the ARP pick “Vocal (formants)”, one of the six new ones: two saws run through formant filters. The character control “Vowel (a–u)” runs from a through e, i, o to u. Set it to at least 80 %."
+      },
+      "hint": {
+        "de": "Neu beim Arp: FM-Pluck (FM-Index) · Orgel (Zugriegel (Höhen)) · Sync-Lead (Sync-Sweep) · Marimba (Schlägelhärte) · Vokal (Formanten) (Vokal (a–u)) · E-Piano (Anschlagshärte).",
+        "en": "New for the arp: FM pluck (FM index) · Organ (Drawbars (highs)) · Sync lead (Sync sweep) · Marimba (Mallet hardness) · Vocal (formants) (Vowel (a–u)) · E-piano (Touch hardness)."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 140,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -120,
+        "y": -200
+      },
+      {
+        "type": "arp",
+        "x": 200,
+        "y": -150
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Bass hat viele Noten (mind. 70 %) und einen dunklen Cutoff (höchstens 25 %)",
+        "en": "The bass has many notes (at least 70 %) and a dark cutoff (25 % or less)"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "bass",
+            "which": "a",
+            "min": 0.7
+          },
+          {
+            "goal": "param",
+            "puck": "bass",
+            "which": "b",
+            "max": 0.25
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Bass nutzt „Acid (303)“",
+        "en": "The bass uses “Acid (303)”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "bass",
+        "index": 4
+      }
+    },
+    {
+      "text": {
+        "de": "Der Bass nutzt „Wobble“",
+        "en": "The bass uses “Wobble”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "bass",
+        "index": 9
+      }
+    },
+    {
+      "text": {
+        "de": "Das Wobble-Tempo steht bei mindestens 70 %",
+        "en": "The wobble rate is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "bass",
+        "which": "c",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Der Arp spielt hoch (Grundton mind. 60 %) und dicht (mind. 80 %)",
+        "en": "The arp plays high (root at least 60 %) and dense (at least 80 %)"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "arp",
+            "which": "a",
+            "min": 0.6
+          },
+          {
+            "goal": "param",
+            "puck": "arp",
+            "which": "b",
+            "min": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Arp nutzt „Vokal (Formanten)“ mit Vokal-Regler bei mindestens 80 %",
+        "en": "The arp uses “Vocal (formants)” with the vowel control at 80 % or more"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "variant",
+            "puck": "arp",
+            "index": 12
+          },
+          {
+            "goal": "param",
+            "puck": "arp",
+            "which": "c",
+            "min": 0.8
+          }
+        ]
+      }
+    }
+  ],
+  "badge": {
+    "de": "Bass-Alchemist",
+    "en": "Bass alchemist"
+  }
+}

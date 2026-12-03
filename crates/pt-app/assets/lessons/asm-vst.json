@@ -1,0 +1,205 @@
+{
+  "id": "asm-vst",
+  "level": "advanced",
+  "chapter": "adv-samples",
+  "kind": "lesson",
+  "title": {
+    "de": "VST-Puck: dein Plugin im Tisch",
+    "en": "VST puck: your plugin on the table"
+  },
+  "minutes": 8,
+  "intro": {
+    "de": "Der VST-Puck spielt die Noten seines Step-Rings in einem VST3-Instrument. Nicht jeder Rechner hat VST3-Plugins installiert: Alle Ziele dieser Lektion kannst du auch ohne Plugin erreichen. Wenn du eines hast, hörst du am Ende deine Noten darin.",
+    "en": "The VST puck plays the notes of its step ring in a VST3 instrument. Not every computer has VST3 plugins installed: you can reach all goals of this lesson without a plugin. If you have one, you hear your notes in it at the end."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege einen VST-Puck auf den Tisch (Reiter „Klangquellen“). Er ist die Brücke zu einem VST3-Instrument; ohne geladenes Plugin gibt es nichts zu hören.",
+        "en": "Place a VST puck on the table (tab “Sound sources”). It is the bridge to a VST3 instrument; without a loaded plugin there is nothing to hear."
+      },
+      "hint": {
+        "de": "Er steht bei den Quellen der Stufe Fortgeschritten, in der Nähe von Slicer und Sample.",
+        "en": "It is among the sources of the Advanced level, close to Slicer and Sample."
+      },
+      "highlight": "vst",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand heißt Grundton: Er wählt die Stufe der Tonleiter. Der Außenring heißt Dichte: Er bestimmt, wie viele Schritte des Rings belegt sind. Stelle den Grundton über 70 % und die Dichte über 80 %.",
+        "en": "The rim is called root: it picks the degree of the scale. The outer ring is called density: it decides how many steps of the ring are filled. Set the root above 70 % and the density above 80 %."
+      },
+      "hint": {
+        "de": "Einen dritten Regler c hat der VST-Puck nicht; welche Plugin-Parameter a, b und c steuern, legst du im Inspector fest.",
+        "en": "The VST puck has no third control c; which plugin parameters a, b and c steer, you decide in the inspector."
+      },
+      "highlight": "vst",
+      "goals": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Klicke den VST-Puck an und schau in den Inspector, Bereich „VST3-Plugin“. Mit „Plugins suchen“ durchsuchst du die VST3-Ordner, ein Klick auf einen Eintrag lädt das Plugin, „Editor öffnen“ zeigt dessen eigene Oberfläche.",
+        "en": "Click the VST puck and look at the inspector, section “VST3 plugin”. “Search plugins” scans the VST3 folders, a click on an entry loads the plugin, “Open editor” shows its own interface."
+      },
+      "hint": {
+        "de": "Kein Plugin gefunden? Dann bleibt der Puck stumm, und die Lektion geht trotzdem weiter. Zusätzliche Suchordner trägst du in den Einstellungen unter „Pfade“ ein; „Datei wählen …“ lädt eine einzelne .vst3. Unter macOS öffnet sich der Editor in dieser Version nicht, die Parameterliste im Inspector geht aber. „Regler zuordnen“ legt fest, welche Parameter a, b und c steuern.",
+        "en": "No plugin found? Then the puck stays silent and the lesson goes on anyway. You add extra search folders in the settings under “Paths”; “Choose file …” loads a single .vst3. On macOS the editor does not open in this version, but the parameter list in the inspector works. “Assign controls” decides which parameters a, b and c steer."
+      },
+      "highlight": "vst",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Weitere Einstellungen des VST-Pucks im Inspector: Verstärkung (zusätzlicher Pegel in dB) und Haltedauer (wie lange jede Note gehalten wird, 0,05 bis 4). Stelle die Verstärkung auf −3 dB oder leiser und die Haltedauer auf mindestens 2.",
+        "en": "More settings of the VST puck in the inspector: gain (additional level in dB) and hold time (how long each note is held, 0.05 to 4). Set the gain to −3 dB or lower and the hold time to at least 2."
+      },
+      "hint": {
+        "de": "Plugins sind oft laut. Eine etwas leisere Verstärkung schützt vor Übersteuern.",
+        "en": "Plugins are often loud. A slightly lower gain protects against clipping."
+      },
+      "highlight": "vst",
+      "goals": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt. Mit Plugin hörst du jetzt deine Noten darin; ohne Plugin bleibt der VST-Puck still, das ist normal.",
+        "en": "Start the beat. With a plugin you now hear your notes in it; without a plugin the VST puck stays silent, which is normal."
+      },
+      "highlight": "play",
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -220,
+        "y": 140,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "hat",
+        "x": -120,
+        "y": -190,
+        "a": 0.14,
+        "b": 0.15,
+        "c": 0,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Ein VST-Puck liegt auf dem Tisch",
+        "en": "A VST puck is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "vst",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Der Grundton liegt über 70 %",
+        "en": "The root is above 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "vst",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Die Dichte liegt über 80 %",
+        "en": "The density is above 80 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "vst",
+        "which": "b",
+        "min": 0.8
+      }
+    },
+    {
+      "text": {
+        "de": "Der VST-Puck ist ausgewählt",
+        "en": "The VST puck is selected"
+      },
+      "check": {
+        "goal": "selected",
+        "type": "vst"
+      }
+    },
+    {
+      "text": {
+        "de": "Verstärkung höchstens −3 dB",
+        "en": "Gain at most −3 dB"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "vst",
+        "key": "vst_gain",
+        "max": -3,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Haltedauer mindestens 2",
+        "en": "Hold time at least 2"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "vst",
+        "key": "vst_hold",
+        "min": 2
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    }
+  ],
+  "badge": {
+    "de": "Plugin-Brücke",
+    "en": "Plugin bridge"
+  }
+}

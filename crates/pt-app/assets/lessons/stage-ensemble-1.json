@@ -1,0 +1,75 @@
+{
+  "id": "stage-ensemble-1",
+  "level": "expert",
+  "chapter": "stage-ensemble",
+  "kind": "lesson",
+  "title": {"de":"Bühne: Szenen live spielen","en":"Stage: playing scenes live"},
+  "minutes": 10,
+  "intro": {"de":"Die Bühne ist eine Performance-Ansicht ohne Tisch: große Knöpfe für Szenen, Stumm und Solo je Kanal, Start/Stopp. Gemacht für Finger auf dem Tablet und für den Auftritt. Hier legst du zwei Szenen an und spielst sie auf der Bühne.","en":"The stage is a performance view without the table: big buttons for scenes, mute and solo per channel, start/stop. Made for fingers on a tablet and for performing. Here you create two scenes and play them on the stage."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“. Du hörst alle fünf Quellen.","en":"Start the beat with “Play”. You hear all five sources."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Öffne den Reiter „Szenen“ und speichere den Tisch als Szene 1 (Umschalt+1).","en":"Open the “Scenes” tab and store the table as scene 1 (Shift+1)."},
+      "highlight": "tab_scenes",
+      "goals": [1,2]
+    },
+    {
+      "text": {"de":"Schalte Arp und Hat stumm (Taste M) und speichere das als Szene 2 (Umschalt+2).","en":"Mute the Arp and the Hat (M key) and store that as scene 2 (Shift+2)."},
+      "goals": [1]
+    },
+    {
+      "text": {"de":"Öffne die Bühne: Knopf „Bühne“ im Reiter „Szenen“ oder die Taste P.","en":"Open the stage: the “Stage” button in the “Scenes” tab, or the P key."},
+      "hint": {"de":"Zurück zum Tisch geht es mit Esc oder „Zum Tisch“. Solange die Bühne offen ist, zeichnet der Tisch nicht, das spart Rechenzeit.","en":"Esc or “To the table” takes you back. While the stage is open the table is not drawn, which saves CPU."},
+      "goals": [3]
+    },
+    {
+      "text": {"de":"Tippe auf der Bühne mindestens zweimal auf Szenen (oder drücke 1 und 2). Ein Balken zeigt das Überblenden, eine wartende Szene blinkt.","en":"On the stage tap scenes at least twice (or press 1 and 2). A bar shows the crossfade, a waiting scene blinks."},
+      "hint": {"de":"Die Kanalknöpfe schalten stumm, S schaltet Solo. Kanäle, die wegen eines Solos still sind, werden blass.","en":"The channel buttons mute, S toggles solo. Channels silent because of a solo turn pale."},
+      "goals": [4]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.43636363636363634,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-360,"y":190,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"hat","x":-120,"y":230,"a":0.14,"b":0.15,"c":0.5,"level":0.8,"mute":false,"steps":"0010001000100010"},
+      {"type":"bass","x":120,"y":230,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]},
+      {"type":"arp","x":360,"y":190,"a":0.45,"b":0.5,"c":0.125,"level":0.8,"mute":false},
+      {"type":"pad","x":0,"y":-230,"a":0.35,"b":0.4,"c":0.5,"level":0.8,"mute":false}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Mindestens zwei Szenen sind gespeichert","en":"At least two scenes are stored"},
+      "check": {"goal":"scene_saved","min":2}
+    },
+    {
+      "text": {"de":"Du hast den Reiter „Szenen“ benutzt","en":"You have used the “Scenes” tab"},
+      "check": {"goal":"event","name":"tab_scenes"}
+    },
+    {
+      "text": {"de":"Die Bühne war geöffnet","en":"The stage has been opened"},
+      "check": {"goal":"event","name":"stage"}
+    },
+    {
+      "text": {"de":"Du hast mindestens zweimal eine Szene abgerufen","en":"You have recalled a scene at least twice"},
+      "check": {"goal":"event","name":"scene_switch","min":2}
+    }
+  ],
+  "badge": {"de":"Auf die Bühne","en":"On stage"}
+}

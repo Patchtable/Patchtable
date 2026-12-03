@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simplified version of assets/icon.svg (center + four pucks); content stays within the safe zone (66 dp) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="512" android:viewportHeight="512">
+    <group android:pivotX="256" android:pivotY="256" android:scaleX="0.6" android:scaleY="0.6">
+        <path android:strokeColor="#668D97B3" android:strokeWidth="6" android:pathData="M256,256L136,150M256,256L382,170M256,256L150,378M256,256L376,366" />
+        <path android:fillColor="#FF0B0D14" android:strokeColor="#FFFF4D6D" android:strokeWidth="12" android:pathData="M90,150a46,46 0 1,0 92,0a46,46 0 1,0 -92,0" />
+        <path android:fillColor="#FF0B0D14" android:strokeColor="#FF38BDF8" android:strokeWidth="12" android:pathData="M340,170a42,42 0 1,0 84,0a42,42 0 1,0 -84,0" />
+        <path android:fillColor="#FF0B0D14" android:strokeColor="#FF4ADE80" android:strokeWidth="12" android:pathData="M108,378a42,42 0 1,0 84,0a42,42 0 1,0 -84,0" />
+        <path android:fillColor="#FF0B0D14" android:strokeColor="#FF9D4EDD" android:strokeWidth="12" android:pathData="M330,366a46,46 0 1,0 92,0a46,46 0 1,0 -92,0" />
+        <path android:fillColor="#FF0B0D14" android:strokeColor="#FFF1F3F5" android:strokeWidth="14" android:pathData="M170,256a86,86 0 1,0 172,0a86,86 0 1,0 -172,0" />
+        <path android:strokeColor="#FF4D7CFF" android:strokeWidth="14" android:strokeLineCap="round" android:pathData="M256,170A86,86 0 0,1 342,256" />
+        <path android:fillColor="#FFF1F3F5" android:pathData="M230,256a26,26 0 1,0 52,0a26,26 0 1,0 -52,0" />
+    </group>
+</vector>

@@ -1,0 +1,25 @@
+{
+  "id": "adv-music-1",
+  "level": "advanced",
+  "chapter": "advanced-music",
+  "kind": "lesson",
+  "title": {"de": "Länge und Swing", "en": "Length and swing"},
+  "minutes": 10,
+  "intro": {"de": "Muster müssen nicht 16 Schritte lang sein: Jeder Puck zählt mit seiner eigenen Länge von 2 bis 64 Schritten, und auch den Swing kannst du je Puck oder für den ganzen Tisch einstellen. So entstehen Polyrhythmen und Shuffle.", "en": "Patterns do not have to be 16 steps long: every puck counts with its own length from 2 to 64 steps, and you can set the swing per puck or for the whole table. That gives you polyrhythms and shuffle."},
+  "steps": [
+    {"text": {"de": "Klicke die HAT an. Klappe im Inspector unter dem Rhythmus-Raster „Länge und Swing“ auf und stelle die Länge auf 12 Schritte. Das ist ein Dreiertakt, der gegen die Kick mit 16 Schritten wandert.", "en": "Click the HAT. In the inspector, unfold “Length and swing” below the rhythm grid and set the length to 12 steps. That is a three-beat bar drifting against the 16-step kick."}, "hint": {"de": "Die Taste L erreicht den Regler Länge auch per Tastatur.", "en": "The L key reaches the length slider by keyboard too."}, "highlight": "steps", "goals": [0]},
+    {"text": {"de": "Gleich daneben liegt der Swing dieses Pucks. Schiebe ihn auf mindestens 60 %: Jede zweite 16tel kommt später, die Hat schlurft.", "en": "Right next to it is this puck’s swing. Slide it to at least 60 %: every second sixteenth comes later, the hat shuffles."}, "hint": {"de": "Der Knopf „Master“ daneben stellt wieder den Swing des Masters her.", "en": "The “Master” button next to it restores the master’s swing."}, "goals": [1]},
+    {"text": {"de": "Klicke den MASTER in der Mitte an und stelle den dritten Regler (Swing) auf mindestens 60 %. Er gilt für alle Pucks ohne eigenen Swing.", "en": "Click the MASTER in the middle and set the third slider (swing) to at least 60 %. It applies to all pucks without their own swing."}, "hint": {"de": "50 % ist gerade, etwa 66 % ist eine Triole, 75 % der Höchstwert.", "en": "50 % is straight, about 66 % is a triplet, 75 % is the maximum."}, "highlight": "master", "goals": [2]},
+    {"text": {"de": "Lege eine PERC (Reiter „Klangquellen“, erste Gruppe) dazu und stelle ihre Länge auf 5 Schritte. 5 gegen 12 gegen 16: die Muster verschieben sich ständig gegeneinander. In der Leiste erscheint die Polyrhythmik-Anzeige.", "en": "Add a PERC (tab “Sound sources”, first group) and set its length to 5 steps. 5 against 12 against 16: the patterns keep shifting against each other. The polyrhythm display appears in the bar."}, "hint": {"de": "Die Anzeige nennt die Längen und nach wie vielen Schritten alle Muster zugleich wieder von vorn beginnen.", "en": "The display lists the lengths and after how many steps all patterns start over together."}, "highlight": "perc", "goals": [3]},
+    {"text": {"de": "Starte den Takt und höre zu.", "en": "Start the beat and listen."}, "highlight": "play", "goals": [4]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -120, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 200, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "arp", "x": 160, "y": -180, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "pad", "x": -120, "y": 320, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Die Hat hat 12 Schritte", "en": "The hat has 12 steps"}, "check": {"goal": "length", "puck": "hat", "steps": 12}},
+    {"text": {"de": "Die Hat hat eigenen Swing (mindestens 60 %)", "en": "The hat has its own swing (at least 60 %)"}, "check": {"goal": "swing", "puck": "hat", "min": 0.4}},
+    {"text": {"de": "Der Master-Swing beträgt mindestens 60 %", "en": "The master swing is at least 60 %"}, "check": {"goal": "swing", "puck": "master", "min": 0.4}},
+    {"text": {"de": "Eine Perc hat 5 Schritte", "en": "A Perc has 5 steps"}, "check": {"goal": "length", "puck": "perc", "steps": 5}},
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}}
+  ],
+  "badge": {"de": "Taktbrecher", "en": "Beat breaker"}
+}

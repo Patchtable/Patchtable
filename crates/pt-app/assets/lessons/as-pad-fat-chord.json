@@ -1,0 +1,253 @@
+{
+  "id": "as-pad-fat-chord",
+  "level": "advanced",
+  "chapter": "adv-synth",
+  "kind": "lesson",
+  "title": {
+    "de": "Pad, Fat und Chord im Detail",
+    "en": "Pad, fat and chord in detail"
+  },
+  "minutes": 11,
+  "intro": {
+    "de": "Drei Quellen für Flächen und Akkorde: PAD (10 Varianten), FAT (8) und CHORD (8). Beim Pad wählst du die Variante im Reiter „Klang“. Bei Fat und Chord bedeutet c etwas anderes (Cutoff bzw. Rhythmus), darum wählst du die Variante dort im Reiter „Mehr“ unter „Eigenschaften“.",
+    "en": "Three sources for pads and chords: PAD (10 variants), FAT (8) and CHORD (8). On the pad you pick the variant in the “Tone” tab. On fat and chord, c means something else (cutoff or rhythm), so there you pick the variant in the “More” tab under “Properties”."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt. Das PAD: Rand „Grundton“, Außenring „Helligkeit“, dritter Regler „Klang“ = Klangvariante (10 Einträge). Wähle „Sweep“: Ein Filter fährt langsam auf und ab. Der Charakter-Regler „Sweep-Tempo“: mindestens 70 %.",
+        "en": "Start the beat. The PAD: rim “Root”, outer ring “Brightness”, third control “Tone” = sound variant (10 entries). Pick “Sweep”: a filter slowly sweeps up and down. Set the character control “Sweep rate” to at least 70 %."
+      },
+      "hint": {
+        "de": "Pad: Warm-Drone · Strings-Ensemble · Analog · Chor (Formanten) · Glas, neu: Eis (Tiefenschnitt) · Abgrund (Verstimmung) · Sweep (Sweep-Tempo) · Tape-Strings (Leiern) · Morph (Morph-Tempo).",
+        "en": "Pad: Warm drone · Strings ensemble · Analog · Choir (formants) · Glass, new: Ice (Low cut) · Abyss (Detune) · Sweep (Sweep rate) · Tape strings (Wow) · Morph (Morph rate)."
+      },
+      "highlight": "pad",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der FAT-Puck besteht aus mehreren verstimmten Sägen. Rand „Grundton“, Außenring „Verstimmung“ (mehr = breiter und schwebender), c „Cutoff“ (zurück = dumpfer). Stelle Verstimmung auf mindestens 70 % und Cutoff auf höchstens 30 %.",
+        "en": "The FAT puck is made of several detuned saws. Rim “Root”, outer ring “Detune” (more = wider and floatier), c “Cutoff” (back = duller). Set detune to at least 70 % and cutoff to 30 % or less."
+      },
+      "hint": {
+        "de": "Mit S (Solo) hörst du Fat allein. Fat folgt wie das Pad der Tonart.",
+        "en": "S (solo) plays fat alone. Like the pad, fat follows the key."
+      },
+      "highlight": "fat",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Die Variante von FAT wählst du im Reiter „Mehr“, Bereich „Eigenschaften“, im Auswahlfeld „Klangvariante“. Wähle „Hyper-Detune“ (sieben extrem breit verstimmte Sägen). Dort steht auch „Unisono-Breite“ (das Pad hat sie ebenfalls): mindestens 80 %.",
+        "en": "You pick FAT’s variant in the “More” tab, “Properties” section, in the “Sound variant” box. Pick “Hyper detune” (seven extremely wide-detuned saws). “Unison width” is there too (the pad has it as well): at least 80 %."
+      },
+      "hint": {
+        "de": "Fat: Supersaw (7) · Klassisch (5 Sägen) · Hoover · Pulse-Stack (PWM) · Trance-Lead · Growl · Hyper-Detune · Reese-Stack. Der Charakter bleibt c = Cutoff.",
+        "en": "Fat: Supersaw (7) · Classic (5 saws) · Hoover · Pulse stack (PWM) · Trance lead · Growl · Hyper detune · Reese stack. c stays the cutoff."
+      },
+      "highlight": "props",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "CHORD: Rand „Grundton“, Außenring „Akkord“, dritter Regler „Rhythmus“. Seine Variante wählst du wie bei Fat im Reiter „Mehr“. Wähle „Chor (Aah)“ und stelle den „Rhythmus“ (Reiter „Klang“) auf mindestens 70 %.",
+        "en": "CHORD: rim “Root”, outer ring “Chord”, third control “Rhythm”. You pick its variant like on fat in the “More” tab. Pick “Choir (aah)” and set “Rhythm” (“Tone” tab) to at least 70 %."
+      },
+      "hint": {
+        "de": "Chord: Stab · Orgel · Keys (FM-E-Piano) · Super (3 Sägen) · Pluck (Zupf-Synth) · Pad (weich) · Brass-Stab · Chor (Aah). Bei Chord bleibt c der Rhythmus.",
+        "en": "Chord: Stab · Organ · Keys (FM e-piano) · Super (3 saws) · Pluck (plucked synth) · Pad (soft) · Brass stab · Choir (aah). On chord c stays the rhythm."
+      },
+      "highlight": "chord",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Der CHORD hat im Reiter „Mehr“ noch zwei Regler. „Stimmlage“ (0 Führung, 1 Drop 2, 2 weit) verteilt die Töne enger oder weiter: stelle 2 (weit). „Akkord fest“ ersetzt die Wahl über b durch einen festen Akkord: stelle 4.",
+        "en": "In the “More” tab the CHORD has two more controls. “Voicing” (0 lead, 1 drop 2, 2 wide) spreads the notes closer or wider: set 2 (wide). “Fixed chord” replaces the choice by b with a fixed chord: set 4."
+      },
+      "hint": {
+        "de": "Die Akkorde heißen wie bei b: Dreiklang, Septakkord, Sus2, Sus4, Add9, Quinte. Die Zahl 4 steht für den fünften, also Add9.",
+        "en": "The chords have the same names as on b: Triad, Seventh, Sus2, Sus4, Add9, Fifth. The number 4 stands for the fifth, so Add9."
+      },
+      "highlight": "props",
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 140,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "pad",
+        "x": -120,
+        "y": -200
+      },
+      {
+        "type": "fat",
+        "x": 200,
+        "y": -150
+      },
+      {
+        "type": "chord",
+        "x": 200,
+        "y": 160
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Das Pad nutzt „Sweep“ mit Sweep-Tempo ab 70 %",
+        "en": "The pad uses “Sweep” with a sweep rate of 70 % or more"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "variant",
+            "puck": "pad",
+            "index": 7
+          },
+          {
+            "goal": "param",
+            "puck": "pad",
+            "which": "c",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Fat ist stark verstimmt (mind. 70 %) und dumpf (Cutoff höchstens 30 %)",
+        "en": "Fat is strongly detuned (at least 70 %) and dull (cutoff 30 % or less)"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "fat",
+            "which": "b",
+            "min": 0.7
+          },
+          {
+            "goal": "param",
+            "puck": "fat",
+            "which": "c",
+            "max": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Fat nutzt „Hyper-Detune“ mit Unisono-Breite ab 80 %",
+        "en": "Fat uses “Hyper detune” with a unison width of 80 % or more"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "variant",
+            "puck": "fat",
+            "index": 6
+          },
+          {
+            "goal": "ex",
+            "puck": "fat",
+            "key": "un",
+            "min": 0.8,
+            "default": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Chord nutzt „Chor (Aah)“ mit Rhythmus ab 70 %",
+        "en": "The chord uses “Choir (aah)” with a rhythm of 70 % or more"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "variant",
+            "puck": "chord",
+            "index": 7
+          },
+          {
+            "goal": "param",
+            "puck": "chord",
+            "which": "c",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Chord hat die Stimmlage „weit“ (2)",
+        "en": "The chord has the “wide” voicing (2)"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "chord",
+        "key": "voicing",
+        "value": 2,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Der Chord spielt einen festen Akkord (Add9)",
+        "en": "The chord plays a fixed chord (Add9)"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "chord",
+        "key": "chord",
+        "value": 4
+      }
+    }
+  ],
+  "badge": {
+    "de": "Flächen-Baumeister",
+    "en": "Pad architect"
+  }
+}

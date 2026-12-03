@@ -1,0 +1,203 @@
+{
+  "id": "first-table-finale",
+  "level": "beginner",
+  "chapter": "first-table",
+  "kind": "finale",
+  "title": {
+    "de": "Dein erster Beat",
+    "en": "Your first beat"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss baust du einen kleinen Beat nach eigenem Geschmack: Kick, Hi-Hat und Bass, mit eigenem Tempo. Danach folgen drei Fragen zum Kapitel.",
+    "en": "To finish, build a small beat to your own taste: Kick, Hi-hat and Bass at a tempo of your choice. Then come three questions about the chapter."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege eine Kick, eine Hi-Hat („Hat“) und einen Bass auf den leeren Tisch.",
+        "en": "Place a Kick, a Hi-hat (“Hat”) and a Bass on the empty table."
+      },
+      "goals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Setze bei der Kick und bei der Hat jeweils mindestens vier Schritte.",
+        "en": "Set at least four steps on the Kick and on the Hat."
+      },
+      "hint": {
+        "de": "Die Hat klingt oft schön auf den Zwischenschlägen, also auf Schritt 3, 7, 11 und 15.",
+        "en": "The Hat often sounds good on the off-beats: steps 3, 7, 11 and 15."
+      },
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Stelle am Master (Mitte des Tisches) ein Tempo zwischen 125 und 150 BPM ein und starte den Takt.",
+        "en": "Set a tempo between 125 and 150 BPM on the Master (middle of the table) and start the beat."
+      },
+      "hint": {
+        "de": "Das Tempo stellst du mit dem Rand des Masters ein. Die Zahl wird beim Drehen angezeigt.",
+        "en": "You set the tempo with the rim of the Master. The number is shown while you turn."
+      },
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": "empty",
+  "goals": [
+    {
+      "text": {
+        "de": "Eine Kick liegt auf dem Tisch",
+        "en": "A Kick is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "kick",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Eine Hat liegt auf dem Tisch",
+        "en": "A Hat is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "hat",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Ein Bass liegt auf dem Tisch",
+        "en": "A Bass is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "bass",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Mindestens vier Schritte der Kick leuchten",
+        "en": "At least four steps of the Kick are lit"
+      },
+      "check": {
+        "goal": "steps_count",
+        "puck": "kick",
+        "min": 4
+      }
+    },
+    {
+      "text": {
+        "de": "Mindestens vier Schritte der Hat leuchten",
+        "en": "At least four steps of the Hat are lit"
+      },
+      "check": {
+        "goal": "steps_count",
+        "puck": "hat",
+        "min": 4
+      }
+    },
+    {
+      "text": {
+        "de": "Das Tempo liegt zwischen 125 und 150 BPM",
+        "en": "The tempo is between 125 and 150 BPM"
+      },
+      "check": {
+        "goal": "bpm",
+        "min": 125,
+        "max": 150
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft und es klingt",
+        "en": "The beat is running and it sounds"
+      },
+      "check": {
+        "goal": "heard"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Was ist ein Puck?",
+        "en": "What is a puck?"
+      },
+      "options": [
+        {
+          "de": "Ein runder Baustein, der Klang macht oder verändert",
+          "en": "A round building block that makes or shapes sound"
+        },
+        {
+          "de": "Eine Audiodatei, die man auf den Tisch zieht",
+          "en": "An audio file you drag onto the table"
+        },
+        {
+          "de": "Ein Menü für die Lautstärke",
+          "en": "A menu for the volume"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Was stellt der Rand des Masters in der Tischmitte ein?",
+        "en": "What does the rim of the Master in the middle of the table set?"
+      },
+      "options": [
+        {
+          "de": "Die Tonart",
+          "en": "The key"
+        },
+        {
+          "de": "Das Tempo",
+          "en": "The tempo"
+        },
+        {
+          "de": "Die Farbe der Kabel",
+          "en": "The colour of the cables"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Was bedeutet ein leuchtender Punkt am Step-Ring?",
+        "en": "What does a lit dot on the step ring mean?"
+      },
+      "options": [
+        {
+          "de": "Der Puck ist stummgeschaltet",
+          "en": "The puck is muted"
+        },
+        {
+          "de": "Der Puck ist kaputt",
+          "en": "The puck is broken"
+        },
+        {
+          "de": "Der Puck spielt in diesem Schritt",
+          "en": "The puck plays on this step"
+        }
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {
+    "de": "Erster Beat gebaut",
+    "en": "First beat built"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "id": "xe-tape-shift-shimmer",
+  "level": "expert",
+  "chapter": "ex-fxdeep",
+  "kind": "lesson",
+  "title": {
+    "de": "Tape, Shift und Shimmer: alle Einstellungen",
+    "en": "Tape, Shift and Shimmer: every setting"
+  },
+  "minutes": 12,
+  "intro": {
+    "de": "Die Kette Pluck → SHIFT → TAPE → SHIMMER kennst du aus der Eurorack-Werkstatt. Jetzt geht es um die Feinheiten: beim TAPE die Zeit und das Bandrauschen, beim SHIFT Richtung und Rückkopplung, beim SHIMMER Intervall, Raum und Nachhall-Länge. Die Kette liegt schon auf dem Tisch.",
+    "en": "You know the chain Pluck → SHIFT → TAPE → SHIMMER from the Eurorack lab. Now it is about the details: for TAPE the time and the tape hiss, for SHIFT direction and feedback, for SHIMMER interval, room and reverb length. The chain is already on the table."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Play“. Der Pluck läuft nacheinander durch SHIFT, TAPE und SHIMMER.",
+        "en": "Start the beat with “Play”. The Pluck runs through SHIFT, TAPE and SHIMMER in turn."
+      },
+      "hint": {
+        "de": "Hörst du nicht die ganze Kette, schalte mit K den Kabel-Modus ein und ziehe die Kabel Pluck → SHIFT → TAPE → SHIMMER selbst.",
+        "en": "If you do not hear the whole chain, switch on cable mode with K and draw the cables Pluck → SHIFT → TAPE → SHIMMER yourself."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "TAPE, Rand = Zeit: Sie rastet auf Notenwerte ein, von 1/16 bis 1/2. Drehe sie auf mindestens 85 %, das ist der längste Abstand. Feedback (Außenring) und Alter (dritter Regler) kennst du schon.",
+        "en": "TAPE, rim = Time: it snaps to note values, from 1/16 to 1/2. Turn it to at least 85 %, the longest gap. You already know Feedback (outer ring) and Age (third control)."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Öffne im Inspector den Reiter Mehr. Dort steht der Zusatzregler „Bandrauschen“. Er regelt, wie viel Rauschen das Band mitbringt. Drehe ihn auf mindestens 80 %.",
+        "en": "In the inspector open the More tab. There is the extra control “Tape hiss”. It sets how much noise the tape adds. Turn it to at least 80 %."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "SHIFT, Rand = Verschiebung: Die Mitte ist „aus“, nach rechts hebt er alle Frequenzen um feste Hertz an, nach links senkt er sie (bis etwa ±1000 Hz). Drehe ihn auf höchstens 20 %. Der Mix liegt am Außenring.",
+        "en": "SHIFT, rim = Shift: the middle is “off”; to the right it raises all frequencies by fixed hertz, to the left it lowers them (up to about ±1000 Hz). Turn it to 20 % at most. The mix is on the outer ring."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Dritter Regler = Rückkopplung: Er schickt das verschobene Signal wieder in den Schieber. Drehe sie auf mindestens 50 %, die Verschiebung baut sich in Stufen auf.",
+        "en": "Third control = Feedback: it sends the shifted signal back into the shifter. Turn it to at least 50 %; the shift builds up in steps."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "SHIMMER: Rand = Mix, Außenring = Shimmer. Das Intervall steht am dritten Regler (+12, +19, +24, −12). Das Auswahlfeld „Intervall“ im Inspector kennt zusätzlich +7 (Quinte), +17, −5 und −24. Wähle „+7 (Quinte)“.",
+        "en": "SHIMMER: rim = Mix, outer ring = Shimmer. The interval is on the third control (+12, +19, +24, −12). The “Interval” choice in the inspector also knows +7 (fifth), +17, −5 and −24. Pick “+7 (fifth)”."
+      },
+      "hint": {
+        "de": "Mit „Nach Regler c“ gilt wieder der dritte Regler.",
+        "en": "With “By control c” the third control applies again."
+      },
+      "goals": [
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Inspector findest du außerdem „Raum“ (Hall, Raum, Platte, Kathedrale, Studio, Ambient, Dunkler Saal, Tunnel) und den Zusatzregler „Nachhall-Länge“. Wähle „Kathedrale“ und drehe die Nachhall-Länge auf mindestens 80 %. Schalte zum Vergleich einzelne Effekte mit „Bypass“ aus.",
+        "en": "The inspector also has “Room” (Hall, Room, Plate, Cathedral, Studio, Ambient, Dark hall, Tunnel) and the extra control “Reverb length”. Pick “Cathedral” and turn the reverb length to at least 80 %. For comparison switch single effects off with “Bypass”."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 2,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.27,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "pluck",
+        "x": -340,
+        "y": -200,
+        "a": 0.3,
+        "b": 0.5,
+        "c": 0.6,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1001001010010010",
+        "notes": [
+          0,
+          null,
+          null,
+          2,
+          null,
+          null,
+          4,
+          null,
+          5,
+          null,
+          null,
+          4,
+          null,
+          null,
+          2,
+          null
+        ]
+      },
+      {
+        "type": "fshift",
+        "x": -340,
+        "y": -20,
+        "a": 0.6,
+        "b": 0.6,
+        "c": 0.0,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "tape",
+        "x": -110,
+        "y": -20,
+        "a": 0.5,
+        "b": 0.5,
+        "c": 0.4,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "shimmer",
+        "x": -110,
+        "y": 160,
+        "a": 0.5,
+        "b": 0.5,
+        "c": 0.0,
+        "level": 0.8,
+        "mute": false
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "TAPE: Zeit mindestens 85 %",
+        "en": "TAPE: time at least 85 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "tape",
+        "which": "a",
+        "min": 0.85
+      }
+    },
+    {
+      "text": {
+        "de": "TAPE: Bandrauschen mindestens 80 %",
+        "en": "TAPE: tape hiss at least 80 %"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "tape",
+        "key": "hiss",
+        "min": 0.8,
+        "default": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "SHIFT: Verschiebung höchstens 20 % (nach unten)",
+        "en": "SHIFT: shift 20 % at most (downwards)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "fshift",
+        "which": "a",
+        "max": 0.2
+      }
+    },
+    {
+      "text": {
+        "de": "SHIFT: Rückkopplung mindestens 50 %",
+        "en": "SHIFT: feedback at least 50 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "fshift",
+        "which": "c",
+        "min": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "SHIMMER: Intervall „+7 (Quinte)“",
+        "en": "SHIMMER: interval “+7 (fifth)”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "shimmer",
+        "key": "ival",
+        "value": 1,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "SHIMMER: Raum „Kathedrale“ mit Nachhall-Länge mindestens 80 %",
+        "en": "SHIMMER: room “Cathedral” with reverb length at least 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "shimmer",
+            "key": "room",
+            "is": "cathedral"
+          },
+          {
+            "goal": "ex",
+            "puck": "shimmer",
+            "key": "decay",
+            "min": 0.8,
+            "default": 0.55
+          }
+        ]
+      }
+    }
+  ],
+  "badge": {
+    "de": "Zeit, Schieber, Schleier",
+    "en": "Time, shifter, veil"
+  }
+}

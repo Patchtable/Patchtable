@@ -1,0 +1,72 @@
+{
+  "id": "stage-ensemble-2",
+  "level": "expert",
+  "chapter": "stage-ensemble",
+  "kind": "lesson",
+  "title": {"de":"Controller und Tonart per Taste","en":"Controllers and key by note"},
+  "minutes": 9,
+  "intro": {"de":"Im Reiter „MIDI“ steuerst du Patchtable mit Keyboard, Pads und Reglern. Bekannte Controller erkennt die App am Namen und belegt sie fertig, teils mit LED-Rückmeldung. Eine MIDI-Taste kann sogar die Tonart des ganzen Tisches wählen. Ein Gerät brauchst du dafür in dieser Übung nicht, du siehst, wo alles sitzt.","en":"In the “MIDI” tab you control Patchtable with keyboard, pads and knobs. The app recognises known controllers by name and maps them ready to play, partly with LED feedback. A MIDI key can even choose the key of the whole table. You need no device for this exercise; you see where everything is."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [1]
+    },
+    {
+      "text": {"de":"Öffne den Reiter „MIDI“. Dort stehen die Spalten für Geräte, Spielen, Spielhilfen, Aufnahme und Regler.","en":"Open the “MIDI” tab. It holds the columns for devices, playing, performance aids, recording and controls."},
+      "highlight": "tab_midi",
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Controller-Vorlagen: Unter „Vorlage“ erkennt Patchtable Novation Launchpad und Launchkey, Akai APC mini und MPK Mini, Korg nanoKONTROL2 sowie Arturia MiniLab. Pads rufen Szenen ab, Tasten schalten Stumm und Solo, Fader stellen Pegel.","en":"Controller templates: under “Template” Patchtable recognises Novation Launchpad and Launchkey, Akai APC mini and MPK Mini, Korg nanoKONTROL2 and Arturia MiniLab. Pads recall scenes, buttons toggle mute and solo, faders set levels."},
+      "hint": {"de":"Eigene Zuweisungen bleiben möglich: „Lernen“ gewinnt gegen die Vorlage, „Keine Vorlage“ schaltet sie ab.","en":"Your own assignments still work: learning wins over the template, “No template” turns it off."}
+    },
+    {
+      "text": {"de":"Tonart per Taste (Spalte „Spielen“, Zeile „Tonart“): Die tiefen Tasten unter C2 bis C5 wählen die Tonart des ganzen Tisches, oder alle Noten auf einem eigenen Kanal. Es zählt nur die Tonklasse, die Taste klingt nicht. „Tonart am Taktanfang“ lässt den Wechsel bei laufendem Takt bis zum nächsten Takt warten.","en":"Key by note (“Playing” column, “Key” row): the low keys below C2 to C5 choose the key of the whole table, or all notes on a channel of their own. Only the pitch class counts, the key makes no sound. “Key at bar start” makes the change wait for the next bar while the beat runs."},
+      "hint": {"de":"Strg+Z nimmt den Wechsel zurück. Die Skala bleibt.","en":"Ctrl+Z undoes the change. The scale stays."}
+    },
+    {
+      "text": {"de":"Probiere von Hand, was die Taste tun würde: Stelle in der Leiste oben die Tonart auf F. Bass und Arp folgen sofort.","en":"Try by hand what the key would do: set the key in the top bar to F. Bass and Arp follow at once."},
+      "highlight": "key",
+      "goals": [2]
+    },
+    {
+      "text": {"de":"Tasten-Aktionen (ab Experte, „Aktionen …“): Tasten oder Pads können Abspielen, Szenen, Stumm, Rückgängig, Tempo tippen und „Tonart setzen“ auslösen: ein Pad wählt dann eine feste Tonart.","en":"Key actions (from Expert, “Actions …”): keys or pads can trigger play, scenes, mute, undo, tap tempo and “Set key”: a pad then picks a fixed key."},
+      "goals": [3]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.41818181818181815,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-340,"y":200,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"bass","x":340,"y":190,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]},
+      {"type":"arp","x":0,"y":-230,"a":0.45,"b":0.5,"c":0.125,"level":0.8,"mute":false}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Reiter „MIDI“ war offen","en":"The “MIDI” tab has been opened"},
+      "check": {"goal":"event","name":"tab_midi"}
+    },
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Die Tonart ist F","en":"The key is F"},
+      "check": {"goal":"key","root":"F"}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Mit Tasten gespielt","en":"Played by keys"}
+}

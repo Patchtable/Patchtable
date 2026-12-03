@@ -1,0 +1,108 @@
+{
+  "id": "stage-ensemble-finale",
+  "level": "expert",
+  "chapter": "stage-ensemble",
+  "kind": "finale",
+  "title": {"de":"Auftritt und Export","en":"Performance and export"},
+  "minutes": 14,
+  "intro": {"de":"Zum Abschluss bereitest du einen Auftritt vor und exportierst deinen Tisch: Szenen für die Bühne, ein Blick auf die Pegel im Mixer, dann Stems und MIDI-Datei. Danach folgen drei Fragen.","en":"To finish, you prepare a performance and export your table: scenes for the stage, a look at the levels in the mixer, then stems and a MIDI file. Then come three questions."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt und speichere zwei Szenen, eine volle und eine reduzierte (Reiter „Szenen“, Umschalt+1 und 2).","en":"Start the beat and store two scenes, a full one and a reduced one (“Scenes” tab, Shift+1 and 2)."},
+      "highlight": "tab_scenes",
+      "goals": [0,1,2]
+    },
+    {
+      "text": {"de":"Öffne den Reiter „Mixer“ und gleiche die Pegel der Kanäle ab. Der Limiter im Master verhindert Übersteuern, auch in der Aufnahme und im Stem-Mix.","en":"Open the “Mixer” tab and balance the channel levels. The limiter on the master prevents clipping, also in the recording and the stem mix."},
+      "highlight": "tab_mixer",
+      "goals": [3]
+    },
+    {
+      "text": {"de":"Stems exportieren: Öffne die Befehlspalette (Strg+K) und wähle „Stems exportieren“. Du siehst die Optionen und schließt das Fenster wieder.","en":"Export stems: open the command palette (Ctrl+K) and pick “Export stems”. You see the options and close the window again."},
+      "hint": {"de":"Jede Quelle wird mit ihrer Effektkette einzeln und schneller als in Echtzeit berechnet, als ZIP mit WAV-Dateien (16, 24 Bit oder 32 Bit Float). Mit „Mehrkanal-WAV“ steckt der Export mehrere Stems als Stereo-Paare in eine Datei (8 oder 16 Kanäle), die Reaper, Logic und Ableton als einzelne Spuren lesen. „Pegel“ gleicht auf gleiche Spitze (−1 dBFS) oder Lautheit (−23 LUFS) an.","en":"Each source is rendered with its effect chain on its own, faster than real time, as a ZIP of WAV files (16, 24 bit or 32-bit float). With “Multichannel WAV” the export packs several stems as stereo pairs into one file (8 or 16 channels) that Reaper, Logic and Ableton read as separate tracks. “Level” matches to the same peak (−1 dBFS) or loudness (−23 LUFS)."},
+      "highlight": "commands",
+      "goals": [4]
+    },
+    {
+      "text": {"de":"MIDI-Datei: Wähle über die Befehlspalette „MIDI-Datei exportieren“. Die Muster gehen als Standard-MIDI-Datei in jede DAW: Tempo, Takt, Tonart, eine Spur je hörbarem Puck, Schlagzeug auf Kanal 10.","en":"MIDI file: pick “Export MIDI file” from the command palette. The patterns go as a standard MIDI file into any DAW: tempo, time signature, key, one track per audible puck, drums on channel 10."},
+      "goals": [5]
+    },
+    {
+      "text": {"de":"Gut zu wissen (nicht in der Übung): Kommt der Rechner beim Spielen nicht hinterher, schaltet Patchtable selbst in den Sparmodus. Zuerst laufen Hall und Shimmer vereinfacht, dann zeichnet der Tisch seltener. Exporte rechnen immer in voller Qualität. Unter Datei → Sparmodus wählst du „automatisch“, „immer an“ oder „aus“.","en":"Good to know (not in this exercise): if the computer cannot keep up, Patchtable switches to eco mode by itself. First reverb and shimmer run simplified, then the table is drawn less often. Exports always render at full quality. Under File → Eco mode you choose “automatic”, “always on” or “off”."}
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.43636363636363634,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-360,"y":190,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"hat","x":-120,"y":230,"a":0.14,"b":0.15,"c":0.5,"level":0.8,"mute":false,"steps":"0010001000100010"},
+      {"type":"bass","x":120,"y":230,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]},
+      {"type":"arp","x":360,"y":190,"a":0.45,"b":0.5,"c":0.125,"level":0.8,"mute":false},
+      {"type":"pad","x":0,"y":-230,"a":0.35,"b":0.4,"c":0.5,"level":0.8,"mute":false}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    },
+    {
+      "text": {"de":"Mindestens zwei Szenen sind gespeichert","en":"At least two scenes are stored"},
+      "check": {"goal":"scene_saved","min":2}
+    },
+    {
+      "text": {"de":"Du hast den Reiter „Mixer“ geöffnet","en":"You have opened the “Mixer” tab"},
+      "check": {"goal":"event","name":"tab_mixer"}
+    },
+    {
+      "text": {"de":"Das Stem-Export-Fenster war offen","en":"The stem export window has been open"},
+      "check": {"goal":"event","name":"export"}
+    },
+    {
+      "text": {"de":"Das MIDI-Export-Fenster war offen","en":"The MIDI export window has been open"},
+      "check": {"goal":"event","name":"export_midi"}
+    }
+  ],
+  "quiz": [
+    {
+      "q": {"de":"Was macht der Mehrkanal-WAV-Export?","en":"What does the multichannel WAV export do?"},
+      "options": [
+        {"de":"Er mischt alles zu einer Stereo-Datei","en":"It mixes everything into one stereo file"},
+        {"de":"Er packt mehrere Stems als Stereo-Paare in eine Datei, die DAWs als einzelne Spuren lesen","en":"It packs several stems as stereo pairs into one file that DAWs read as separate tracks"},
+        {"de":"Er exportiert nur die MIDI-Noten","en":"It exports only the MIDI notes"}
+      ],
+      "correct": 1
+    },
+    {
+      "q": {"de":"Wofür sind Gruppen und Farben eines Pucks gedacht?","en":"What are the group and colour of a puck for?"},
+      "options": [
+        {"de":"Zum Ordnen des Tisches, der Klang bleibt gleich","en":"To keep the table tidy; the sound stays the same"},
+        {"de":"Sie verändern die Tonhöhe","en":"They change the pitch"},
+        {"de":"Sie verbinden den Puck mit dem Master","en":"They connect the puck to the master"}
+      ],
+      "correct": 0
+    },
+    {
+      "q": {"de":"Was passiert im Sparmodus zuerst?","en":"What happens first in eco mode?"},
+      "options": [
+        {"de":"Der Ton wird leiser","en":"The sound gets quieter"},
+        {"de":"Exporte werden einfacher gerechnet","en":"Exports are rendered more simply"},
+        {"de":"Hall und Shimmer laufen vereinfacht","en":"Reverb and shimmer run in a simplified form"}
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {"de":"Bühnenreif","en":"Stage-ready"}
+}

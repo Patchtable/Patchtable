@@ -1,0 +1,240 @@
+{
+  "id": "asm-sample",
+  "level": "advanced",
+  "chapter": "adv-samples",
+  "kind": "lesson",
+  "title": {
+    "de": "Sample-Puck: Schläge, Start und Modus",
+    "en": "Sample puck: hits, start and mode"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Der SAMPLE-Puck spielt ein Sample im Takt seines Step-Rings. Du lernst Schläge, Start/Tonhöhe und Modus kennen, die eingebauten Klänge und ein paar Feinwerte im Bereich „Sample“. Eigene Audiodateien brauchst du nicht: Es gibt eingebaute Klänge.",
+    "en": "The SAMPLE puck plays a sample in time with its step ring. You learn hits, start/pitch and mode, the built-in sounds and a few fine values in the “Sample” section. You do not need audio files of your own: there are built-in sounds."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit der Leertaste. Der SAMPLE-Puck spielt zuerst ein „clap“. Sein Rand heißt Schläge: Er bestimmt, wie viele Schritte des Rings belegt sind. Drehe die Schläge über 70 %.",
+        "en": "Start the beat with the space bar. The SAMPLE puck first plays a “clap”. Its rim is called hits: it decides how many steps of the ring are filled. Turn the hits above 70 %."
+      },
+      "hint": {
+        "de": "Wie bei Kick und Hat: Wer einzelne Punkte am Ring anklickt, zeichnet das Muster selbst.",
+        "en": "As with kick and hat: click single dots on the ring to draw the pattern yourself."
+      },
+      "highlight": "sample",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Klicke den Puck an. Im Inspector, Bereich „Sample“, klickst du die eingebauten Klänge an: clap, rim, tom, chime und kit. Wähle „chime“ und drehe den Außenring (Start/Tonhöhe) über 80 %.",
+        "en": "Click the puck. In the inspector, section “Sample”, you click the built-in sounds: clap, rim, tom, chime and kit. Choose “chime” and turn the outer ring (start/pitch) above 80 %."
+      },
+      "hint": {
+        "de": "Der Außenring wirkt je nach Einstellung auf den Startpunkt im Sample oder auf die Tonhöhe (bis ±24 Halbtöne). Mit „Vorhören“ prüfst du, was er gerade tut.",
+        "en": "Depending on the setting the outer ring acts on the start point in the sample or on the pitch (up to ±24 semitones). “Audition” lets you check what it does right now."
+      },
+      "highlight": "sample",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler heißt Modus und hat sechs Stufen: Ein-Schuss, Schleife, Gate (klingt, solange der Schritt gehalten wird), Rückwärts, Ping-Pong und Zufallsstart. Wähle „Rückwärts“: Das Sample läuft von hinten nach vorn.",
+        "en": "The third control is called mode and has six steps: One-shot, Loop, Gate (sounds as long as the step is held), Reverse, Ping-pong and Random start. Choose “Reverse”: the sample runs from back to front."
+      },
+      "hint": {
+        "de": "Die sechs Modi teilen den Regler in sechs gleiche Stücke: Ein-Schuss ganz links, Zufallsstart ganz rechts, Rückwärts liegt in der Mitte rechts davon.",
+        "en": "The six modes split the slider into six equal parts: One-shot at the far left, Random start at the far right, Reverse just right of the middle."
+      },
+      "highlight": "sample",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Auf der Wellenform im Bereich „Sample“ ziehst du die Punkte Start und Ende: Nur das Stück dazwischen wird gespielt. Setze den Start auf mindestens 20 % und das Ende auf höchstens 80 % der Wellenform.",
+        "en": "On the waveform in the “Sample” section you drag the Start and End points: only the part between them is played. Set the start to at least 20 % and the end to at most 80 % of the waveform."
+      },
+      "hint": {
+        "de": "Mit den Lupen-Tasten vergrößerst du die Wellenform für genaueres Ziehen.",
+        "en": "The magnifier buttons zoom the waveform for more precise dragging."
+      },
+      "highlight": "sample",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Bereich „Einstellungen“ des Samples stehen die Feinwerte. Zwei davon: Verstärkung (zusätzlicher Pegel dieses Samples in dB) und Panorama (links bis rechts). Stelle die Verstärkung auf mindestens +3 dB und das Panorama nach rechts, über 0,5.",
+        "en": "The fine values sit in the “Settings” section of the sample. Two of them: gain (additional level of this sample in dB) and pan (left to right). Set the gain to at least +3 dB and the pan to the right, above 0.5."
+      },
+      "hint": {
+        "de": "Der Pegel des Pucks (Inspector) bleibt daneben bestehen. Mit der Verstärkung hebst du nur dieses Sample an.",
+        "en": "The level of the puck (inspector) still applies as well. The gain raises only this sample."
+      },
+      "highlight": "sample",
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "sample",
+        "x": 200,
+        "y": -150,
+        "a": 0.3,
+        "b": 0.5,
+        "c": 0,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "SAMPLE hat viele Schläge (über 70 %)",
+        "en": "SAMPLE has many hits (above 70 %)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "sample",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Start/Tonhöhe steht über 80 %",
+        "en": "Start/pitch is above 80 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "sample",
+        "which": "b",
+        "min": 0.8
+      }
+    },
+    {
+      "text": {
+        "de": "Der Modus ist „Rückwärts“",
+        "en": "The mode is “Reverse”"
+      },
+      "check": {
+        "goal": "any",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "sample",
+            "which": "c",
+            "min": 0.52,
+            "max": 0.65
+          },
+          {
+            "goal": "ex",
+            "puck": "sample",
+            "key": "sm_mode",
+            "min": 3,
+            "max": 3,
+            "default": 0
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Start mindestens 20 %, Ende höchstens 80 %",
+        "en": "Start at least 20 %, end at most 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "sample",
+            "key": "sm_start",
+            "min": 0.2,
+            "default": 0
+          },
+          {
+            "goal": "ex",
+            "puck": "sample",
+            "key": "sm_end",
+            "max": 0.8,
+            "default": 1
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Verstärkung mindestens +3 dB",
+        "en": "Gain at least +3 dB"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "sample",
+        "key": "sm_gain",
+        "min": 3,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Panorama nach rechts (über 0,5)",
+        "en": "Pan to the right (above 0.5)"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "sample",
+        "key": "sm_pan",
+        "min": 0.5,
+        "default": 0
+      }
+    }
+  ],
+  "badge": {
+    "de": "Sample-Starter",
+    "en": "Sample starter"
+  }
+}

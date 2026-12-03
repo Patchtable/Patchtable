@@ -1,0 +1,269 @@
+{
+  "id": "xm-stepcv-gate",
+  "level": "expert",
+  "chapter": "ex-moddeep",
+  "kind": "lesson",
+  "title": {
+    "de": "Step CV und Gate: alle Einstellungen",
+    "en": "Step CV and Gate: every setting"
+  },
+  "minutes": 12,
+  "intro": {
+    "de": "STEP CV und GATE kennst du schon. Jetzt nutzt du alle Regler: bei STEP CV Tiefe, Gleiten, Bereich, die Werte je Schritt und das Ziel „Tonhöhe“, bei GATE Wahrscheinlichkeit, Teiler und Versatz. Bass mit STEP CV und Hat mit GATE liegen schon auf dem Tisch.",
+    "en": "You already know STEP CV and GATE. Now you use every control: for STEP CV depth, glide, range, the values per step and the target “Pitch”, for GATE probability, divider and offset. A Bass with a STEP CV and a Hat with a GATE are already on the table."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Play“. STEP CV steuert noch den Standard-Regler des Basses, das GATE lässt noch nichts aus.",
+        "en": "Start the beat with “Play”. STEP CV still moves the Bass’s default control, the GATE does not skip anything yet."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle STEP CV und öffne im Inspector „Eigenschaften“. Beim „Ziel-Regler“ wählst du „Tonhöhe“ statt „Standard“. Jetzt bewegen die Schritte die Tonhöhe des Basses.",
+        "en": "Select STEP CV and open “Properties” in the inspector. Under “Target control” pick “Pitch” instead of “Default”. Now the steps move the Bass’s pitch."
+      },
+      "hint": {
+        "de": "Die Liste zeigt, was der Bass anbietet: Standard, Tonhöhe und Pegel.",
+        "en": "The list shows what the Bass offers: Default, Pitch and Level."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Inspector des STEP CV setzt du im Editor „Wert pro Schritt“ den Wert je Schritt (−7 bis +7). Setze Schritt 2 auf mindestens +6 und Schritt 4 auf höchstens −6. Bei „Tonhöhe“ wirkt STEP CV als Skalen-Quantisierer: Die Werte sind Stufen der Tonleiter, der Bass bleibt in der Tonart.",
+        "en": "In the STEP CV inspector you set the value per step in the “Value per step” editor (−7 to +7). Set step 2 to at least +6 and step 4 to −6 or less. With “Pitch” STEP CV acts as a scale quantiser: the values are steps of the scale, so the Bass stays in key."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Die drei Regler: Rand = Tiefe (wie stark die Werte wirken), Außenring = Gleiten (Werte rutschen ineinander statt zu springen), dritter Regler = Bereich (wie weit die Werte reichen). Stelle Tiefe auf mindestens 85 %, Gleiten auf mindestens 30 % und Bereich auf mindestens 70 %.",
+        "en": "The three controls: rim = Depth (how strongly the values act), outer ring = Glide (values slide into each other instead of jumping), third control = Range (how far the values reach). Set Depth to at least 85 %, Glide to at least 30 % and Range to at least 70 %."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Jetzt zum GATE an der Hat. Rand = Wahrscheinlichkeit: bei 100 % spielt jeder Schritt, darunter fallen Schritte aus. Stelle sie auf höchstens 60 %. Außenring = Teiler: Er rastet auf alle, jeder 2., 3., 4., 6. und 8. ein. Wähle „jeder 4.“ (50 bis 66 %).",
+        "en": "Now the GATE on the Hat. Rim = Probability: at 100 % every step plays, below that steps drop out. Set it to 60 % at most. Outer ring = Divider: it snaps to all, every 2nd, 3rd, 4th, 6th and 8th. Pick “every 4th” (50 to 66 %)."
+      },
+      "hint": {
+        "de": "Der Zufall ist festgelegt: Export und Live-Spiel klingen gleich.",
+        "en": "The randomness is fixed: export and live playing sound the same."
+      },
+      "goals": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Dritter Regler = Versatz: Er verschiebt das Raster des Teilers. Drehe ihn auf mindestens 50 % und höre, welche Schläge der Hat jetzt wegfallen.",
+        "en": "Third control = Offset: it moves the grid of the divider. Turn it to at least 50 % and listen to which Hat hits now drop out."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.44,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "bass",
+        "x": -340,
+        "y": 110,
+        "a": 0.4,
+        "b": 0.45,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1010101110101010",
+        "notes": [
+          0,
+          null,
+          0,
+          null,
+          3,
+          null,
+          0,
+          5,
+          3,
+          null,
+          0,
+          null,
+          7,
+          null,
+          5,
+          null
+        ]
+      },
+      {
+        "type": "stepcv",
+        "x": -340,
+        "y": -90,
+        "a": 0.6,
+        "b": 0.0,
+        "c": 0.0,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "hat",
+        "x": 340,
+        "y": 110,
+        "a": 0.14,
+        "b": 0.15,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1111111111111111"
+      },
+      {
+        "type": "gate",
+        "x": 340,
+        "y": -90,
+        "a": 1.0,
+        "b": 0.0,
+        "c": 0.0,
+        "level": 0.8,
+        "mute": false
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "STEP CV bewegt die Tonhöhe des Basses",
+        "en": "STEP CV moves the Bass’s pitch"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "stepcv",
+        "to": "bass",
+        "param": "pitch"
+      }
+    },
+    {
+      "text": {
+        "de": "STEP CV: Schritt 2 mindestens +6, Schritt 4 höchstens −6",
+        "en": "STEP CV: step 2 at least +6, step 4 at most −6"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "note",
+            "puck": "stepcv",
+            "index": 2,
+            "min": 6
+          },
+          {
+            "goal": "note",
+            "puck": "stepcv",
+            "index": 4,
+            "max": -6
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "STEP CV: Tiefe mindestens 85 %, Gleiten mindestens 30 %, Bereich mindestens 70 %",
+        "en": "STEP CV: depth at least 85 %, glide at least 30 %, range at least 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "stepcv",
+            "which": "a",
+            "min": 0.85
+          },
+          {
+            "goal": "param",
+            "puck": "stepcv",
+            "which": "b",
+            "min": 0.3
+          },
+          {
+            "goal": "param",
+            "puck": "stepcv",
+            "which": "c",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "GATE: Wahrscheinlichkeit höchstens 60 %",
+        "en": "GATE: probability 60 % at most"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "gate",
+        "which": "a",
+        "max": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "GATE: Teiler „jeder 4.“ (50 bis 66 %)",
+        "en": "GATE: divider “every 4th” (50 to 66 %)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "gate",
+        "which": "b",
+        "min": 0.5,
+        "max": 0.66
+      }
+    },
+    {
+      "text": {
+        "de": "GATE: Versatz mindestens 50 %",
+        "en": "GATE: offset at least 50 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "gate",
+        "which": "c",
+        "min": 0.5
+      }
+    }
+  ],
+  "badge": {
+    "de": "Folge und Tor",
+    "en": "Sequence and gate"
+  }
+}

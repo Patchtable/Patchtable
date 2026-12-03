@@ -1,0 +1,26 @@
+{
+  "id": "adv-mod-3",
+  "level": "advanced",
+  "chapter": "advanced-modulation",
+  "kind": "lesson",
+  "title": {"de": "Kabel und Untermischungen", "en": "Cables and submixes"},
+  "minutes": 12,
+  "intro": {"de": "Normalerweise verkabelt die Nähe von selbst. Willst du es genau bestimmen, schaltest du in den Kabel-Modus: Dann zählen nur Kabel, die du selbst steckst, egal wie weit die Pucks auseinanderliegen. Ein Ausgang darf an mehrere Ziele gehen, und ein Slave fasst Quellen zu einer Untermischung zusammen.", "en": "Normally proximity wires things up on its own. To decide exactly, switch to cable mode: only cables you plug yourself count, however far apart the pucks are. One output may feed several targets, and a slave gathers sources into a submix."},
+  "steps": [
+    {"text": {"de": "Schalte den Kabel-Modus ein: Knopf „Kabel“ in der Leiste oben oder Taste K. Unter jedem Puck erscheint eine kleine Buchse.", "en": "Switch cable mode on: the “Cables” button in the top bar or key K. A small socket appears below every puck."}, "highlight": "cables", "goals": [0]},
+    {"text": {"de": "Ziehe ein Kabel von der Buchse unter dem BASS auf das DELAY.", "en": "Drag a cable from the socket below the BASS onto the DELAY."}, "hint": {"de": "Halte die Maustaste auf der Buchse, ziehe bis über das Delay und lass los. Mit dem Finger geht es genauso. Rechtsklick auf die Buchse entfernt die Kabel wieder.", "en": "Hold the mouse button on the socket, drag over the delay and let go. It works the same with a finger. Right-clicking the socket removes the cables again."}, "goals": [1]},
+    {"text": {"de": "Mehrfach-Kabel: Halte Umschalt und ziehe ein weiteres Kabel vom Bass zum REVERB. Jetzt geht der Bass an beide Effekte.", "en": "Multiple cables: hold Shift and drag another cable from the bass to the REVERB. The bass now feeds both effects."}, "hint": {"de": "Ohne Umschalt würde das neue Kabel das alte ersetzen. Auch im Inspector geht es: Bereich „Verkabelung“, Auswahl „Weitere Kabel“.", "en": "Without Shift the new cable would replace the old one. The inspector works too: “Cabling” section, “More cables” list."}, "goals": [2]},
+    {"text": {"de": "Lege einen SLAVE (Reiter „Klang & Mix“, dritte Gruppe) auf den Tisch und führe den ARP per Kabel hinein. Ein Slave ist eine Untermischung mit Lautstärke und Panorama; alles dahinter lässt sich mit einer Taste stummschalten.", "en": "Place a SLAVE (tab “Tone & mix”, third group) on the table and cable the ARP into it. A slave is a submix with volume and pan; everything behind it can be muted with one key."}, "hint": {"de": "Die Taste steht als Nummer am Slave: 2 bis 9, höchstens acht Slaves. Probiere sie aus und schalte danach wieder ein.", "en": "The key is shown as a number on the slave: 2 to 9, at most eight slaves. Try it and switch it back on afterwards."}, "highlight": "bus", "goals": [3, 4]},
+    {"text": {"de": "Starte den Takt.", "en": "Start the beat."}, "highlight": "play", "goals": [5]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -250, "y": 120, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 120, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "arp", "x": 120, "y": -230, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "delay", "x": 420, "y": 60, "a": 0.5, "b": 0.45, "c": 0.5, "level": 0.8, "mute": false, "bypass": false, "steps": null}, {"type": "reverb", "x": 420, "y": -300, "a": 0.5, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "bypass": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Der Kabel-Modus ist eingeschaltet", "en": "Cable mode is on"}, "check": {"goal": "cables", "mode": "manual"}},
+    {"text": {"de": "Ein Kabel führt vom Bass zum Delay", "en": "A cable leads from the bass to the delay"}, "check": {"goal": "cable", "from": "bass", "to": "delay", "manual": true}},
+    {"text": {"de": "Ein zweites Kabel führt vom Bass zum Reverb", "en": "A second cable leads from the bass to the reverb"}, "check": {"goal": "cable", "from": "bass", "to": "reverb", "manual": true}},
+    {"text": {"de": "Ein Slave liegt auf dem Tisch", "en": "A slave is on the table"}, "check": {"goal": "slave", "min": 1}},
+    {"text": {"de": "Der Arp führt per Kabel in einen Slave", "en": "The arp is cabled into a slave"}, "check": {"goal": "cable", "from": "arp", "to": "slave", "manual": true}},
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}}
+  ],
+  "badge": {"de": "Kabelkünstler", "en": "Cable artist"}
+}

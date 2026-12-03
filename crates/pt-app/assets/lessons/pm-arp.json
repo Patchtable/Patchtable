@@ -1,0 +1,159 @@
+{
+  "id": "pm-arp",
+  "level": "beginner",
+  "chapter": "pucks-melody",
+  "kind": "lesson",
+  "title": {
+    "de": "Der Arp im Detail",
+    "en": "The arp in detail"
+  },
+  "minutes": 8,
+  "intro": {
+    "de": "Der Arp spielt gebrochene Akkordtöne nacheinander. Hier probierst du alle drei Regler aus: „Grundton“ am Rand, „Dichte“ am Außenring und die Wellenform mit ihren Klangvarianten.",
+    "en": "The arp plays chord notes one after another. Here you try all three controls: “Root” on the rim, “Density” on the outer ring and the waveform with its sound variants."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Kick und Bass laufen schon, der Arp spielt mit mittlerer Dichte.",
+        "en": "Start the beat with “Start”. Kick and bass are already running, the arp plays at medium density."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des Arps heißt „Grundton“: Er wählt die Stufe der Tonleiter, auf der das Arpeggio beginnt, also wie hoch es spielt. Drehe ihn auf mindestens 70 %.",
+        "en": "The rim of the arp is called “Root”: it picks the step of the scale where the arpeggio starts, that is how high it plays. Turn it to at least 70 %."
+      },
+      "hint": {
+        "de": "Die Töne bleiben in der Tonart. Du verschiebst nur die Lage, nichts klingt schief.",
+        "en": "The notes stay in key. You only move the register, nothing sounds off."
+      },
+      "highlight": "arp",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Dichte“: Er bestimmt, wie viele Schritte des Rings der Arp spielt. Drehe ihn auf mindestens 90 %, dann perlt der Arp fast ohne Pause.",
+        "en": "The outer ring is called “Density”: it sets how many steps of the ring the arp plays. Turn it to at least 90 % and the arp ripples almost without a pause."
+      },
+      "hint": {
+        "de": "Zurückgedreht spielt der Arp nur wenige, luftige Töne.",
+        "en": "Turned back the arp plays only a few airy notes."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler c heißt „Wellenform“. Im Inspector (Reiter „Klang“) wählst du im Feld „Klangvariante“ den Klang. Höre „Sinus“, „Chip“ und „Glocken-Arp“, dann wähle „Marimba“. Darunter erscheint „Schlägelhärte“: Drehe sie auf mindestens 80 %.",
+        "en": "The third control c is called “Waveform”. In the inspector (tab “Tone”) you pick the sound in the field “Sound variant”. Listen to “Sine”, “Chip” and “Bell arp”, then choose “Marimba”. Below it “Mallet hardness” appears: turn it to at least 80 %."
+      },
+      "hint": {
+        "de": "Alle 14 Varianten stehen in diesem einen Feld: PWM-Puls, Rechteck + Saw, Saw-Detune, Supersaw-Pluck, Dreieck, FM-Pluck, Orgel, Sync-Lead, Vokal (Formanten) und E-Piano gehören auch dazu.",
+        "en": "All 14 variants are in this one field: PWM pulse, Square + saw, Saw detune, Supersaw pluck, Triangle, FM pluck, Organ, Sync lead, Vocal (formants) and E-piano belong to it too."
+      },
+      "goals": [
+        3,
+        4
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": 230,
+        "y": 130
+      },
+      {
+        "type": "arp",
+        "x": 0,
+        "y": -240
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand des Arps („Grundton“) steht auf mindestens 70 %",
+        "en": "The rim of the Arp (“Root”) is at 70 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "arp",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Arps („Dichte“) steht auf mindestens 90 %",
+        "en": "The outer ring of the Arp (“Density”) is at 90 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "arp",
+        "which": "b",
+        "min": 0.9
+      }
+    },
+    {
+      "text": {
+        "de": "Der Arp spielt die Klangvariante „Marimba“",
+        "en": "The Arp plays the sound variant “Marimba”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "arp",
+        "index": 11
+      }
+    },
+    {
+      "text": {
+        "de": "Die „Schlägelhärte“ des Arps steht auf mindestens 80 %",
+        "en": "The “Mallet hardness” of the Arp is at 80 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "arp",
+        "which": "c",
+        "min": 0.8
+      }
+    }
+  ],
+  "badge": {
+    "de": "Arp-Kenner",
+    "en": "Arp expert"
+  }
+}

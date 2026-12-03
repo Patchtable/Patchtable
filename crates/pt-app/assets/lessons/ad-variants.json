@@ -1,0 +1,189 @@
+{
+  "id": "ad-variants",
+  "level": "advanced",
+  "chapter": "adv-drums",
+  "kind": "lesson",
+  "title": {
+    "de": "Neue Klangvarianten für Kick, Snare und Hat",
+    "en": "New sound variants for kick, snare and hat"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Kick, Snare und Hat haben neue Klangvarianten bekommen. Du wählst sie im Inspector (Reiter „Klang“) im Auswahlfeld „Klangvariante“; die neuen stehen am Ende der Liste. Bei ihnen ist der dritte Regler c ein Charakter-Regler, dessen Name je Variante wechselt.",
+    "en": "Kick, snare and hat have new sound variants. You pick them in the inspector (“Tone” tab) in the “Sound variant” box; the new ones are at the end of the list. For them the third control c is a character control whose name changes with the variant."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt. Wähle die KICK und öffne im Inspector den Reiter „Klang“: Das Auswahlfeld „Klangvariante“ nennt die aktuelle Variante. Die ersten acht Einträge sind die bekannten, bei der Kick folgen sechs neue.",
+        "en": "Start the beat. Select the KICK and open the “Tone” tab in the inspector: the “Sound variant” box shows the current variant. The first eight entries are the familiar ones; for the kick six new ones follow."
+      },
+      "hint": {
+        "de": "Neu bei der Kick: Gabber · Trap-808 · Hip-Hop-Boom · Click-Kick · Dub-Kick · Rumble-Kick. Der Charakter-Regler heißt der Reihe nach Verzerrung · Gleitzeit · Knock und Helligkeit · Klickanteil · Länge · Rumpel-Menge.",
+        "en": "New for the kick: Gabber · Trap 808 · Hip-hop boom · Click kick · Dub kick · Rumble kick. The character control is called, in order, Distortion · Glide time · Knock and brightness · Click amount · Length · Rumble amount."
+      },
+      "highlight": "kick",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle bei der Kick „Trap-808“: ein langer, getunter 808-Sub mit langsamem Ausklang. Darunter erscheint der Charakter-Regler „Gleitzeit“, also wie der Ton nach unten gleitet. Ziehe ihn auf mindestens 80 %.",
+        "en": "Pick “Trap 808” for the kick: a long, tuned 808 sub with a slow fade-out. Below it the character control “Glide time” appears, which sets how the pitch glides down. Pull it to at least 80 %."
+      },
+      "hint": {
+        "de": "Probiere auch „Gabber“: kurz, stark verzerrt; der Regler „Verzerrung“ geht von sauber bis zerquetscht.",
+        "en": "Also try “Gabber”: short and heavily distorted; the “Distortion” control goes from clean to crushed."
+      },
+      "goals": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle bei der SNARE „Cross-Stick“: ein trockenes Klacken wie vom Stockrand auf dem Fell. Der Charakter-Regler heißt hier „Tonhöhe“. Ziehe ihn auf mindestens 70 %. Probiere danach „Brush“ (weiches Wischen).",
+        "en": "Pick “Cross stick” for the SNARE: a dry click like a stick on the rim. The character control is called “Pitch” here. Pull it to at least 70 %. Then try “Brush” (a soft swish)."
+      },
+      "hint": {
+        "de": "Neu bei der Snare: Trap-Snare (Helligkeit) · Brush (Streichdauer) · Cross-Stick (Tonhöhe) · Reverse-Snare (Anlauflänge) · Industrial (Verzerrung) · Piccolo (Spannung).",
+        "en": "New for the snare: Trap snare (Brightness) · Brush (Sweep time) · Cross stick (Pitch) · Reverse snare (Ramp-up length) · Industrial (Distortion) · Piccolo (Tension)."
+      },
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle bei der HAT „Ride-Bell“ (helle Glocke mit langem Ausklang, Regler „Tonhöhe“) oder „Gate-Hat“ (offene Hat, hart abgeschnitten, Regler „Gate-Länge“). Stelle den Charakter-Regler auf mindestens 70 %.",
+        "en": "Pick “Ride bell” (bright bell with a long ring, control “Pitch”) or “Gated hat” (open hat chopped off hard, control “Gate length”) for the HAT. Set the character control to at least 70 %."
+      },
+      "hint": {
+        "de": "Neu bei der Hat: Tight-Closed (Helligkeit) · Open-Sizzle (Schimmer) · Cabasa (Schärfe) · Ride-Bell (Tonhöhe) · Gate-Hat (Gate-Länge). Mit „M“ schaltest du einen Puck stumm und hörst die anderen allein.",
+        "en": "New for the hat: Tight closed (Brightness) · Open sizzle (Shimmer) · Cabasa (Sharpness) · Ride bell (Pitch) · Gated hat (Gate length). “M” mutes a puck so you hear the others alone."
+      },
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -220,
+        "y": 140,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "snare",
+        "x": 190,
+        "y": 150,
+        "steps": "0000100000001000"
+      },
+      {
+        "type": "hat",
+        "x": -120,
+        "y": -190,
+        "steps": "0010001000100010"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick nutzt „Trap-808“",
+        "en": "The kick uses “Trap 808”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "kick",
+        "index": 9
+      }
+    },
+    {
+      "text": {
+        "de": "Die Gleitzeit der Kick ist mindestens 80 %",
+        "en": "The kick’s glide time is at least 80 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "kick",
+        "which": "c",
+        "min": 0.8
+      }
+    },
+    {
+      "text": {
+        "de": "Die Snare nutzt „Cross-Stick“",
+        "en": "The snare uses “Cross stick”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "snare",
+        "index": 10
+      }
+    },
+    {
+      "text": {
+        "de": "Der Charakter-Regler der Snare steht bei mindestens 70 %",
+        "en": "The snare’s character control is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "snare",
+        "which": "c",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat nutzt „Ride-Bell“ oder „Gate-Hat“",
+        "en": "The hat uses “Ride bell” or “Gated hat”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "hat",
+        "min": 11,
+        "max": 12
+      }
+    },
+    {
+      "text": {
+        "de": "Der Charakter-Regler der Hat steht bei mindestens 70 %",
+        "en": "The hat’s character control is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "hat",
+        "which": "c",
+        "min": 0.7
+      }
+    }
+  ],
+  "badge": {
+    "de": "Klangsammler",
+    "en": "Sound collector"
+  }
+}

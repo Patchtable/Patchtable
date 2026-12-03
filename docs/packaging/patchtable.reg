@@ -1,0 +1,48 @@
+Windows Registry Editor Version 5.00
+
+; Patchtable: Dateizuordnung fuer .ptbl (und die alte Endung .ptable). Ein Adressschema patchtable:// gibt es nicht mehr.
+; Gilt nur fuer den angemeldeten Benutzer (HKEY_CURRENT_USER), kein Administrator noetig.
+;
+; VOR DEM IMPORT: den Pfad zur patchtable.exe anpassen (in .reg-Dateien werden Rueckstriche verdoppelt).
+; Voreingestellt ist ein Platzhalter (C:\\Pfad\\zu\\patchtable.exe); dort den echten Pfad eintragen, z. B.:
+;   C:\\Program Files\\Patchtable\\patchtable.exe
+; Einfacher: in der App unter Einstellungen > Aussehen > "Mit dem System verknuepfen" (richtet das selbst ein).
+;
+; Hinweis: Die App wertet das uebergebene Argument beim Start aus (siehe BUILD.md, Abschnitt "Dateizuordnung").
+;
+; Entfernen:
+;   reg delete HKCU\Software\Classes\.ptbl /f
+;   reg delete HKCU\Software\Classes\.ptable /f
+;   reg delete HKCU\Software\Classes\Patchtable.Table /f
+;   reg delete HKCU\Software\Classes\patchtable /f
+
+; ---- Dateityp .ptbl ----------------------------------------------------
+[HKEY_CURRENT_USER\Software\Classes\.ptbl]
+@="Patchtable.Table"
+"Content Type"="application/x-patchtable"
+
+[HKEY_CURRENT_USER\Software\Classes\.ptbl\OpenWithProgids]
+"Patchtable.Table"=hex(0):
+
+; ---- Dateityp .ptable (alte Endung) ----------------------------------------------------
+[HKEY_CURRENT_USER\Software\Classes\.ptable]
+@="Patchtable.Table"
+"Content Type"="application/x-patchtable"
+
+[HKEY_CURRENT_USER\Software\Classes\.ptable\OpenWithProgids]
+"Patchtable.Table"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\Patchtable.Table]
+@="Patchtable-Tisch"
+
+[HKEY_CURRENT_USER\Software\Classes\Patchtable.Table\DefaultIcon]
+@="C:\\Pfad\\zu\\patchtable.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\Patchtable.Table\shell]
+@="open"
+
+[HKEY_CURRENT_USER\Software\Classes\Patchtable.Table\shell\open]
+@="In Patchtable oeffnen"
+
+[HKEY_CURRENT_USER\Software\Classes\Patchtable.Table\shell\open\command]
+@="\"C:\\Pfad\\zu\\patchtable.exe\" \"%1\""

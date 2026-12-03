@@ -1,0 +1,29 @@
+{
+  "id": "adv-sources-3",
+  "level": "advanced",
+  "chapter": "advanced-sources",
+  "kind": "lesson",
+  "title": {"de": "Effekte: breit, schmutzig, pumpend", "en": "Effects: wide, dirty, pumping"},
+  "minutes": 12,
+  "intro": {"de": "Effekte sitzen zwischen Quelle und Master. Hier legst du fünf davon: Chorus macht den Pad breit, Ping-Pong wirft Echos hin und her, Crush zerhackt die Hat, Sidechain lässt den Bass im Takt der Kick atmen und ein Comp bändigt die Kick.", "en": "Effects sit between a source and the master. Here you place five of them: Chorus widens the Pad, Ping-Pong throws echoes back and forth, Crush shreds the Hat, Sidechain makes the Bass breathe with the Kick and a Comp tames the Kick."},
+  "steps": [
+    {"text": {"de": "Lege einen CHORUS (Reiter „Raum & Zeit“, dritte Gruppe) dicht neben den PAD unten rechts. Ein Effekt in der Nähe einer Quelle nimmt deren Signal auf. Stelle die Tiefe (Außenring) über 70 %.", "en": "Place a CHORUS (tab “Space & time”, third group) close to the PAD at the bottom right. An effect near a source takes up its signal. Set the depth (outer ring) above 70 %."}, "hint": {"de": "Nähe heißt: nur wenige Puck-Durchmesser Abstand. Eine Linie zwischen den Pucks zeigt die Verbindung.", "en": "Near means only a few puck diameters. A line between the pucks shows the connection."}, "highlight": "chorus", "goals": [0, 1]},
+    {"text": {"de": "Lege einen PING-PONG (gleicher Reiter, erste Gruppe) neben den ARP oben rechts. Die Echos springen zwischen links und rechts; der Rand wählt den Notenwert, der Außenring das Feedback.", "en": "Place a PING-PONG (same tab, first group) next to the ARP at the top right. The echoes bounce between left and right; the rim sets the note value, the outer ring the feedback."}, "highlight": "pingpong", "goals": [2]},
+    {"text": {"de": "Lege einen CRUSH (Reiter „Klang & Mix“, zweite Gruppe) neben die HAT oben links. Er reduziert die Bits und die Abtastrate. Stelle die Bits (Rand) auf 5 Bit oder weniger.", "en": "Place a CRUSH (tab “Tone & mix”, second group) next to the HAT at the top left. It reduces bits and sample rate. Set the bits (rim) to 5 bit or fewer."}, "hint": {"de": "Je weiter du den Rand aufdrehst, desto weniger Bits: Die Anzeige zählt von 16 Bit herunter.", "en": "The further you turn the rim, the fewer bits: the display counts down from 16 bit."}, "highlight": "crush", "goals": [3, 4]},
+    {"text": {"de": "Lege einen SIDECHAIN (gleicher Reiter, dritte Gruppe) neben den BASS unten. Er lässt alles, was hineinläuft, im Takt der Kick atmen: der klassische Pump-Effekt.", "en": "Place a SIDECHAIN (same tab, third group) next to the BASS at the bottom. It makes everything flowing into it breathe with the Kick: the classic pumping effect."}, "hint": {"de": "Gibt es keine Kick, pumpt er im Viertel. Mit dem Rand stellst du die Tiefe ein.", "en": "Without a Kick it pumps on quarter notes. The rim sets the depth."}, "highlight": "sidechain", "goals": [5]},
+    {"text": {"de": "Lege einen COMP (gleicher Reiter, dritte Gruppe) neben die KICK links. Ein Kompressor bändigt Spitzen: Je tiefer die Schwelle (Rand), desto mehr greift er ein.", "en": "Place a COMP (same tab, third group) next to the KICK on the left. A compressor tames peaks: the lower the threshold (rim), the more it intervenes."}, "highlight": "comp", "goals": [6]},
+    {"text": {"de": "Starte den Takt und schalte die Effekte nacheinander mit Bypass (Umschalt+M) an und aus. So hörst du, was jeder tut. Probiere später auch Flanger, Phaser, Tremolo, Pitch und Stutter aus; im Abschluss kannst du sie einsetzen.", "en": "Start the beat and switch the effects on and off in turn with bypass (Shift+M). That is how you hear what each one does. Later also try Flanger, Phaser, Tremolo, Pitch and Stutter; you can use them in the finale."}, "highlight": "play", "goals": [7]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -330, "y": 110, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -330, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": -60, "y": 380, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "arp", "x": 380, "y": -260, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "pad", "x": 380, "y": 280, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Der Pad läuft durch einen Chorus", "en": "The Pad runs through a Chorus"}, "check": {"goal": "cable", "from": "pad", "to": "chorus"}},
+    {"text": {"de": "Der Chorus ist tief eingestellt (über 70 %)", "en": "The Chorus has a deep setting (above 70 %)"}, "check": {"goal": "param", "puck": "chorus", "which": "b", "min": 0.7}},
+    {"text": {"de": "Der Arp läuft durch einen Ping-Pong", "en": "The Arp runs through a Ping-Pong"}, "check": {"goal": "cable", "from": "arp", "to": "pingpong"}},
+    {"text": {"de": "Die Hat läuft durch einen Crush", "en": "The Hat runs through a Crush"}, "check": {"goal": "cable", "from": "hat", "to": "crush"}},
+    {"text": {"de": "Der Crush rechnet mit 5 Bit oder weniger", "en": "The Crush works with 5 bit or fewer"}, "check": {"goal": "param", "puck": "crush", "which": "a", "min": 0.76}},
+    {"text": {"de": "Der Bass läuft durch einen Sidechain", "en": "The Bass runs through a Sidechain"}, "check": {"goal": "cable", "from": "bass", "to": "sidechain"}},
+    {"text": {"de": "Die Kick läuft durch einen Comp", "en": "The Kick runs through a Comp"}, "check": {"goal": "cable", "from": "kick", "to": "comp"}},
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}}
+  ],
+  "badge": {"de": "Effekt-Alchemist", "en": "Effect alchemist"}
+}

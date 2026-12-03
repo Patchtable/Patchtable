@@ -1,0 +1,115 @@
+{
+  "id": "mod-dynamics-finale",
+  "level": "expert",
+  "chapter": "mod-dynamics",
+  "kind": "finale",
+  "title": {"de":"Druck und Kurve","en":"Pressure and curve"},
+  "minutes": 14,
+  "intro": {"de":"Zum Abschluss machst du den Tisch ausdrucksstark: TOUCH macht den Druck auf den Tasten deines Keyboards (Aftertouch, MPE) zur Modulation, und im Kurven-Editor zeichnest du eine Bewegung, die ein Regler von allein abfährt. Ohne Keyboard bleibt TOUCH still, das Anlegen und Einstellen klappt trotzdem. Danach folgen drei Fragen.","en":"To finish, you make the table expressive: TOUCH turns the pressure on your keyboard’s keys (aftertouch, MPE) into modulation, and in the curve editor you draw a movement that a control plays by itself. Without a keyboard TOUCH stays silent, but placing and setting it works all the same. Then come three questions."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Lege TOUCH (Reiter „Modulation“) neben den Filter links. Er bewegt den Cutoff, sobald du auf den Tasten eines Keyboards Druck gibst.","en":"Place TOUCH (“Modulation” tab) next to the filter on the left. It moves the cutoff as soon as you press on the keys of a keyboard."},
+      "highlight": "touch",
+      "goals": [1,2]
+    },
+    {
+      "text": {"de":"Stelle die Tiefe (Rand) auf mindestens 75 %. Der dritte Regler wählt die Quelle: „Druck“ (Aftertouch) oder „Slide“ (CC 74 eines MPE-Geräts).","en":"Set the depth (rim) to at least 75 %. The third control picks the source: “Pressure” (aftertouch) or “Slide” (CC 74 of an MPE device)."},
+      "hint": {"de":"In der MPE-Zone trägt jede Note ihren eigenen Pitch Bend, Druck und Slide. TOUCH ist ein Live-Werkzeug und im Export nicht dabei.","en":"In the MPE zone every note carries its own pitch bend, pressure and slide. TOUCH is a live tool and is not part of exports."},
+      "goals": [3]
+    },
+    {
+      "text": {"de":"Öffne den Reiter „Bewegung“ und lege mit „Kurven …“ eine Spur ohne Aufnahme an, etwa für den Cutoff des Filters.","en":"Open the “Motion” tab and create a lane without recording with “Curves …”, for example for the filter’s cutoff."},
+      "highlight": "tab_auto",
+      "goals": [4,5]
+    },
+    {
+      "text": {"de":"Öffne den Stift der Spur, den Kurven-Editor. Ziehe Punkte, tippe auf die Fläche für neue Punkte, Doppelklick löscht. „Glätten“ macht die Kurve weicher, „Quantisieren“ legt die Punkte aufs Raster.","en":"Open the pencil of the lane, the curve editor. Drag points, tap the surface for new ones, double-click deletes. “Smooth” softens the curve, “Quantise” snaps the points to the grid."},
+      "hint": {"de":"Mit der Tastatur: Pfeile wählen und ändern, Alt plus Pfeil verschiebt in der Zeit, Einfg fügt ein, Entf löscht einen Punkt.","en":"With the keyboard: arrows select and change, Alt plus arrow moves in time, Ins inserts, Del deletes a point."}
+    },
+    {
+      "text": {"de":"Höre zu, wie die Kurve den Filter bewegt.","en":"Listen as the curve moves the filter."},
+      "goals": [6]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.41818181818181815,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"bass","x":-360,"y":110,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]},
+      {"type":"filter","x":-360,"y":-90,"a":0.4,"b":0.35,"c":0.17,"level":0.8,"mute":false,"bypass":false},
+      {"type":"kick","x":350,"y":190,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"hat","x":350,"y":-90,"a":0.14,"b":0.15,"c":0.5,"level":0.8,"mute":false,"steps":"1010101010101010"}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Ein TOUCH liegt auf dem Tisch","en":"A TOUCH is on the table"},
+      "check": {"goal":"puck","type":"touch"}
+    },
+    {
+      "text": {"de":"TOUCH moduliert den Filter","en":"TOUCH modulates the filter"},
+      "check": {"goal":"mod","from":"touch","to":"filter"}
+    },
+    {
+      "text": {"de":"TOUCH: Tiefe mindestens 75 %","en":"TOUCH: depth at least 75 %"},
+      "check": {"goal":"param","puck":"touch","which":"a","min":0.75}
+    },
+    {
+      "text": {"de":"Der Reiter „Bewegung“ war offen","en":"The “Motion” tab has been opened"},
+      "check": {"goal":"event","name":"tab_auto"}
+    },
+    {
+      "text": {"de":"Es gibt eine Bewegungs-Spur","en":"There is a motion lane"},
+      "check": {"goal":"motion","min":1}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "quiz": [
+    {
+      "q": {"de":"Wo wählst du, welchen Regler ein Modulator bewegt?","en":"Where do you choose which control a modulator moves?"},
+      "options": [
+        {"de":"Im Inspector unter „Eigenschaften → Ziel“","en":"In the inspector under “Properties → Target”"},
+        {"de":"Im Mixer beim Kanalzug","en":"In the mixer on the channel strip"},
+        {"de":"Nur im Datei-Menü","en":"Only in the file menu"}
+      ],
+      "correct": 0
+    },
+    {
+      "q": {"de":"Was bewirkt FOLLOW mit negativer Tiefe?","en":"What does FOLLOW do with negative depth?"},
+      "options": [
+        {"de":"Er spielt das Muster rückwärts","en":"It plays the pattern backwards"},
+        {"de":"Er senkt den Regler ab, wenn die Quelle laut ist (Ducking)","en":"It lowers the control when the source is loud (ducking)"},
+        {"de":"Er schaltet das Ziel stumm","en":"It mutes the target"}
+      ],
+      "correct": 1
+    },
+    {
+      "q": {"de":"Was braucht TOUCH, um etwas zu bewegen?","en":"What does TOUCH need to move anything?"},
+      "options": [
+        {"de":"Einen LFO daneben","en":"An LFO next to it"},
+        {"de":"Eine aufgenommene Bewegung","en":"A recorded motion"},
+        {"de":"Ein Keyboard mit Aftertouch oder MPE; im Export ist er nicht dabei","en":"A keyboard with aftertouch or MPE; it is not part of exports"}
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {"de":"Druckpunkt","en":"Pressure point"}
+}

@@ -1,0 +1,258 @@
+{
+  "id": "share-finale",
+  "level": "beginner",
+  "chapter": "save-share",
+  "kind": "finale",
+  "title": {
+    "de": "Dein Tisch zum Mitnehmen",
+    "en": "Your table to take along"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss machst du den Tisch zu deinem: Du baust ihn um, hältst zwei Zustände als Szenen fest und nimmst das Ergebnis als WAV-Datei auf. Danach folgen drei Fragen zum Kapitel.",
+    "en": "To finish, make the table your own: rebuild it, keep two states as scenes and record the result as a WAV file. Then come three questions about the chapter."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Probiere zuerst Rückgängig: Lösche absichtlich einen Puck und nimm ihn mit Strg+Z zurück.",
+        "en": "Try Undo first: delete a puck on purpose and take it back with Ctrl+Z."
+      },
+      "highlight": "undo",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Mach den Tisch größer: Dupliziere oder kopiere Pucks, bis mindestens sechs auf dem Tisch liegen.",
+        "en": "Make the table bigger: duplicate or copy pucks until there are at least six on the table."
+      },
+      "highlight": "duplicate",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Stelle am Master ein Tempo zwischen 85 und 105 BPM ein.",
+        "en": "Set a tempo between 85 and 105 BPM on the master."
+      },
+      "highlight": "master",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Speichere im Reiter „Szenen“ deinen Tisch auf Platz 1. Ändere etwas (Stumm, Regler) und speichere es auf Platz 2. Rufe dann Platz 1 wieder ab.",
+        "en": "In the “Scenes” tab store your table in slot 1. Change something (mute, controls) and store it in slot 2. Then recall slot 1."
+      },
+      "highlight": "tab_scenes",
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt, klicke auf „Aufnahme“ (oder drücke R), lass ihn zehn Sekunden laufen und klicke noch einmal. Die WAV-Datei landet in den Downloads deines Browsers und bleibt auf deinem Gerät.",
+        "en": "Start the beat, click “Record” (or press R), let it run for ten seconds and click again. The WAV file lands in your browser’s downloads and stays on your device."
+      },
+      "hint": {
+        "de": "Die Aufnahme braucht eine laufende Wiedergabe. Ist sie pausiert, erscheint der Hinweis, zuerst „Start“ zu drücken.",
+        "en": "Recording needs the playback to be running. If it is paused, a note asks you to press “Start” first."
+      },
+      "highlight": "record",
+      "goals": [
+        5,
+        6
+      ]
+    },
+    {
+      "text": {
+        "de": "Gut zu wissen: Fertige Tische findest du in der App unter Datei, Vorlagen-Galerie. Mit Datei, „Speichern unter …“ gibst du deinen Tisch als Datei weiter. Beides gibt es in diesem Übungsfenster nicht.",
+        "en": "Good to know: you find ready-made tables in the app under File, Template gallery. With File, “Save as …” you pass your table on as a file. Neither exists in this practice window."
+      }
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.5,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 110,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "hat",
+        "x": 230,
+        "y": 110,
+        "steps": "0010001000100010"
+      },
+      {
+        "type": "bass",
+        "x": 0,
+        "y": 330
+      },
+      {
+        "type": "arp",
+        "x": 0,
+        "y": -240
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Du hast Rückgängig benutzt",
+        "en": "You used Undo"
+      },
+      "check": {
+        "goal": "event",
+        "name": "undo",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Mindestens sechs Pucks liegen auf dem Tisch",
+        "en": "At least six pucks are on the table"
+      },
+      "check": {
+        "goal": "count_pucks",
+        "min": 6
+      }
+    },
+    {
+      "text": {
+        "de": "Das Tempo liegt zwischen 85 und 105 BPM",
+        "en": "The tempo is between 85 and 105 BPM"
+      },
+      "check": {
+        "goal": "bpm",
+        "min": 85,
+        "max": 105
+      }
+    },
+    {
+      "text": {
+        "de": "Zwei Szenen sind gespeichert",
+        "en": "Two scenes are stored"
+      },
+      "check": {
+        "goal": "scene_saved",
+        "min": 2
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast eine Szene abgerufen",
+        "en": "You recalled a scene"
+      },
+      "check": {
+        "goal": "event",
+        "name": "scene_switch",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast eine WAV-Aufnahme gestartet",
+        "en": "You started a WAV recording"
+      },
+      "check": {
+        "goal": "event",
+        "name": "rec_wav",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Wie bringst du einen soeben gelöschten Puck zurück?",
+        "en": "How do you bring back a puck you just deleted?"
+      },
+      "options": [
+        {
+          "de": "Mit Strg+Z (Rückgängig)",
+          "en": "With Ctrl+Z (Undo)"
+        },
+        {
+          "de": "Die Seite muss neu geladen werden",
+          "en": "The page has to be reloaded"
+        },
+        {
+          "de": "Gelöschte Pucks sind für immer weg",
+          "en": "Deleted pucks are gone for good"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Was merkt sich eine Szene?",
+        "en": "What does a scene remember?"
+      },
+      "options": [
+        {
+          "de": "Nur die Lautstärke des Masters",
+          "en": "Only the volume of the master"
+        },
+        {
+          "de": "Reglerstände, Stumm-Schaltungen und Muster",
+          "en": "Control settings, mutes and patterns"
+        },
+        {
+          "de": "Die WAV-Aufnahme des Tisches",
+          "en": "The WAV recording of the table"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Wie gibst du deinen Tisch an andere weiter?",
+        "en": "How do you pass your table on to others?"
+      },
+      "options": [
+        {
+          "de": "Mit der Taste T",
+          "en": "With the T key"
+        },
+        {
+          "de": "Gar nicht, ein Tisch bleibt im Browser",
+          "en": "Not at all, a table stays in the browser"
+        },
+        {
+          "de": "Über das Datei-Menü: Link zur Szene kopieren oder als Datei speichern",
+          "en": "Via the File menu: copy the link to the scene or save as a file"
+        }
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {
+    "de": "Tisch im Gepäck",
+    "en": "Table to go"
+  }
+}

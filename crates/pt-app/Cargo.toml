@@ -1,0 +1,59 @@
+[package]
+name = "pt-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false # never on crates.io; makes path dependencies without a version acceptable for cargo-deny
+description = "Patchtable – native Oberfläche (egui/eframe)"
+
+[[bin]]
+name = "patchtable"
+path = "src/main.rs"
+
+[dependencies]
+pt-core = { path = "../pt-core" }
+pt-audio = { path = "../pt-audio" }
+pt-vst = { path = "../pt-vst" }
+pt-net = { path = "../pt-net" }
+opus-decoder = "=0.1.1" # pinned (security review E-19): young decoder for foreign Opus packets, update only after review
+parking_lot = "0.12"
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+log.workspace = true
+base64.workspace = true
+crc32fast.workspace = true
+eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts", "persistence"] }
+egui = { version = "0.37", default-features = false }
+dirs = "7"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[build-dependencies]
+embed-resource = "3"
+
+[features]
+default = ["editor"]
+# editor window of the VST3 plugins (implemented for Linux/X11 and Windows; macOS shows a notice)
+editor = ["pt-vst/editor"]
+
+[target.'cfg(target_os = "linux")'.dependencies]
+x11rb = "0.13"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_UI_WindowsAndMessaging", "Win32_System_LibraryLoader", "Win32_Globalization"] }
+
+# Desktop (Windows, Linux, macOS): Fenstersysteme, Barrierefreiheit, native Dateidialoge.
+# rfd does not know Android; there `android::rfd` (system picker via Java) replaces the dialogs.
+[target.'cfg(not(target_os = "android"))'.dependencies]
+# "links" and "clipboard": without this feature egui's open_url does nothing (links in the menu "Help → Website", "Download" …)
+eframe = { version = "0.37", default-features = false, features = ["x11", "wayland", "accesskit", "links", "clipboard"] }
+rfd = "0.18"
+midir = "0.10"
+
+# Android tablets: GameActivity (on-screen keyboard via GameTextInput, unlike NativeActivity).
+# The entry function `android_main` lives in the crate `pt-android` (cdylib); the whole app logic is here.
+[target.'cfg(target_os = "android")'.dependencies]
+eframe = { version = "0.37", default-features = false, features = ["android-game-activity"] }
+android-activity = { version = "0.6", features = ["game-activity"] }
+jni = "0.21"
+android_logger = "0.14"

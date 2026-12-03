@@ -1,0 +1,209 @@
+{
+  "id": "pf-dist-lfo",
+  "level": "beginner",
+  "chapter": "pucks-fx",
+  "kind": "lesson",
+  "title": {
+    "de": "Dist und LFO",
+    "en": "Dist and LFO"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Die DIST verzerrt den Klang. Sie hat Drive, Ton und vier Typen. Der LFO ist ein Modulator: Er dreht von selbst an einem Regler, immer rauf und runter. Das probierst du hier an der DIST aus.",
+    "en": "The DIST distorts the sound. It has drive, tone and four types. The LFO is a modulator: it turns a control on its own, up and down again and again. Here you try it on the DIST."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Der Bass läuft durch eine DIST. Starte den Takt. Der Rand heißt „Drive“: wie stark verzerrt wird. Drehe ihn auf mindestens 75 %.",
+        "en": "The bass runs through a DIST. Start the beat. The rim is called “Drive”: how strongly the sound is distorted. Turn it to at least 75 %."
+      },
+      "hint": {
+        "de": "Mit dem Mausrad über dem Puck geht es auch.",
+        "en": "The mouse wheel over the puck works too."
+      },
+      "highlight": "play",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Ton“. Er färbt die Verzerrung wie eine Klangblende. Drehe ihn unter 30 % und höre, wie sich die Klangfarbe ändert.",
+        "en": "The outer ring is called “Tone”. It colours the distortion like a tone control. Turn it below 30 % and hear how the sound colour changes."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler heißt „Typ“ (Inspector, Reiter „Puck“ → „Klang“). Es gibt vier: Weich rundet die Spitzen ab, Hart schneidet sie ab, Wavefolder faltet sie zurück, Chebyshev erzeugt Obertöne. Wähle „Wavefolder“.",
+        "en": "The third control is called “Type” (inspector, “Puck” tab → “Sound”). There are four: Soft rounds the peaks, Hard clips them, Wavefolder folds them back, Chebyshev adds overtones. Choose “Wavefolder”."
+      },
+      "hint": {
+        "de": "Bei Chebyshev bedeutet Drive die Menge der Obertöne. Probiere ihn ruhig aus.",
+        "en": "With Chebyshev, drive means the amount of overtones. Feel free to try it."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen LFO (Reiter „Modulation“) dicht neben die DIST, näher an ihr als am Bass. Der LFO bewegt den Hauptregler des nächsten Pucks: Bei der DIST ist das der Drive.",
+        "en": "Place an LFO (“Modulation” tab) right next to the DIST, closer to it than to the bass. The LFO moves the main control of the nearest puck: for the DIST that is the drive."
+      },
+      "hint": {
+        "de": "Der LFO liegt im Weg, wenn er näher am Bass sitzt: Dann bewegt er den Bass. Schiebe ihn auf die Seite der DIST, die vom Bass wegzeigt.",
+        "en": "If the LFO is closer to the bass it moves the bass instead. Put it on the side of the DIST that faces away from the bass."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des LFO heißt „Rate“: wie schnell er schwingt. Drehe ihn unter 25 %: Der Drive wandert langsam auf und ab.",
+        "en": "The rim of the LFO is called “Rate”: how fast it swings. Turn it below 25 %: the drive slowly moves up and down."
+      },
+      "goals": [
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Tiefe“: wie weit er den Regler bewegt. Drehe ihn auf mindestens 70 %, damit du die Bewegung gut hörst.",
+        "en": "The outer ring is called “Depth”: how far it moves the control. Turn it to at least 70 % so you can hear the movement well."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": 200,
+        "y": 230,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -330,
+        "y": 100
+      },
+      {
+        "type": "dist",
+        "x": -190,
+        "y": 100,
+        "a": 0.4,
+        "b": 0.6,
+        "c": 0.1
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Drive der DIST steht auf mindestens 75 %",
+        "en": "The drive of the DIST is at least 75 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "dist",
+        "which": "a",
+        "min": 0.75
+      }
+    },
+    {
+      "text": {
+        "de": "Der Ton der DIST steht unter 30 %",
+        "en": "The tone of the DIST is below 30 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "dist",
+        "which": "b",
+        "max": 0.3
+      }
+    },
+    {
+      "text": {
+        "de": "Die DIST hat den Typ Wavefolder",
+        "en": "The DIST is set to Wavefolder"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "dist",
+        "which": "c",
+        "min": 0.5,
+        "max": 0.74
+      }
+    },
+    {
+      "text": {
+        "de": "Ein LFO bewegt die DIST",
+        "en": "An LFO moves the DIST"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "lfo",
+        "to": "dist"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Rate des LFO steht unter 25 %",
+        "en": "The LFO rate is below 25 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "lfo",
+        "which": "a",
+        "max": 0.25
+      }
+    },
+    {
+      "text": {
+        "de": "Die Tiefe des LFO steht auf mindestens 70 %",
+        "en": "The LFO depth is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "lfo",
+        "which": "b",
+        "min": 0.7
+      }
+    }
+  ],
+  "badge": {
+    "de": "Verzerrer und Schwinger",
+    "en": "Distortion and swing"
+  }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream description for Flatpak and AppImage. @VERSION@ and @DATE@ are filled in by tools/ci/lib-linux-meta.sh during the build. -->
+<component type="desktop-application">
+  <id>net.patchtable.Patchtable</id>
+  <name>Patchtable</name>
+  <summary>Virtual music table</summary>
+  <summary xml:lang="de">Virtueller Musiktisch</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="net.patchtable">
+    <name>Patchtable.net</name>
+  </developer>
+  <description>
+    <p>Place pucks on a table, connect them with cables and make music: sound sources, effects, modulators, samples and VST3 plugins. Works completely offline, without telemetry.</p>
+    <p xml:lang="de">Pucks auf den Tisch legen, mit Kabeln verbinden und Musik machen: Klangquellen, Effekte, Modulatoren, Samples und VST3-Plugins. Läuft komplett offline: keine Konten, keine Telemetrie.</p>
+    <p>This is a beta version for testing: there may be bugs and changes.</p>
+    <p xml:lang="de">Dies ist eine Beta-Version zum Testen: Es kann Fehler und Änderungen geben.</p>
+  </description>
+  <launchable type="desktop-id">net.patchtable.Patchtable.desktop</launchable>
+  <url type="homepage">https://patchtable.net</url>
+  <url type="vcs-browser">https://github.com/Patchtable/Patchtable</url>
+  <provides>
+    <binary>patchtable</binary>
+  </provides>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Music</category>
+  </categories>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">760</display_length>
+  </requires>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="@VERSION@" date="@DATE@" type="development" />
+  </releases>
+</component>

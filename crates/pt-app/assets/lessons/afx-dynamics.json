@@ -1,0 +1,290 @@
+{
+  "id": "afx-dynamics",
+  "level": "advanced",
+  "chapter": "adv-fx",
+  "kind": "lesson",
+  "title": {
+    "de": "Dynamik und Tonhöhe: Comp, Sidechain, Pitch und Slave",
+    "en": "Dynamics and pitch: comp, sidechain, pitch and slave"
+  },
+  "minutes": 11,
+  "intro": {
+    "de": "Vier Pucks, die den Pegel und die Tonhöhe formen: Der Comp bändigt Spitzen, der Sidechain lässt den Bass pumpen, der Pitch verschiebt den Arp, und der Slave mischt Gruppen. Du lernst, was jeder Regler tut und wo das Band des Sidechains sitzt.",
+    "en": "Four pucks that shape level and pitch: the comp tames peaks, the sidechain makes the bass pump, the pitch shifts the arp, and the slave mixes groups. You learn what each control does and where the sidechain’s band sits."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Der COMP links oben bändigt die Snare. Rand a heißt „Schwelle“: Je tiefer, desto mehr greift er ein. Außenring b heißt „Ratio“: wie stark er drückt. Im Inspector gleicht c als „Makeup“ die verlorene Lautstärke aus. Schwelle höchstens 20 %, Ratio und Makeup mindestens 70 % bzw. 60 %. Starte den Takt.",
+        "en": "The COMP at the top left tames the snare. The rim a is called “Threshold”: the lower, the more it intervenes. The outer ring b is called “Ratio”: how strongly it pushes. In the inspector c is the “Makeup” that makes up for the lost loudness. Threshold 20 % at most, ratio at least 70 %, makeup at least 60 %. Start the beat."
+      },
+      "highlight": "comp",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der SIDECHAIN unten links lässt den Bass im Takt der Kick atmen. Rand a heißt „Tiefe“: Wie weit der Bass absinkt. Außenring b heißt „Release“: Wie lange der Bass braucht, um zurückzukommen. Stelle die Tiefe auf mindestens 90 % und den Release auf mindestens 70 %.",
+        "en": "The SIDECHAIN at the bottom left makes the bass breathe with the kick. The rim a is called “Depth”: how far the bass dips. The outer ring b is called “Release”: how long the bass takes to come back. Set the depth to at least 90 % and the release to at least 70 %."
+      },
+      "hint": {
+        "de": "Der Sidechain hat keinen dritten Regler. Den Auslöser stellst du ab Experte im Reiter „Mehr“ ein; ohne Wahl reagiert er auf die Kicks.",
+        "en": "The sidechain has no third control. From Expert level you set the trigger in the tab “Mehr” (more); without a choice it reacts to the kicks."
+      },
+      "highlight": "sidechain",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle den Sidechain an. Im Inspector, Reiter „Klang“, Abschnitt „Variante“, wählst du das „Band“: „Alles“ ist die Vorgabe, dazu gibt es „Tiefen“ und „Höhen“. Das Band bestimmt, welchen Teil des Signals der Sidechain absenkt. Wähle „Tiefen“.",
+        "en": "Select the sidechain. In the inspector, tab “Klang” (tone), section “Variante” (variant), you pick the “Band”: “Alles” (all) is the default, plus “Tiefen” (lows) and “Höhen” (highs). The band decides which part of the signal the sidechain lowers. Pick “Tiefen” (lows)."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Der PITCH unten rechts verschiebt den Arp um bis zu eine Oktave nach oben oder unten. Rand a heißt „Tonhöhe“ (die Mitte ist unverändert), Außenring b „Mix“ (Original gegen verschobenes Signal), im Inspector ist c die „Fein“-Abstimmung. Stelle a auf höchstens 25 %, b auf mindestens 80 % und c auf mindestens 70 %.",
+        "en": "The PITCH at the bottom right shifts the arp by up to one octave up or down. The rim a is called “Pitch” (the middle is unchanged), the outer ring b “Mix” (original against shifted signal), and in the inspector c is the “Fine” tuning. Set a to 25 % at most, b to at least 80 % and c to at least 70 %."
+      },
+      "hint": {
+        "de": "Mit Mix 100 % hörst du nur das verschobene Signal; bei weniger liegt es als Harmonie über dem Original.",
+        "en": "With mix at 100 % you hear only the shifted signal; with less it sits on top of the original like a harmony."
+      },
+      "highlight": "pitch",
+      "goals": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Der SLAVE oben rechts fasst die Kick zu einer Untermischung zusammen. Rand a heißt „Lautstärke“, Außenring b „Panorama“ (links bis rechts). Stelle die Lautstärke auf höchstens 60 % und das Panorama auf mindestens 80 %.",
+        "en": "The SLAVE at the top right gathers the kick into a submix. The rim a is called “Volume”, the outer ring b “Pan” (left to right). Set the volume to 60 % at most and the pan to at least 80 %."
+      },
+      "hint": {
+        "de": "Jeder Slave hat eine Taste von 2 bis 9, die du im Inspector wählst. Strg plus diese Zifferntaste schaltet ihn stumm. Es gibt höchstens acht Slaves.",
+        "en": "Every slave has a key from 2 to 9 that you choose in the inspector. Ctrl plus that digit key mutes it. There are at most eight slaves."
+      },
+      "highlight": "bus",
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "snare",
+        "x": -380,
+        "y": -200,
+        "steps": "0000100000001000"
+      },
+      {
+        "type": "comp",
+        "x": -190,
+        "y": -200
+      },
+      {
+        "type": "kick",
+        "x": 380,
+        "y": -200,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bus",
+        "x": 190,
+        "y": -200
+      },
+      {
+        "type": "bass",
+        "x": -380,
+        "y": 200,
+        "steps": "1010101110101010",
+        "notes": [
+          0,
+          null,
+          0,
+          null,
+          3,
+          null,
+          0,
+          5,
+          3,
+          null,
+          0,
+          null,
+          7,
+          null,
+          5,
+          null
+        ]
+      },
+      {
+        "type": "sidechain",
+        "x": -190,
+        "y": 200
+      },
+      {
+        "type": "arp",
+        "x": 380,
+        "y": 200
+      },
+      {
+        "type": "pitch",
+        "x": 190,
+        "y": 200
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Comp: Schwelle höchstens 20 %, Ratio mindestens 70 %",
+        "en": "Comp: threshold 20 % at most, ratio at least 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "comp",
+            "which": "a",
+            "max": 0.2
+          },
+          {
+            "goal": "param",
+            "puck": "comp",
+            "which": "b",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Comp: Makeup mindestens 60 %",
+        "en": "Comp: makeup at least 60 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "comp",
+        "which": "c",
+        "min": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "Sidechain: Tiefe ab 90 %, Release ab 70 %",
+        "en": "Sidechain: depth from 90 %, release from 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "sidechain",
+            "which": "a",
+            "min": 0.9
+          },
+          {
+            "goal": "param",
+            "puck": "sidechain",
+            "which": "b",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Sidechain: Band „Tiefen“",
+        "en": "Sidechain: band “Lows”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "sidechain",
+        "key": "band",
+        "min": 1,
+        "max": 1,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Pitch: Tonhöhe tief (bis 25 %), Mix ab 80 %",
+        "en": "Pitch: pitch low (up to 25 %), mix from 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "pitch",
+            "which": "a",
+            "max": 0.25
+          },
+          {
+            "goal": "param",
+            "puck": "pitch",
+            "which": "b",
+            "min": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Pitch: Fein ab 70 %",
+        "en": "Pitch: fine from 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "pitch",
+        "which": "c",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Slave: Lautstärke bis 60 %, Panorama ab 80 %",
+        "en": "Slave: volume up to 60 %, pan from 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "bus",
+            "which": "a",
+            "max": 0.6
+          },
+          {
+            "goal": "param",
+            "puck": "bus",
+            "which": "b",
+            "min": 0.8
+          }
+        ]
+      }
+    }
+  ],
+  "badge": {
+    "de": "Dynamik-Profi",
+    "en": "Dynamics pro"
+  }
+}

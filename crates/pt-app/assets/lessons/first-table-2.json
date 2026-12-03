@@ -1,0 +1,122 @@
+{
+  "id": "first-table-2",
+  "level": "beginner",
+  "chapter": "first-table",
+  "kind": "lesson",
+  "title": {
+    "de": "Drehen verändert den Klang",
+    "en": "Turning changes the sound"
+  },
+  "minutes": 6,
+  "intro": {
+    "de": "Jeder Puck hat zwei Regler direkt am Puck: den Rand und den Außenring. Auf dem Tisch liegen eine Kick, eine Hat und ein Bass. Am Bass probierst du beide Regler aus, während der Takt läuft.",
+    "en": "Every puck has two controls right on the puck: the rim and the outer ring. The table holds a Kick, a Hat and a Bass. You try both controls on the Bass while the beat runs."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Du hörst Kick und Hat, dazu den Bass.",
+        "en": "Start the beat with “Start”. You hear the Kick and the Hat, plus the Bass."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Greife den Rand des Basses und drehe ihn im Uhrzeigersinn, bis der Regler fast voll steht. Der Rand heißt beim Bass „Noten“: Je weiter du drehst, desto mehr Töne spielt er.",
+        "en": "Grab the rim of the Bass and turn it clockwise until the control is almost full. On the Bass the rim is called “Notes”: the further you turn, the more notes it plays."
+      },
+      "hint": {
+        "de": "Ziehe mit der Maus im Kreis um die Mitte des Pucks. Der helle Bogen am Puck zeigt die Stellung. Auf dem Tablet drehst du mit zwei Fingern über dem Puck.",
+        "en": "Drag the mouse in a circle around the middle of the puck. The bright arc on the puck shows the setting. On a tablet turn with two fingers over the puck."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Drehe nun den Außenring des Basses fast ganz zurück (höchstens ein Fünftel). Der Außenring heißt beim Bass „Cutoff“: Zurückgedreht klingt der Bass dumpf, aufgedreht hell. Hör zu, wie sich der Klang ändert.",
+        "en": "Now turn the outer ring of the Bass almost all the way back (one fifth at most). On the Bass the outer ring is called “Cutoff”: turned back the Bass sounds dull, turned up it sounds bright. Listen to how the sound changes."
+      },
+      "hint": {
+        "de": "Der Außenring ist der dünne Ring um den Rand. Er stellt den zweiten Regler ein. Bei jedem Puck heißen die beiden Regler anders, das lernst du in den nächsten Lektionen.",
+        "en": "The outer ring is the thin ring around the rim. It sets the second control. Every puck names its two controls differently; you will learn them in the next lessons."
+      },
+      "goals": [
+        2
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "hat",
+        "x": 230,
+        "y": 130,
+        "steps": "0010001000100010"
+      },
+      {
+        "type": "bass",
+        "x": 0,
+        "y": -210
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand des Basses steht fast voll (ab 80 %)",
+        "en": "The rim of the Bass is almost full (80 % or more)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "bass",
+        "which": "a",
+        "min": 0.8,
+        "max": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Basses steht fast ganz zurück (höchstens 20 %)",
+        "en": "The outer ring of the Bass is almost all the way back (20 % at most)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "bass",
+        "which": "b",
+        "max": 0.2
+      }
+    }
+  ],
+  "badge": {
+    "de": "Reglerhand",
+    "en": "Steady hand"
+  }
+}

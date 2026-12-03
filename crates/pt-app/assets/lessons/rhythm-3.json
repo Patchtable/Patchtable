@@ -1,0 +1,144 @@
+{
+  "id": "rhythm-3",
+  "level": "beginner",
+  "chapter": "rhythm",
+  "kind": "lesson",
+  "title": {
+    "de": "Tempo tippen und stumm schalten",
+    "en": "Tap the tempo and mute"
+  },
+  "minutes": 6,
+  "intro": {
+    "de": "Das Tempo bestimmt der Master in der Mitte des Tisches. Du kannst es drehen oder im Takt mitklopfen. Mit „Stumm“ nimmst du einzelne Stimmen kurz aus dem Mix, ohne etwas zu löschen.",
+    "en": "The master in the middle of the table sets the tempo. You can turn it or tap along. With “Mute” you take single voices out of the mix for a moment without deleting anything."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Der Beat läuft noch recht langsam, mit rund 81 BPM.",
+        "en": "Start the beat with “Start”. It still runs quite slowly, at about 81 BPM."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Klopfe das Tempo: Tippe mindestens vier Mal im gleichmäßigen Takt auf die Taste T. Der Tisch übernimmt dein Tempo.",
+        "en": "Tap the tempo: press the T key at least four times in a steady rhythm. The table takes over your tempo."
+      },
+      "hint": {
+        "de": "Etwa zwei Tipper pro Sekunde ergeben rund 120 BPM. Oder wähle den Master in der Mitte aus und tippe im Inspector auf „Tempo tippen“.",
+        "en": "About two taps per second give roughly 120 BPM. Or select the master in the middle and tap “Tap tempo” in the inspector."
+      },
+      "highlight": "master",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Liegt das Tempo noch nicht zwischen 100 und 160 BPM, drehe den Rand des Masters, bis die Anzeige im Bereich steht.",
+        "en": "If the tempo is not between 100 and 160 BPM yet, turn the rim of the master until the display is in that range."
+      },
+      "highlight": "clock",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle die Hat aus und drücke M. Sie ist jetzt stumm: Du hörst sie nicht mehr, aber sie bleibt liegen. Lass sie für dieses Ziel stumm.",
+        "en": "Select the hat and press M. It is muted now: you no longer hear it, but it stays on the table. Leave it muted for this goal."
+      },
+      "hint": {
+        "de": "Wenn die Maus kurz auf dem Puck ruht, erscheint darüber eine kleine Leiste mit S, M und B. Ein Klick auf M schaltet ebenfalls stumm.",
+        "en": "When the mouse rests on a puck for a moment, a small bar with S, M and B appears above it. Clicking M mutes as well."
+      },
+      "highlight": "hat",
+      "goals": [
+        3
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.1,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 110,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "snare",
+        "x": 230,
+        "y": 110,
+        "steps": "0000100000001000"
+      },
+      {
+        "type": "hat",
+        "x": 0,
+        "y": -240,
+        "steps": "0010001000100010"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast das Tempo mindestens vier Mal getippt",
+        "en": "You tapped the tempo at least four times"
+      },
+      "check": {
+        "goal": "event",
+        "name": "tap_tempo",
+        "min": 4
+      }
+    },
+    {
+      "text": {
+        "de": "Das Tempo liegt zwischen 100 und 160 BPM",
+        "en": "The tempo is between 100 and 160 BPM"
+      },
+      "check": {
+        "goal": "bpm",
+        "min": 100,
+        "max": 160
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat ist stumm",
+        "en": "The Hat is muted"
+      },
+      "check": {
+        "goal": "mute",
+        "puck": "hat",
+        "on": true
+      }
+    }
+  ],
+  "badge": {
+    "de": "Taktgeber",
+    "en": "Pace setter"
+  }
+}

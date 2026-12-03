@@ -1,0 +1,76 @@
+{
+  "id": "rhythm-time-1",
+  "level": "expert",
+  "chapter": "rhythm-time",
+  "kind": "lesson",
+  "title": {"de":"Chance und Ratchets","en":"Chance and ratchets"},
+  "minutes": 10,
+  "intro": {"de":"Jeder Schritt eines Rings kann mit einer Wahrscheinlichkeit spielen und in kleine Wiederholungen („Ratchets“) zerfallen. So lebt eine Hi-Hat, ohne dass du ein neues Muster zeichnest. Der Zufall ist festgelegt: Wiedergabe, Export und MIDI-Datei treffen dieselben Entscheidungen.","en":"Every step of a ring can play with a probability and split into small repeats (“ratchets”). That way a hi-hat comes alive without drawing a new pattern. The dice are fixed: playback, export and MIDI file make the same decisions."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“. Die Hat spielt jeden Schritt.","en":"Start the beat with “Play”. The Hat plays every step."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Wähle die Hat an. Über dem Schritt-Raster im Inspector stellst du ein, was ein Klick tut: „An/Aus“, „Chance“ oder „Ratchets“. Wähle „Chance“.","en":"Select the Hat. Above the step grid in the inspector you choose what a click does: “On/Off”, “Chance” or “Ratchets”. Pick “Chance”."},
+      "highlight": "steps"
+    },
+    {
+      "text": {"de":"Klicke Schritt 3 der Hat so oft an, bis die Chance höchstens 50 % ist (100 → 75 → 50 → 25 %). Schritt 11 stellst du auf höchstens 75 %.","en":"Click step 3 of the Hat until the chance is 50 % at most (100 → 75 → 50 → 25 %). Set step 11 to 75 % at most."},
+      "hint": {"de":"Die Füllhöhe im Raster und ein Bogen im Step-Ring zeigen die Chance. Umschalt klickt rückwärts.","en":"The fill height in the grid and an arc on the step ring show the chance. Shift clicks backwards."},
+      "goals": [1,2]
+    },
+    {
+      "text": {"de":"Wechsle auf „Ratchets“. Schritt 8 der Hat bekommt mindestens 3 Anschläge, Schritt 13 der Snare mindestens 2.","en":"Switch to “Ratchets”. Step 8 of the Hat gets at least 3 hits, step 13 of the Snare at least 2."},
+      "hint": {"de":"Ratchets zeigt der Ring als kleine Punkte zur Mitte. „Zurücksetzen“ verwirft nur die gerade gewählte Art.","en":"The ring shows ratchets as small dots towards the centre. “Reset” clears only the kind currently selected."},
+      "goals": [3,4]
+    },
+    {
+      "text": {"de":"Höre zu: Die Hat variiert von Takt zu Takt, aber jede Wiederholung klingt beim Export genauso wie live.","en":"Listen: the Hat varies from bar to bar, but every repeat sounds the same in the export as live."},
+      "goals": [5]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4727272727272727,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-340,"y":200,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"hat","x":340,"y":-130,"a":0.14,"b":0.15,"c":0.5,"level":0.8,"mute":false,"steps":"1111111111111111"},
+      {"type":"snare","x":340,"y":190,"a":0.14,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"0000100000001000"}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Hat, Schritt 3: Chance höchstens 50 %","en":"Hat, step 3: chance 50 % at most"},
+      "check": {"goal":"stepattr","puck":"hat","attr":"prob","index":3,"max":50}
+    },
+    {
+      "text": {"de":"Hat, Schritt 11: Chance höchstens 75 %","en":"Hat, step 11: chance 75 % at most"},
+      "check": {"goal":"stepattr","puck":"hat","attr":"prob","index":11,"max":75}
+    },
+    {
+      "text": {"de":"Hat, Schritt 8: mindestens 3 Ratchets","en":"Hat, step 8: at least 3 ratchets"},
+      "check": {"goal":"stepattr","puck":"hat","attr":"rat","index":8,"min":3}
+    },
+    {
+      "text": {"de":"Snare, Schritt 13: mindestens 2 Ratchets","en":"Snare, step 13: at least 2 ratchets"},
+      "check": {"goal":"stepattr","puck":"snare","attr":"rat","index":13,"min":2}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Würfeln mit Verstand","en":"Dice with a plan"}
+}

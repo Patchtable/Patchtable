@@ -1,0 +1,98 @@
+{
+  "id": "mod-dynamics-3",
+  "level": "expert",
+  "chapter": "mod-dynamics",
+  "kind": "lesson",
+  "title": {"de":"Follow, Ducking und Sidechain: Platz schaffen","en":"Follow, ducking and sidechain: making room"},
+  "minutes": 13,
+  "intro": {"de":"Wenn alles gleichzeitig laut ist, braucht der Mix Platz. Dafür gibt es drei Wege: Ducking aus dem Mixer (ein Kanal weicht einem anderen), den SIDECHAIN-Puck mit wählbarem Auslöser und FOLLOW, der die Lautstärke einer Quelle misst und mit negativer Tiefe einen Regler absenkt.","en":"When everything is loud at once, the mix needs room. There are three ways: ducking from the mixer (one channel yields to another), the SIDECHAIN puck with a trigger you choose, and FOLLOW, which measures a source’s loudness and, with negative depth, lowers a control."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Öffne den Reiter „Mixer“. Beim Kanal des Basses wählst du bei „Duck“ die Kick als Auslöser und drehst die Tiefe auf. Der Bass duckt nun bei jedem Kick-Schlag.","en":"Open the “Mixer” tab. On the Bass channel pick the Kick as trigger under “Duck” and raise the depth. The Bass now dips on every Kick hit."},
+      "hint": {"de":"Dasselbe findest du im Inspector des Basses unter „Eigenschaften → Ducking“.","en":"You find the same in the Bass inspector under “Properties → Ducking”."},
+      "highlight": "tab_mixer",
+      "goals": [1]
+    },
+    {
+      "text": {"de":"Lege einen SIDECHAIN (Reiter „Klang & Mix“) neben das Pad links oben, damit das Pad hindurchläuft.","en":"Place a SIDECHAIN (“Tone & mix” tab) next to the Pad at the top left so the Pad runs through it."},
+      "highlight": "sidechain",
+      "goals": [2,3]
+    },
+    {
+      "text": {"de":"Öffne den Inspector des SIDECHAIN und wähle unter „Eigenschaften → Auslöser“ die Snare statt der Standard-Kicks. Das Pad atmet nun mit der Snare.","en":"Open the SIDECHAIN inspector and pick the Snare under “Properties → Trigger” instead of the default kicks. The Pad now breathes with the Snare."},
+      "highlight": "props",
+      "goals": [4]
+    },
+    {
+      "text": {"de":"Lege FOLLOW (Reiter „Modulation“) neben den Hall rechts oben. Wähle unter „Ziel“ den Pegel des Halls.","en":"Place FOLLOW (“Modulation” tab) next to the reverb at the top right. Under “Target” pick the reverb’s level."},
+      "hint": {"de":"FOLLOW misst die Quellen, die in sein Ziel laufen. Hier ist das die Snare.","en":"FOLLOW measures the sources that run into its target. Here that is the Snare."},
+      "highlight": "follow",
+      "goals": [5]
+    },
+    {
+      "text": {"de":"Stelle die Tiefe von FOLLOW (Außenring) unter die Mitte, auf höchstens 35 %. Negative Tiefe bedeutet: laut → Regler runter. Der Hall weicht dem Snare-Schlag und blüht in den Pausen auf.","en":"Set FOLLOW’s depth (outer ring) below the middle, to 35 % at most. Negative depth means: loud → control down. The reverb yields to the snare hit and blooms in the gaps."},
+      "goals": [6]
+    },
+    {
+      "text": {"de":"Höre dir alle drei Arten von Platz an.","en":"Listen to all three kinds of room."},
+      "goals": [7]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.38181818181818183,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-340,"y":200,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"bass","x":-340,"y":0,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]},
+      {"type":"pad","x":-340,"y":-210,"a":0.3,"b":0.4,"c":0.5,"level":0.8,"mute":false},
+      {"type":"snare","x":340,"y":40,"a":0.14,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"0000100000001000"},
+      {"type":"reverb","x":340,"y":-170,"a":0.5,"b":0.5,"c":0.5,"level":0.8,"mute":false,"bypass":false}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Der Bass duckt auf einen Auslöser (Mixer)","en":"The Bass ducks to a trigger (mixer)"},
+      "check": {"goal":"duck","puck":"bass"}
+    },
+    {
+      "text": {"de":"Ein SIDECHAIN liegt auf dem Tisch","en":"A SIDECHAIN is on the table"},
+      "check": {"goal":"puck","type":"sidechain"}
+    },
+    {
+      "text": {"de":"Das Pad läuft durch den SIDECHAIN","en":"The Pad runs through the SIDECHAIN"},
+      "check": {"goal":"cable","from":"pad","to":"sidechain"}
+    },
+    {
+      "text": {"de":"Der SIDECHAIN hat einen gewählten Auslöser","en":"The SIDECHAIN has a chosen trigger"},
+      "check": {"goal":"sidechain","puck":"sidechain"}
+    },
+    {
+      "text": {"de":"FOLLOW bewegt den Pegel des Halls","en":"FOLLOW moves the reverb’s level"},
+      "check": {"goal":"mod","from":"follow","to":"reverb","param":"level"}
+    },
+    {
+      "text": {"de":"FOLLOW: Tiefe negativ (höchstens 35 %)","en":"FOLLOW: depth negative (35 % at most)"},
+      "check": {"goal":"param","puck":"follow","which":"b","max":0.35}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Platz für die Kick","en":"Room for the kick"}
+}

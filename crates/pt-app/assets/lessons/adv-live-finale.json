@@ -1,0 +1,31 @@
+{
+  "id": "adv-live-finale",
+  "level": "advanced",
+  "chapter": "advanced-live",
+  "kind": "finale",
+  "title": {"de": "Dein Live-Set", "en": "Your live set"},
+  "minutes": 12,
+  "intro": {"de": "Zum Abschluss machst du den Tisch live-fertig: zwei Szenen, eine Bewegung, ein Lieblingspuck in der Bank und der Weg zum Export. Danach drei Fragen.", "en": "To finish, you get the table ready for live use: two scenes, a motion, a favourite puck in the bank and the way to export. Then come three questions."},
+  "steps": [
+    {"text": {"de": "Starte den Takt. Speichere den Grundzustand als Szene 1 (Umschalt+1). Verändere dann den Tisch (zum Beispiel Bass stumm, Arp lauter) und speichere Szene 2 (Umschalt+2). Rufe eine Szene mit Taste 1 oder 2 ab.", "en": "Start the beat. Save the base state as scene 1 (Shift+1). Then change the table (for example mute the bass, turn the arp up) and save scene 2 (Shift+2). Recall a scene with key 1 or 2."}, "highlight": "tab_scenes", "goals": [0, 1]},
+    {"text": {"de": "Nimm eine Bewegung auf: Reiter „Bewegung“, „● Bewegung aufnehmen“, dann am Filter drehen.", "en": "Record a motion: “Motion” tab, “● Record motion”, then turn the filter."}, "highlight": "tab_auto", "goals": [2]},
+    {"text": {"de": "Lege deinen Lieblings-Puck in die Bank (Inspector: „In Bank“).", "en": "Put your favourite puck in the bank (inspector: “To bank”)."}, "highlight": "bank", "goals": [3]},
+    {"text": {"de": "Öffne mit Strg+K den Befehl „Stems exportieren“. Der Dialog rechnet jede Quelle mit ihrer Effektkette als eigene WAV-Datei in eine ZIP; unter „Ende“ gibt es den nahtlosen Loop. Du musst nicht exportieren, das Öffnen genügt. In der vollen App schreibt „Datei → Loop exportieren“ die Gesamtmischung als eine nahtlose WAV-Datei.", "en": "Open the “Export stems” command with Ctrl+K. The dialog renders every source with its effect chain as its own WAV file into a ZIP; under “End” there is the seamless loop. You do not have to export, opening is enough. In the full app “File → Export loop” writes the full mix as one seamless WAV file."}, "hint": {"de": "Die ZIP enthält die Gesamtmischung, je Quelle eine Datei, info.txt (Tempo, Tonart, Pegel) und szene.json. Stumme Quellen fehlen.", "en": "The ZIP holds the full mix, one file per source, info.txt (tempo, key, levels) and szene.json. Muted sources are left out."}, "highlight": "commands", "goals": [4]},
+    {"text": {"de": "Schließe den Dialog und höre dein Set noch einmal an.", "en": "Close the dialog and listen to your set once more."}, "highlight": "play", "goals": [5]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -120, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 200, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "filter", "x": 330, "y": 250, "a": 0.6, "b": 0.25, "c": 0.17, "level": 0.8, "mute": false, "bypass": false, "steps": null}, {"type": "arp", "x": 160, "y": -180, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "pad", "x": -120, "y": 320, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "reverb", "x": 420, "y": -120, "a": 0.5, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "bypass": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Mindestens zwei Szenen sind gespeichert", "en": "At least two scenes are saved"}, "check": {"goal": "scene_saved", "min": 2}},
+    {"text": {"de": "Du hast eine Szene abgerufen", "en": "You recalled a scene"}, "check": {"goal": "event", "name": "scene_switch"}},
+    {"text": {"de": "Mindestens eine Bewegung ist aufgenommen", "en": "At least one motion is recorded"}, "check": {"goal": "motion", "min": 1}},
+    {"text": {"de": "Die Bank enthält einen Eintrag", "en": "The bank holds an entry"}, "check": {"goal": "bank", "min": 1}},
+    {"text": {"de": "Du hast das Export-Fenster geöffnet", "en": "You opened the export window"}, "check": {"goal": "event", "name": "export"}},
+    {"text": {"de": "Es klingt", "en": "It sounds"}, "check": {"goal": "heard", "min_db": -25}}
+  ],
+  "quiz": [
+    {"q": {"de": "Was merkt sich eine Szene?", "en": "What does a scene remember?"}, "options": [{"de": "Alles, auch Positionen und Kabel", "en": "Everything, including positions and cables"}, {"de": "Regler, Stumm/Bypass und Muster der Pucks sowie Tempo, Lautstärke und Swing, aber nicht Positionen, Kabel und Typen", "en": "Controls, mute/bypass and patterns of the pucks plus tempo, volume and swing, but not positions, cables or types"}, {"de": "Nur das Tempo", "en": "Only the tempo"}], "correct": 1},
+    {"q": {"de": "Was enthält die ZIP-Datei des Stem-Exports?", "en": "What does the ZIP file of the stem export contain?"}, "options": [{"de": "Je Quelle eine WAV-Datei, dazu die Gesamtmischung, info.txt und szene.json", "en": "One WAV file per source, plus the full mix, info.txt and szene.json"}, {"de": "Nur eine einzige MP3-Datei", "en": "Only a single MP3 file"}, {"de": "Nur die Szenen als Bilder", "en": "Only the scenes as pictures"}], "correct": 0},
+    {"q": {"de": "Wann beginnt die Aufnahme einer Bewegung?", "en": "When does the recording of a motion begin?"}, "options": [{"de": "Sofort beim Klick, auch bei Pause", "en": "Immediately on click, even when paused"}, {"de": "Am nächsten Taktanfang, bei laufender Wiedergabe", "en": "At the next bar start, while playback runs"}, {"de": "Erst nach dem Export", "en": "Only after the export"}], "correct": 1}
+  ],
+  "badge": {"de": "Live-Set steht", "en": "Live set ready"}
+}

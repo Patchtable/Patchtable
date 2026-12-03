@@ -1,0 +1,175 @@
+{
+ "id": "xmidi-finale",
+ "level": "expert",
+ "chapter": "ex-midi",
+ "kind": "finale",
+ "title": {
+  "de": "MIDI für Experten: der Test",
+  "en": "MIDI for experts: the test"
+ },
+ "minutes": 6,
+ "intro": {
+  "de": "Du legst den Bass auf einen Kanal, öffnest den MIDI-Export und beantwortest drei Fragen.",
+  "en": "You put the bass on a channel, open the MIDI export and answer three questions."
+ },
+ "steps": [
+  {
+   "text": {
+    "de": "Gib dem BASS einen MIDI-Kanal (Inspector, Eigenschaften) und öffne den MIDI-Export (Datei → Exportieren → MIDI). Starte den Takt.",
+    "en": "Give the BASS a MIDI channel (inspector, properties) and open the MIDI export (File → Export → MIDI). Start the beat."
+   },
+   "highlight": "props",
+   "goals": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "start": {
+  "v": 4,
+  "key": 9,
+  "scale": "minor",
+  "prog": "off",
+  "master": {
+   "a": 0.4,
+   "b": 0.8,
+   "c": 0
+  },
+  "pucks": [
+   {
+    "type": "kick",
+    "x": -380,
+    "y": 200,
+    "steps": "1000100010001000"
+   },
+   {
+    "type": "bass",
+    "x": -380,
+    "y": -200,
+    "steps": "1010101110101010",
+    "notes": [
+     0,
+     null,
+     0,
+     null,
+     3,
+     null,
+     0,
+     5,
+     3,
+     null,
+     0,
+     null,
+     7,
+     null,
+     5,
+     null
+    ]
+   }
+  ]
+ },
+ "goals": [
+  {
+   "text": {
+    "de": "Der BASS hat einen MIDI-Kanal",
+    "en": "The BASS has a MIDI channel"
+   },
+   "check": {
+    "goal": "ex",
+    "puck": "bass",
+    "key": "ch",
+    "min": 1,
+    "max": 16
+   }
+  },
+  {
+   "text": {
+    "de": "Das MIDI-Export-Fenster war offen",
+    "en": "The MIDI export window was open"
+   },
+   "check": {
+    "goal": "event",
+    "name": "export_midi"
+   }
+  },
+  {
+   "text": {
+    "de": "Der Takt läuft",
+    "en": "The beat is running"
+   },
+   "check": {
+    "goal": "playing"
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "de": "Auf welchem Kanal liegt das Schlagzeug in der exportierten MIDI-Datei?",
+    "en": "On which channel are the drums in the exported MIDI file?"
+   },
+   "options": [
+    {
+     "de": "Kanal 1",
+     "en": "Channel 1"
+    },
+    {
+     "de": "Kanal 10",
+     "en": "Channel 10"
+    },
+    {
+     "de": "Kanal 16",
+     "en": "Channel 16"
+    }
+   ],
+   "correct": 1
+  },
+  {
+   "q": {
+    "de": "Was macht „Noten ausgeben“?",
+    "en": "What does “Output notes” do?"
+   },
+   "options": [
+    {
+     "de": "Es schickt die Muster der Pucks im Takt der Engine an einen MIDI-Ausgang",
+     "en": "It sends the pucks’ patterns to a MIDI output in the engine’s time"
+    },
+    {
+     "de": "Es druckt die Noten",
+     "en": "It prints the notes"
+    },
+    {
+     "de": "Es speichert die Noten im Tisch",
+     "en": "It saves the notes in the table"
+    }
+   ],
+   "correct": 0
+  },
+  {
+   "q": {
+    "de": "Was bedeutet der MIDI-Kanal „alle“ an einem Puck?",
+    "en": "What does the MIDI channel “all” on a puck mean?"
+   },
+   "options": [
+    {
+     "de": "Der Puck ist stumm",
+     "en": "The puck is muted"
+    },
+    {
+     "de": "Der Puck hört Noten auf jedem Kanal",
+     "en": "The puck listens to notes on every channel"
+    },
+    {
+     "de": "Der Puck spielt nur Kanal 10",
+     "en": "The puck only plays channel 10"
+    }
+   ],
+   "correct": 1
+  }
+ ],
+ "badge": {
+  "de": "MIDI-Profi",
+  "en": "MIDI pro"
+ }
+}

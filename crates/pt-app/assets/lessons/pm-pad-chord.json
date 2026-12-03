@@ -1,0 +1,204 @@
+{
+  "id": "pm-pad-chord",
+  "level": "beginner",
+  "chapter": "pucks-melody",
+  "kind": "lesson",
+  "title": {
+    "de": "Pad und Chord im Detail",
+    "en": "Pad and chord in detail"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Pad und Chord sind die Akkord-Stimmen: Das Pad hält einen weichen Akkord, der Chord spielt kurze Akkord-Stöße. Beide haben den Rand „Grundton“. Du probierst jeden ihrer Regler einmal aus.",
+    "en": "Pad and chord are the chord voices: the pad holds a soft chord, the chord plays short chord stabs. Both have the rim “Root”. You try each of their controls once."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Kick, Pad und Chord liegen auf dem Tisch, die Tonart ist A-Moll.",
+        "en": "Start the beat with “Start”. Kick, pad and chord are on the table, the key is A minor."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Pad: Der Rand heißt „Grundton“. Er wählt die Stufe der Tonleiter, auf der der Akkord aufbaut, also wie hoch die Fläche liegt. Drehe ihn auf mindestens 70 %.",
+        "en": "Pad: the rim is called “Root”. It picks the step of the scale the chord is built on, that is how high the pad sits. Turn it to at least 70 %."
+      },
+      "highlight": "pad",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Pads heißt „Helligkeit“. Drehe ihn auf höchstens 20 %: Das Pad klingt dunkel und weich. Aufgedreht wird es hell.",
+        "en": "The outer ring of the pad is called “Brightness”. Turn it to 20 % or less: the pad sounds dark and soft. Turned up it gets bright."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler c des Pads heißt „Klang“. Im Inspector (Reiter „Klang“) wählst du im Feld „Klangvariante“ den Klang. Höre „Warm-Drone“ und „Glas“ und bleibe bei „Chor (Formanten)“.",
+        "en": "The third control c of the pad is called “Tone”. In the inspector (tab “Tone”) you pick the sound in the field “Sound variant”. Listen to “Warm drone” and “Glass” and stay with “Choir (formants)”."
+      },
+      "hint": {
+        "de": "Das Pad hat 10 Varianten, auch Strings-Ensemble, Analog, Eis, Abgrund, Sweep, Tape-Strings und Morph.",
+        "en": "The pad has 10 variants, also Strings ensemble, Analog, Ice, Abyss, Sweep, Tape strings and Morph."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Chord: Der Rand heißt ebenfalls „Grundton“, der Außenring „Akkord“. Drehe den Rand auf mindestens 70 % und stelle mit dem Außenring „Septakkord“ ein. Die Anzeige im Inspector nennt dir den Namen.",
+        "en": "Chord: the rim is also called “Root”, the outer ring “Chord”. Turn the rim to at least 70 % and use the outer ring to set “Seventh”. The display in the inspector tells you the name."
+      },
+      "hint": {
+        "de": "Die Akkorde liegen in der Reihenfolge Dreiklang, Septakkord, Sus2, Sus4, Add9, Quinte. Der Septakkord sitzt gleich am Anfang. Drehe langsam und lies die Anzeige mit.",
+        "en": "The chords are in the order triad, seventh, sus2, sus4, add9, fifth. The seventh sits right at the start. Turn slowly and watch the display."
+      },
+      "highlight": "chord",
+      "goals": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler des Chords heißt „Rhythmus“: Er bestimmt, wie viele Stöße pro Takt kommen. Wähle den Chord an und schiebe ihn im Inspector auf höchstens 10 %, dann spielt er nur wenige.",
+        "en": "The third control of the chord is called “Rhythm”: it sets how many stabs come per bar. Select the chord and slide it to 10 % or less in the inspector, then it plays only a few."
+      },
+      "hint": {
+        "de": "Weitere Klangvarianten für den Chord gibt es später in der Stufe „Fortgeschritten“.",
+        "en": "More sound variants for the chord come later in the “Advanced” level."
+      },
+      "highlight": "param_c",
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "pad",
+        "x": 230,
+        "y": 130
+      },
+      {
+        "type": "chord",
+        "x": 0,
+        "y": -240
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand des Pads („Grundton“) steht auf mindestens 70 %",
+        "en": "The rim of the Pad (“Root”) is at 70 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "pad",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Pads („Helligkeit“) steht auf höchstens 20 %",
+        "en": "The outer ring of the Pad (“Brightness”) is at 20 % or less"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "pad",
+        "which": "b",
+        "max": 0.2
+      }
+    },
+    {
+      "text": {
+        "de": "Das Pad spielt die Klangvariante „Chor (Formanten)“",
+        "en": "The Pad plays the sound variant “Choir (formants)”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "pad",
+        "index": 3
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand des Chords („Grundton“) steht auf mindestens 70 %",
+        "en": "The rim of the Chord (“Root”) is at 70 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "chord",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Der Chord steht auf „Septakkord“",
+        "en": "The Chord is set to “Seventh”"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "chord",
+        "which": "b",
+        "min": 0.2,
+        "max": 0.3
+      }
+    },
+    {
+      "text": {
+        "de": "Der „Rhythmus“ des Chords steht auf höchstens 10 %",
+        "en": "The “Rhythm” of the Chord is at 10 % or less"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "chord",
+        "which": "c",
+        "max": 0.1
+      }
+    }
+  ],
+  "badge": {
+    "de": "Akkord-Kenner",
+    "en": "Chord expert"
+  }
+}

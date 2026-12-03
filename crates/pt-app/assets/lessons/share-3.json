@@ -1,0 +1,147 @@
+{
+  "id": "share-3",
+  "level": "beginner",
+  "chapter": "save-share",
+  "kind": "lesson",
+  "title": {
+    "de": "Szenen: Zustände festhalten",
+    "en": "Scenes: keep a state"
+  },
+  "minutes": 8,
+  "intro": {
+    "de": "Eine Szene merkt sich Reglerstände, Stumm-Schaltungen und Muster. Mit acht Plätzen im Reiter „Szenen“ wechselst du live zwischen einem vollen und einem ruhigen Zustand. Die Pucks selbst bleiben dabei liegen, nur ihre Einstellungen ändern sich.",
+    "en": "A scene remembers control settings, mutes and patterns. With eight slots in the “Scenes” tab you switch live between a full and a calm state. The pucks themselves stay where they are, only their settings change."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Es läuft ein voller Beat.",
+        "en": "Start the beat with “Start”. A full beat is playing."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Öffne unten den Reiter „Szenen“ und klicke auf den leeren Platz 1. Er speichert den aktuellen Zustand.",
+        "en": "Open the “Scenes” tab at the bottom and click empty slot 1. It stores the current state."
+      },
+      "hint": {
+        "de": "Per Tastatur speicherst du mit Umschalt+1 bis 8.",
+        "en": "By keyboard you store with Shift+1 to 8."
+      },
+      "highlight": "tab_scenes",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Schalte nun Hat und Snare stumm (Puck anwählen, M) und speichere den ruhigen Zustand auf Platz 2.",
+        "en": "Now mute the hat and the snare (select the puck, M) and store the calm state in slot 2."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Klicke auf Platz 1: Hat und Snare sind sofort wieder da. Mit den Tasten 1 bis 8 rufst du Szenen auch per Tastatur ab.",
+        "en": "Click slot 1: hat and snare are back at once. With keys 1 to 8 you can recall scenes by keyboard too."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Gut zu wissen: Szenen gehören zum Tisch und gehen mit, wenn du ihn weitergibst. Im Datei-Menü der App speicherst du den ganzen Tisch als Datei, die du weitergeben kannst. Fertige Tische liegen dort in der Vorlagen-Galerie. Dieses Übungsfenster hat kein Datei-Menü, in der echten App findest du es oben rechts.",
+        "en": "Good to know: scenes belong to the table and travel with it when you share it. In the File menu of the app you save the whole table as a file you can pass on. Ready-made tables wait there in the template gallery. This practice window has no File menu; in the real app you find it at the top right."
+      }
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 110,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "snare",
+        "x": 230,
+        "y": 110,
+        "steps": "0000100000001000"
+      },
+      {
+        "type": "hat",
+        "x": 0,
+        "y": -240,
+        "steps": "0010001000100010"
+      },
+      {
+        "type": "bass",
+        "x": 0,
+        "y": 330
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Szene 1 ist gespeichert",
+        "en": "Scene 1 is stored"
+      },
+      "check": {
+        "goal": "scene_saved",
+        "slot": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Szene 2 ist gespeichert",
+        "en": "Scene 2 is stored"
+      },
+      "check": {
+        "goal": "scene_saved",
+        "slot": 2
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast eine Szene abgerufen",
+        "en": "You recalled a scene"
+      },
+      "check": {
+        "goal": "event",
+        "name": "scene_switch",
+        "min": 1
+      }
+    }
+  ],
+  "badge": {
+    "de": "Szenenwechsel",
+    "en": "Scene change"
+  }
+}

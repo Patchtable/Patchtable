@@ -1,0 +1,94 @@
+{
+  "id": "rhythm-time-3",
+  "level": "expert",
+  "chapter": "rhythm-time",
+  "kind": "lesson",
+  "title": {"de":"Wavetable und Quantisierer","en":"Wavetable and quantiser"},
+  "minutes": 12,
+  "intro": {"de":"Der WAVE-Puck blendet stufenlos zwischen Wellenformen (Morph). RANDOM und STEP CV können statt eines Reglers die Tonhöhe bewegen, und zwar immer in ganzen Stufen der Tonleiter: ein Skalen-Quantisierer. Damit entsteht eine Melodie, die nie aus der Tonart fällt.","en":"The WAVE puck fades smoothly between waveforms (morph). RANDOM and STEP CV can move the pitch instead of a control, always in whole steps of the scale: a scale quantiser. That gives a melody that never leaves the key."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Lege einen WAVE (Reiter „Klangquellen“) etwas abseits auf den Tisch, damit er nicht in die Nähe von Kick oder Bass gerät.","en":"Place a WAVE (“Sound sources” tab) a little apart on the table so it does not end up near the Kick or the Bass."},
+      "highlight": "wave",
+      "goals": [1]
+    },
+    {
+      "text": {"de":"Wähle im dritten Regler die Tabelle „Vokal“ (etwa 42 bis 58 %). Der Rand wählt den Grundton, der Außenring den Morph zwischen U, O, A und I.","en":"With the third control pick the table “Vowel” (about 42 to 58 %). The rim sets the root, the outer ring the morph between U, O, A and I."},
+      "goals": [2]
+    },
+    {
+      "text": {"de":"Lege einen LFO direkt neben den WAVE. Sein Standardziel ist der Morph: Der Klang wandert von selbst durch die Vokale.","en":"Place an LFO right next to the WAVE. Its default target is the morph: the sound wanders through the vowels by itself."},
+      "highlight": "lfo",
+      "goals": [3]
+    },
+    {
+      "text": {"de":"Lege ein RANDOM neben den WAVE und wähle im Inspector unter „Eigenschaften → Ziel“ die „Tonhöhe (in der Tonart)“. Setze die Tiefe (Außenring) auf mindestens 50 %.","en":"Place a RANDOM next to the WAVE and in the inspector pick “Pitch (in key)” under “Properties → Target”. Set the depth (outer ring) to at least 50 %."},
+      "hint": {"de":"100 % Tiefe ist bis zu eine Oktave nach oben oder unten. Die Rate bestimmt, wie oft ein neuer Ton gewürfelt wird.","en":"100 % depth is up to an octave up or down. The rate sets how often a new note is rolled."},
+      "highlight": "random",
+      "goals": [4,5]
+    },
+    {
+      "text": {"de":"Wechsle die Tonart auf D Dorisch (Tonart und Skala oben in der Leiste). Alle Töne bleiben in der neuen Tonart, auch die gewürfelten.","en":"Change the key to D Dorian (key and scale in the top bar). All notes stay in the new key, including the rolled ones."},
+      "highlight": "key",
+      "goals": [6]
+    },
+    {
+      "text": {"de":"Höre dir die wandernde Melodie an.","en":"Listen to the wandering melody."},
+      "goals": [7]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.3090909090909091,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-340,"y":200,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"bass","x":340,"y":190,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Ein WAVE liegt auf dem Tisch","en":"A WAVE is on the table"},
+      "check": {"goal":"puck","type":"wave"}
+    },
+    {
+      "text": {"de":"WAVE: Tabelle „Vokal“ (42 bis 58 %)","en":"WAVE: table “Vowel” (42 to 58 %)"},
+      "check": {"goal":"param","puck":"wave","which":"c","min":0.42,"max":0.58}
+    },
+    {
+      "text": {"de":"Ein LFO moduliert den WAVE","en":"An LFO modulates the WAVE"},
+      "check": {"goal":"mod","from":"lfo","to":"wave"}
+    },
+    {
+      "text": {"de":"RANDOM bewegt die Tonhöhe des WAVE (Quantisierer)","en":"RANDOM moves the WAVE’s pitch (quantiser)"},
+      "check": {"goal":"mod","from":"random","to":"wave","param":"pitch"}
+    },
+    {
+      "text": {"de":"RANDOM: Tiefe mindestens 50 %","en":"RANDOM: depth at least 50 %"},
+      "check": {"goal":"param","puck":"random","which":"b","min":0.5}
+    },
+    {
+      "text": {"de":"Die Tonart ist D Dorisch","en":"The key is D Dorian"},
+      "check": {"goal":"key","root":"D","scale":"dorian"}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Immer in der Tonart","en":"Always in key"}
+}

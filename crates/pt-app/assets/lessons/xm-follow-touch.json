@@ -1,0 +1,258 @@
+{
+  "id": "xm-follow-touch",
+  "level": "expert",
+  "chapter": "ex-moddeep",
+  "kind": "lesson",
+  "title": {
+    "de": "Follow und Touch: alle Einstellungen",
+    "en": "Follow and Touch: every setting"
+  },
+  "minutes": 12,
+  "intro": {
+    "de": "FOLLOW misst die Lautstärke des Basses, TOUCH liest den Druck deines Keyboards. Beide wirken hier auf den Filter, aber nicht auf seinen Cutoff: In der Mod-Matrix wählst du bei „Ziel-Regler“ für jeden einen anderen Regler. Ohne Keyboard bleibt TOUCH still, das Einstellen klappt trotzdem.",
+    "en": "FOLLOW measures the Bass’s loudness, TOUCH reads the pressure of your keyboard. Both act on the filter here, but not on its cutoff: in the mod matrix you pick a different control for each under “Target control”. Without a keyboard TOUCH stays silent, but setting it up works all the same."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Play“. FOLLOW (rechts neben dem Filter) und TOUCH (über dem Filter) wirken beide auf den Filter.",
+        "en": "Start the beat with “Play”. FOLLOW (right of the filter) and TOUCH (above the filter) both act on the filter."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle FOLLOW und öffne im Inspector „Eigenschaften“. Beim „Ziel-Regler“ wählst du „Resonanz“ statt „Standard“ (dem Cutoff). Jetzt bewegt die Lautstärke des Basses die Resonanz.",
+        "en": "Select FOLLOW and open “Properties” in the inspector. Under “Target control” pick “Resonance” instead of “Default” (the cutoff). Now the Bass’s loudness moves the resonance."
+      },
+      "hint": {
+        "de": "Die Liste zeigt die Reglernamen des Ziels. Beim Filter sind das Standard, Resonanz und Pegel.",
+        "en": "The list shows the names of the target’s controls. For the filter these are Default, Resonance and Level."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "FOLLOW, Rand = Reaktion: wie schnell er der Lautstärke folgt. Drehe sie auf mindestens 80 %, die Bewegung wird flink.",
+        "en": "FOLLOW, rim = Response: how fast it follows the loudness. Turn it to at least 80 %; the movement gets quick."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Außenring = Tiefe: wie weit er den Regler bewegt (unter der Mitte dreht er um und senkt). Dritter Regler = Empfindlichkeit: wie stark er auf die Lautstärke anspricht. Stelle Tiefe auf mindestens 90 % und Empfindlichkeit auf mindestens 70 %.",
+        "en": "Outer ring = Depth: how far it moves the control (below the middle it reverses and lowers). Third control = Sensitivity: how strongly it reacts to the loudness. Set Depth to at least 90 % and Sensitivity to at least 70 %."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle jetzt TOUCH. Stelle im „Ziel-Regler“ den „Pegel“ des Filters ein: Mehr Druck am Keyboard soll lauter machen.",
+        "en": "Now select TOUCH. Under “Target control” set the filter’s “Level”: more pressure on the keyboard should make it louder."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "TOUCH, Rand = Tiefe (mindestens 90 %), Außenring = Reaktion: wie schnell er dem Druck folgt (mindestens 70 %). Dritter Regler = Quelle: „Druck“ (Aftertouch) links, „Slide“ (CC 74 eines MPE-Geräts) rechts. Stelle ihn auf „Slide“, ab 75 %.",
+        "en": "TOUCH, rim = Depth (at least 90 %), outer ring = Response: how fast it follows the pressure (at least 70 %). Third control = Source: “Pressure” (aftertouch) on the left, “Slide” (CC 74 of an MPE device) on the right. Set it to “Slide”, 75 % or more."
+      },
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.42,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "bass",
+        "x": -300,
+        "y": 160,
+        "a": 0.4,
+        "b": 0.45,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1010101110101010",
+        "notes": [
+          0,
+          null,
+          0,
+          null,
+          3,
+          null,
+          0,
+          5,
+          3,
+          null,
+          0,
+          null,
+          7,
+          null,
+          5,
+          null
+        ]
+      },
+      {
+        "type": "filter",
+        "x": -300,
+        "y": -40,
+        "a": 0.45,
+        "b": 0.3,
+        "c": 0.17,
+        "level": 0.8,
+        "mute": false,
+        "bypass": false
+      },
+      {
+        "type": "follow",
+        "x": -100,
+        "y": -40,
+        "a": 0.4,
+        "b": 0.7,
+        "c": 0.25,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "touch",
+        "x": -300,
+        "y": -240,
+        "a": 0.8,
+        "b": 0.3,
+        "c": 0.0,
+        "level": 0.8,
+        "mute": false
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "FOLLOW bewegt die Resonanz des Filters",
+        "en": "FOLLOW moves the filter’s resonance"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "follow",
+        "to": "filter",
+        "param": "b"
+      }
+    },
+    {
+      "text": {
+        "de": "FOLLOW: Reaktion mindestens 80 %",
+        "en": "FOLLOW: response at least 80 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "follow",
+        "which": "a",
+        "min": 0.8
+      }
+    },
+    {
+      "text": {
+        "de": "FOLLOW: Tiefe mindestens 90 %, Empfindlichkeit mindestens 70 %",
+        "en": "FOLLOW: depth at least 90 %, sensitivity at least 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "follow",
+            "which": "b",
+            "min": 0.9
+          },
+          {
+            "goal": "param",
+            "puck": "follow",
+            "which": "c",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "TOUCH bewegt den Pegel des Filters",
+        "en": "TOUCH moves the filter’s level"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "touch",
+        "to": "filter",
+        "param": "level"
+      }
+    },
+    {
+      "text": {
+        "de": "TOUCH: Tiefe mindestens 90 %, Reaktion mindestens 70 %",
+        "en": "TOUCH: depth at least 90 %, response at least 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "touch",
+            "which": "a",
+            "min": 0.9
+          },
+          {
+            "goal": "param",
+            "puck": "touch",
+            "which": "b",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "TOUCH: Quelle „Slide“ (ab 75 %)",
+        "en": "TOUCH: source “Slide” (75 % or more)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "touch",
+        "which": "c",
+        "min": 0.75
+      }
+    }
+  ],
+  "badge": {
+    "de": "Lauschen und Fühlen",
+    "en": "Listen and feel"
+  }
+}

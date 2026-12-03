@@ -1,0 +1,25 @@
+{
+  "id": "adv-live-2",
+  "level": "advanced",
+  "chapter": "advanced-live",
+  "kind": "lesson",
+  "title": {"de": "Szenen und Überblenden", "en": "Scenes and crossfades"},
+  "minutes": 10,
+  "intro": {"de": "Eine Szene merkt sich je Puck Regler, Stumm/Bypass und Muster sowie Tempo, Lautstärke und Swing am Master, nicht aber Positionen, Kabel und Typen. Du schaltest live zwischen acht Plätzen um, auf Wunsch weich überblendet.", "en": "A scene remembers each puck’s controls, mute/bypass and pattern plus tempo, volume and swing on the master, but not positions, cables or types. You switch live between eight slots, crossfaded if you like."},
+  "steps": [
+    {"text": {"de": "Öffne den Reiter „Szenen“ und starte den Takt.", "en": "Open the “Scenes” tab and start the beat."}, "highlight": "tab_scenes", "goals": [0]},
+    {"text": {"de": "Speichere den jetzigen Klang als Szene 1: Klicke einen leeren Platz an oder drücke Umschalt+1.", "en": "Save the current sound as scene 1: click an empty slot or press Shift+1."}, "hint": {"de": "Ein Rechtsklick auf den Platz bietet „Umbenennen“, „Sofort abrufen“ und „Löschen“.", "en": "Right-clicking the slot offers “Rename”, “Recall now” and “Delete”."}, "goals": [1]},
+    {"text": {"de": "Verändere den Tisch: Schalte ARP und PAD stumm (M), drehe am Bass. Speichere das als Szene 2 (Umschalt+2).", "en": "Change the table: mute ARP and PAD (M), turn the bass. Save that as scene 2 (Shift+2)."}, "goals": [2]},
+    {"text": {"de": "Stelle bei „Überblenden über“ 2 Takte ein und schalte „Erst am nächsten Taktanfang“ ein. Wechsle dann mit den Tasten 1 und 2 hin und her: Regler gleiten, Stumm kippt in der Mitte.", "en": "Set “Crossfade over” to 2 bars and turn on “Only at the next bar start”. Then switch back and forth with keys 1 and 2: controls glide, mute flips halfway."}, "hint": {"de": "Die Kurve der Überblendung wählst du neben der Dauer: Linear, Weich, Schnell, Langsam oder Sprung am Ende.", "en": "You pick the fade curve next to the duration: linear, soft, fast, slow or jump at the end."}, "goals": [3]},
+    {"text": {"de": "Öffne mit „Song …“ die Songliste und füge zwei Schritte ein: Szene 1 für 4 Takte, dann Szene 2 für 4 Takte. ▶ spielt den Song.", "en": "Open the song list with “Song …” and add two steps: scene 1 for 4 bars, then scene 2 for 4 bars. ▶ plays the song."}, "hint": {"de": "Jeder Wechsel im Song kommt genau am Taktanfang mit der eingestellten Überblendung.", "en": "Every change in the song comes exactly on the bar start with the chosen crossfade."}, "goals": [4]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -120, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 200, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "arp", "x": 160, "y": -180, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "pad", "x": -120, "y": 320, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}},
+    {"text": {"de": "Szene 1 ist gespeichert", "en": "Scene 1 is saved"}, "check": {"goal": "scene_saved", "slot": 1}},
+    {"text": {"de": "Szene 2 ist gespeichert", "en": "Scene 2 is saved"}, "check": {"goal": "scene_saved", "slot": 2}},
+    {"text": {"de": "Du hast mindestens zweimal eine Szene abgerufen", "en": "You recalled a scene at least twice"}, "check": {"goal": "event", "name": "scene_switch", "min": 2}},
+    {"text": {"de": "Der Song hat mindestens zwei Schritte", "en": "The song has at least two steps"}, "check": {"goal": "song", "min": 2}}
+  ],
+  "badge": {"de": "Szenen-Dirigent", "en": "Scene conductor"}
+}

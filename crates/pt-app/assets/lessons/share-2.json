@@ -1,0 +1,164 @@
+{
+  "id": "share-2",
+  "level": "beginner",
+  "chapter": "save-share",
+  "kind": "lesson",
+  "title": {
+    "de": "Auswahl und Duplizieren",
+    "en": "Selecting and duplicating"
+  },
+  "minutes": 6,
+  "intro": {
+    "de": "Statt jeden Puck einzeln zu bauen, kopierst du, was schon gut klingt. Mit einem Auswahlrahmen markierst du mehrere Pucks, und Duplizieren, Kopieren und Einfügen vermehren sie. Mit dem Zoom behältst du den Überblick.",
+    "en": "Instead of building every puck one by one, you copy what already sounds good. A selection frame marks several pucks, and duplicate, copy and paste multiply them. The zoom keeps the overview."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Wähle die Kick mit einem Klick aus.",
+        "en": "Select the kick with a click."
+      },
+      "highlight": "kick",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Dupliziere sie mit der Taste D (oder „Duplizieren“ im Inspector). Die Kopie liegt neben dem Original und spielt dasselbe Muster.",
+        "en": "Duplicate it with the D key (or “Duplicate” in the inspector). The copy sits next to the original and plays the same pattern."
+      },
+      "highlight": "duplicate",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Ziehe auf freier Fläche mit der linken Maustaste einen Rahmen um Snare und Hat, drücke Strg+C und dann Strg+V. Die Kopien erscheinen auf dem Tisch.",
+        "en": "Drag a frame around the snare and the hat with the left mouse button on empty space, press Ctrl+C and then Ctrl+V. The copies appear on the table."
+      },
+      "hint": {
+        "de": "Mit Umschalt+Klick fügst du einen Puck zur Auswahl hinzu. Strg+A wählt alle Pucks aus.",
+        "en": "Shift+click adds a puck to the selection. Ctrl+A selects all pucks."
+      },
+      "goals": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Zoome mit dem Mausrad auf freier Fläche heraus und wieder hinein. Der Knopf „Alles zeigen“ passt danach alle Pucks ins Bild.",
+        "en": "Zoom out and back in with the mouse wheel on empty space. The “Show all” button then fits all pucks into view."
+      },
+      "highlight": "fit",
+      "goals": [
+        4,
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 110,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "snare",
+        "x": 230,
+        "y": 110,
+        "steps": "0000100000001000"
+      },
+      {
+        "type": "hat",
+        "x": 0,
+        "y": -240,
+        "steps": "0010001000100010"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Du hast etwas ausgewählt",
+        "en": "You selected something"
+      },
+      "check": {
+        "goal": "event",
+        "name": "select",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast einen Puck dupliziert",
+        "en": "You duplicated a puck"
+      },
+      "check": {
+        "goal": "event",
+        "name": "duplicate",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast etwas eingefügt",
+        "en": "You pasted something"
+      },
+      "check": {
+        "goal": "event",
+        "name": "paste",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Mindestens sechs Pucks liegen auf dem Tisch",
+        "en": "At least six pucks are on the table"
+      },
+      "check": {
+        "goal": "count_pucks",
+        "min": 6
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast den Tisch gezoomt",
+        "en": "You zoomed the table"
+      },
+      "check": {
+        "goal": "event",
+        "name": "zoom",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Du hast „Alles zeigen“ benutzt",
+        "en": "You used “Show all”"
+      },
+      "check": {
+        "goal": "event",
+        "name": "fit",
+        "min": 1
+      }
+    }
+  ],
+  "badge": {
+    "de": "Doppelgänger",
+    "en": "Look-alike"
+  }
+}

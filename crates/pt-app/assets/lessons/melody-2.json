@@ -1,0 +1,181 @@
+{
+  "id": "melody-2",
+  "level": "beginner",
+  "chapter": "melody-sound",
+  "kind": "lesson",
+  "title": {
+    "de": "Flächen und Akkorde",
+    "en": "Pads and chords"
+  },
+  "minutes": 8,
+  "intro": {
+    "de": "Das Pad legt einen weichen Klangteppich, der Chord spielt Akkord-Stöße im Rhythmus. Beide richten sich nach der Tonart. Manche Pucks haben neben Rand und Außenring noch einen dritten Regler, den du im Inspector findest.",
+    "en": "The pad lays down a soft carpet of sound, the chord plays chord stabs in rhythm. Both follow the key. Some pucks have a third control besides the rim and the outer ring, which you find in the inspector."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Kick und Bass laufen schon, die Tonart ist A-Moll.",
+        "en": "Start the beat with “Start”. Kick and bass are already running, the key is A minor."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege ein Pad auf den Tisch. Es spielt einen langen, weichen Akkord.",
+        "en": "Place a Pad on the table. It plays a long, soft chord."
+      },
+      "highlight": "pad",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Drehe den Außenring des Pads auf mindestens 70 %: Das Pad wird heller.",
+        "en": "Turn the outer ring of the pad to at least 70 %: the pad gets brighter."
+      },
+      "hint": {
+        "de": "Der Außenring ist der dünne Ring um den Rand. Der Wert steht auch im Inspector, wenn du den Puck anwählst.",
+        "en": "The outer ring is the thin ring around the rim. The value is also shown in the inspector when you select the puck."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen Chord dazu.",
+        "en": "Add a Chord."
+      },
+      "highlight": "chord",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Stelle mit dem Außenring des Chords den Akkord „Sus4“ ein. Die Anzeige im Inspector nennt dir den Namen.",
+        "en": "Use the outer ring of the chord to set the chord “Sus4”. The display in the inspector tells you the name."
+      },
+      "hint": {
+        "de": "Die Akkorde liegen in der Reihenfolge Dreiklang, Septakkord, Sus2, Sus4, Add9, Quinte. Sus4 sitzt etwa in der Mitte. Drehe langsam und lies die Anzeige mit.",
+        "en": "The chords are in the order triad, seventh, sus2, sus4, add9, fifth. Sus4 sits roughly in the middle. Turn slowly and watch the display."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Chord hat einen dritten Regler: „Rhythmus“. Wähle den Chord an und schiebe ihn im Inspector auf mindestens 70 %.",
+        "en": "The chord has a third control: “Rhythm”. Select the chord and slide it to at least 70 % in the inspector."
+      },
+      "highlight": "param_c",
+      "goals": [
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": 230,
+        "y": 130
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Ein Pad liegt auf dem Tisch",
+        "en": "A Pad is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "pad",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Pads steht auf mindestens 70 %",
+        "en": "The outer ring of the Pad is at 70 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "pad",
+        "which": "b",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Ein Chord liegt auf dem Tisch",
+        "en": "A Chord is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "chord",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Der Chord steht auf „Sus4“",
+        "en": "The Chord is set to “Sus4”"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "chord",
+        "which": "b",
+        "min": 0.5,
+        "max": 0.66
+      }
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler des Chords (Rhythmus) steht auf mindestens 70 %",
+        "en": "The third control of the Chord (Rhythm) is at 70 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "chord",
+        "which": "c",
+        "min": 0.7
+      }
+    }
+  ],
+  "badge": {
+    "de": "Klangteppich",
+    "en": "Sound carpet"
+  }
+}

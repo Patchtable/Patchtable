@@ -1,0 +1,264 @@
+{
+  "id": "as-pluck-modal",
+  "level": "advanced",
+  "chapter": "adv-synth",
+  "kind": "lesson",
+  "title": {
+    "de": "Pluck und Modal im Detail",
+    "en": "Pluck and Modal in detail"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "PLUCK zupft eine Saite, MODAL schlägt Holz oder Metall an. Beide haben Rand (Grundton), Außenring (Abklingen) und einen dritten Regler mit vielen Klangvarianten. Auf dem Tisch liegen schon Kick, Pluck und Modal.",
+    "en": "PLUCK plucks a string, MODAL strikes wood or metal. Both have a rim (root), an outer ring (decay) and a third control with many sound variants. A kick, a Pluck and a Modal are already on the table."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt (Leertaste) und klicke den PLUCK an, eine gezupfte Saite. Sein Rand ist der Grundton (höher = höherer Ton), der Außenring das Abklingen: wie lange die Saite nachklingt. Stelle den Grundton über 70 % und das Abklingen über 80 %.",
+        "en": "Start the beat (space bar) and click the PLUCK, a plucked string. Its rim is the root (higher = higher note), its outer ring is the decay: how long the string keeps ringing. Set the root above 70 % and the decay above 80 %."
+      },
+      "hint": {
+        "de": "Pluck und Modal spielen Töne der Tonleiter, die zu Tonart und Skala passen.",
+        "en": "Pluck and Modal play notes of the scale that fit the key and scale."
+      },
+      "highlight": "pluck",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler heißt beim PLUCK Helligkeit. Im Inspector (Reiter „Puck“, Unterreiter „Klang“) wählst du im Feld „Klangvariante“ die Saite: Nylon-Gitarre, Harfe, Stahlsaite, Gedämpft, Kalimba oder Sitar. Wähle „Kalimba“.",
+        "en": "On the PLUCK the third control is called brightness. In the inspector (tab “Puck”, sub-tab “Sound”) you pick the string in the “Sound variant” field: Nylon guitar, Harp, Steel string, Muted, Kalimba or Sitar. Choose “Kalimba”."
+      },
+      "hint": {
+        "de": "„Gedämpft“ ist ein Palm-Mute: die Hand dämpft die Saite beim Anzupfen.",
+        "en": "“Muted” is a palm mute: the hand dampens the string as it is plucked."
+      },
+      "highlight": "pluck",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Vier weitere Saiten gibt es im Auswahlfeld: Banjo, E-Gitarre (clean), Cembalo und Koto. Bei ihnen ist der dritte Regler der reine Helligkeit-Regler: Je weiter rechts, desto heller. Wähle eine der vier und stelle die Helligkeit über 80 %.",
+        "en": "Four more strings are in the selection field: Banjo, Electric guitar (clean), Harpsichord and Koto. With them the third slider is a pure brightness control: the further right, the brighter. Pick one of the four and set the brightness above 80 %."
+      },
+      "hint": {
+        "de": "Der Slider für die Helligkeit liegt unter dem Auswahlfeld „Klangvariante“.",
+        "en": "The brightness slider sits below the “Sound variant” field."
+      },
+      "highlight": "pluck",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Nun der MODAL-Puck. Rand = Grundton, Außenring = Abklingen, wie beim Pluck. Stelle den Grundton unter 15 % (ein tiefer Ton) und das Abklingen über 80 % (langer Nachklang).",
+        "en": "Now the MODAL puck. Rim = root, outer ring = decay, just like the Pluck. Set the root below 15 % (a low note) and the decay above 80 % (long ring)."
+      },
+      "hint": {
+        "de": "Beim Ziehen zeigt eine Zahl den Wert, im Inspector siehst du ihn auch.",
+        "en": "A number shows the value while you drag; you also see it in the inspector."
+      },
+      "highlight": "modal",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler heißt beim MODAL Material. Die ersten acht: Marimba, Vibraphon, Glocke, Glas, Röhre (Chime), Steeldrum, Gong und Xylophon. Wähle im Feld „Klangvariante“ die „Glocke“.",
+        "en": "On the MODAL the third control is called material. The first eight: Marimba, Vibraphone, Bell, Glass, Tube (chime), Steel drum, Gong and Xylophone. Choose “Glocke” (bell) in the “Sound variant” field."
+      },
+      "hint": {
+        "de": "Das Material legt fest, welche Teiltöne mitschwingen. Probiere Marimba und Glas gegeneinander.",
+        "en": "The material decides which partials ring along. Try Marimba and Glass against each other."
+      },
+      "highlight": "modal",
+      "goals": [
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Sechs weitere Materialien stehen nur im Auswahlfeld: Röhrenglocken, Spieluhr, Klangschale, Gamelan (Saron), Triangel und Handpan. Der dritte Regler heißt dort je nach Variante Breite oder Schwebung. Wähle eine davon.",
+        "en": "Six more materials are only in the selection field: Tubular bells, Music box, Singing bowl, Gamelan (saron), Triangle and Handpan. There the third slider is called width or beating, depending on the variant. Pick one."
+      },
+      "hint": {
+        "de": "Laut Doku: Die Klangschale hat eine lange Schwebung zweier Moden, die Spieluhr ist hell, kurz und klar, die Handpan warmes Metall.",
+        "en": "According to the docs: the singing bowl has a long beating of two modes, the music box is bright, short and clear, the handpan is warm metal."
+      },
+      "highlight": "modal",
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "pluck",
+        "x": 210,
+        "y": -130,
+        "a": 0.3,
+        "b": 0.5,
+        "c": 0.6,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "modal",
+        "x": -30,
+        "y": -220,
+        "a": 0.3,
+        "b": 0.5,
+        "c": 0,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "PLUCK: Grundton über 70 %, Abklingen über 80 %",
+        "en": "PLUCK: root above 70 %, decay above 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "pluck",
+            "which": "a",
+            "min": 0.7
+          },
+          {
+            "goal": "param",
+            "puck": "pluck",
+            "which": "b",
+            "min": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "PLUCK klingt wie eine Kalimba",
+        "en": "PLUCK sounds like a kalimba"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "pluck",
+        "index": 4
+      }
+    },
+    {
+      "text": {
+        "de": "PLUCK: neue Saite mit Helligkeit über 80 %",
+        "en": "PLUCK: new string with brightness above 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "variant",
+            "puck": "pluck",
+            "min": 6
+          },
+          {
+            "goal": "param",
+            "puck": "pluck",
+            "which": "c",
+            "min": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "MODAL: tiefer Grundton, langes Abklingen",
+        "en": "MODAL: low root, long decay"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "modal",
+            "which": "a",
+            "max": 0.15
+          },
+          {
+            "goal": "param",
+            "puck": "modal",
+            "which": "b",
+            "min": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "MODAL klingt wie eine Glocke",
+        "en": "MODAL sounds like a bell"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "modal",
+        "index": 2
+      }
+    },
+    {
+      "text": {
+        "de": "MODAL nutzt eines der sechs neuen Materialien",
+        "en": "MODAL uses one of the six new materials"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "modal",
+        "min": 8
+      }
+    }
+  ],
+  "badge": {
+    "de": "Saiten und Glocken",
+    "en": "Strings and bells"
+  }
+}

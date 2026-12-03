@@ -1,0 +1,37 @@
+# Maintainer: Scarala (Lasse) <noreply@patchtable.net>
+# Patchtable für Arch Linux, Manjaro, EndeavourOS & Co. (fertige Programmdatei aus dem GitHub-Release, kein Kompilieren).
+#
+# Selbst bauen und installieren:
+#   mkdir patchtable && cd patchtable && cp /pfad/zu/PKGBUILD .
+#   makepkg -si
+# Für den AUR (Paketname patchtable-bin): pkgver anpassen, dann  updpkgsums  ausführen (setzt die Prüfsumme) und  makepkg --printsrcinfo > .SRCINFO.
+#
+# Der CI-Lauf (tools/ci/package-linux-arch.sh) baut dasselbe Paket aus der schon fertigen tar.gz: PT_VERSION und PT_LOCAL_TARBALL setzen die Quelle.
+_ver="${PT_VERSION:-0.1.0}"
+pkgname=patchtable
+pkgver="${_ver//-/_}"
+pkgrel=1
+pkgdesc='Virtual music table: place pucks, connect cables, make music (sound sources, effects, samples, VST3, jams)'
+arch=('x86_64')
+url='https://patchtable.net'
+license=('CC-BY-NC-SA-4.0')
+# Fest gebunden ist nur alsa-lib; die übrigen lädt das Programm beim Start (Fenster, Grafik, Tastatur) und sind hier Pflicht, damit es sofort läuft.
+depends=('glibc' 'gcc-libs' 'alsa-lib' 'libglvnd' 'libxkbcommon' 'libxkbcommon-x11' 'libx11' 'libxcb' 'libxcursor' 'libxi' 'libxrender' 'wayland')
+optdepends=('xdg-desktop-portal: Datei-Dialoge (Öffnen, Speichern)'
+            'xdg-desktop-portal-gtk: Datei-Dialoge unter GNOME und anderen GTK-Umgebungen'
+            'xdg-desktop-portal-kde: Datei-Dialoge unter KDE Plasma'
+            'pipewire-alsa: Ton über PipeWire'
+            'pipewire-jack: JACK-Anwendungen über PipeWire'
+            'libsecret: Anmeldung im Schlüsselbund speichern (nicht nötig, die App legt sonst eine geschützte Datei an)')
+options=('!strip' '!debug')
+source=("${PT_LOCAL_TARBALL:-patchtable-${_ver}-linux-x86_64.tar.gz::https://github.com/Patchtable/Patchtable/releases/download/v${_ver}/patchtable-${_ver}-linux-x86_64.tar.gz}")
+sha256sums=('SKIP')   # AUR: mit updpkgsums ersetzen; die Release-Seite nennt die Prüfsumme (SHA256SUMS)
+
+package() {
+  cd "$srcdir/patchtable-${_ver}-linux-x86_64"
+  install -Dm755 patchtable          "$pkgdir/usr/bin/patchtable"
+  install -Dm644 patchtable.desktop  "$pkgdir/usr/share/applications/patchtable.desktop"
+  install -Dm644 patchtable-mime.xml "$pkgdir/usr/share/mime/packages/patchtable.xml"
+  install -Dm644 patchtable.svg      "$pkgdir/usr/share/icons/hicolor/scalable/apps/patchtable.svg"
+  install -Dm644 LICENSE             "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

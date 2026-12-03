@@ -1,0 +1,18 @@
+[package]
+name = "pt-android"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false # never on crates.io; makes path dependencies without a version acceptable for cargo-deny
+description = "Patchtable für Android-Tablets: dünner Einstieg (cdylib `libpt_android.so` mit `android_main`) um pt-app"
+
+# On the desktop this crate is empty (everything sits behind cfg(target_os = "android")); there it costs only a fraction of a second.
+[lib]
+name = "pt_android"
+crate-type = ["cdylib"]
+
+[dependencies]
+pt-app = { path = "../pt-app" }
+
+[target.'cfg(target_os = "android")'.dependencies]
+android-activity = { version = "0.6", features = ["game-activity"] }

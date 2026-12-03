@@ -1,0 +1,154 @@
+{
+ "id": "midi-1",
+ "level": "advanced",
+ "chapter": "adv-midi",
+ "kind": "lesson",
+ "title": {
+  "de": "MIDI-Reiter und Computer-Klavier",
+  "en": "MIDI tab and computer piano"
+ },
+ "minutes": 7,
+ "intro": {
+  "de": "Diese Lektion ist optional: MIDI-Geräte hat nicht jeder. Alle Ziele lassen sich auch ohne Controller mit dem Computer-Klavier erreichen. Du lernst den Reiter MIDI kennen und spielst einen Bass mit der Computer-Tastatur, den Spielhilfen und dem Akkord-Modus.",
+  "en": "This lesson is optional: not everybody has MIDI devices. All goals can also be reached without a controller, using the computer piano. You get to know the MIDI tab and play a bass with the computer keyboard, the play helpers and the chord mode."
+ },
+ "steps": [
+  {
+   "text": {
+    "de": "Öffne in der Seitenleiste den Reiter „MIDI“ (ab Fortgeschritten). Hier liegen Computer-Klavier, Spielhilfen, Notenaufnahme und alle Zuweisungen.",
+    "en": "Open the “MIDI” tab in the sidebar (from Advanced). It holds the computer piano, play helpers, note recording and all assignments."
+   },
+   "hint": {
+    "de": "Die Symbole der Seitenleiste haben Tooltips. MIDI steht bei Puck, Mixer, Szenen und Bewegung.",
+    "en": "The sidebar icons have tooltips. MIDI sits next to Puck, Mixer, Scenes and Motion."
+   },
+   "goals": [
+    0
+   ]
+  },
+  {
+   "text": {
+    "de": "Klicke den BASS an: Er ist das Ziel des Klaviers (das Auswahlfeld „Ziel“ im Reiter kann auch einen festen Puck wählen). Schalte dann das Computer-Klavier ein. Die Tasten A W S E D F T G Z H U J spielen eine Oktave ab C4; Buchstaben-Kürzel wie M oder S ruhen währenddessen.",
+    "en": "Click the BASS: it is the target of the piano (the “Target” field in the tab can also pick a fixed puck). Then switch on the computer piano. The keys A W S E D F T G Z H U J play one octave from C4; letter shortcuts like M or S rest meanwhile."
+   },
+   "hint": {
+    "de": "Ein echtes MIDI-Keyboard brauchst du nicht. Mit Keyboard: Einstellungen → MIDI, Eingang ankreuzen, „Neu suchen“ nach dem Anstecken.",
+    "en": "You do not need a real MIDI keyboard. With a keyboard: Settings → MIDI, tick the input, “Search again” after plugging it in."
+   },
+   "highlight": "bass",
+   "goals": [
+    1
+   ]
+  },
+  {
+   "text": {
+    "de": "Teste die Spielhilfen. Modus „Halten“ lässt Töne stehen, „Arpeggio“ spielt gehaltene Töne reihum (Takt 1/8, 1/16 oder 1/32; aufwärts, abwärts, auf und ab, zufällig). Der Akkord-Modus (Dreiklang, Septakkord, Sus2, Sus4, Quinte, Oktave) macht aus einer Taste einen Akkord, leitereigen aus Tonart und Skala.",
+    "en": "Try the play helpers. Mode “Hold” keeps notes sounding, “Arpeggio” cycles through held notes (rate 1/8, 1/16 or 1/32; up, down, up and down, random). The chord mode (triad, seventh, sus2, sus4, fifth, octave) turns one key into a chord, in key from the table’s key and scale."
+   },
+   "hint": {
+    "de": "Der Name der gehaltenen Akkorde steht im Reiter. Stell zum Aufräumen den Modus wieder auf „Normal“.",
+    "en": "The name of the held chords is shown in the tab. Set the mode back to “Normal” to tidy up."
+   },
+   "goals": []
+  },
+  {
+   "text": {
+    "de": "Starte den Takt und spiele über den Beat. Das Klavier läuft durch dieselben Spielhilfen wie ein MIDI-Keyboard.",
+    "en": "Start the beat and play over it. The piano runs through the same play helpers as a MIDI keyboard."
+   },
+   "highlight": "play",
+   "goals": [
+    2,
+    3
+   ]
+  }
+ ],
+ "start": {
+  "v": 4,
+  "key": 9,
+  "scale": "minor",
+  "prog": "off",
+  "master": {
+   "a": 0.4,
+   "b": 0.8,
+   "c": 0
+  },
+  "pucks": [
+   {
+    "type": "kick",
+    "x": -380,
+    "y": 200,
+    "steps": "1000100010001000"
+   },
+   {
+    "type": "bass",
+    "x": -380,
+    "y": -200,
+    "steps": "1010101110101010",
+    "notes": [
+     0,
+     null,
+     0,
+     null,
+     3,
+     null,
+     0,
+     5,
+     3,
+     null,
+     0,
+     null,
+     7,
+     null,
+     5,
+     null
+    ]
+   }
+  ]
+ },
+ "goals": [
+  {
+   "text": {
+    "de": "Der Reiter MIDI ist offen",
+    "en": "The MIDI tab is open"
+   },
+   "check": {
+    "goal": "event",
+    "name": "tab_midi"
+   }
+  },
+  {
+   "text": {
+    "de": "Der BASS ist angewählt",
+    "en": "The BASS is selected"
+   },
+   "check": {
+    "goal": "selected",
+    "type": "bass"
+   }
+  },
+  {
+   "text": {
+    "de": "Der Takt läuft",
+    "en": "The beat is running"
+   },
+   "check": {
+    "goal": "playing"
+   }
+  },
+  {
+   "text": {
+    "de": "Es klingt",
+    "en": "It sounds"
+   },
+   "check": {
+    "goal": "heard",
+    "min_db": -25
+   }
+  }
+ ],
+ "badge": {
+  "de": "Klavierspieler",
+  "en": "Piano player"
+ }
+}

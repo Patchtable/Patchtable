@@ -1,0 +1,250 @@
+{
+  "id": "ad-finale",
+  "level": "advanced",
+  "chapter": "adv-drums",
+  "kind": "finale",
+  "title": {
+    "de": "Dein eigenes Kit",
+    "en": "Your own kit"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss gibst du einem Beat mit Kick, Snare und Hat ein eigenes Kit: neue Varianten, ein Perc-Instrument und Zusatzregler. Danach folgen drei Fragen zum Kapitel.",
+    "en": "To finish, you give a beat with kick, snare and hat a kit of your own: new variants, a perc instrument and extra controls. Then come three questions about the chapter."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Wähle für Kick, Snare und Hat je eine der neuen Varianten (jeweils am Ende der Liste im Auswahlfeld „Klangvariante“). Zum Beispiel Dub-Kick, Piccolo und Open-Sizzle.",
+        "en": "Pick one of the new variants for each of kick, snare and hat (at the end of the list in the “Sound variant” box). For example Dub kick, Piccolo and Open sizzle."
+      },
+      "hint": {
+        "de": "Die neuen Varianten beginnen jeweils nach den ersten acht Einträgen der Liste. Der Charakter-Regler darunter verändert sie weiter.",
+        "en": "New variants start after the first eight entries of the list. The character control below changes them further."
+      },
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege eine PERC dazu (Reiter „Klangquellen“) und wähle eines der neuen Instrumente, etwa Agogo, Guiro, Taiko oder Wassertropfen.",
+        "en": "Add a PERC (“Sound sources” tab) and pick one of the new instruments, for example Agogo, Guiro, Taiko or Water drop."
+      },
+      "hint": {
+        "de": "Die neuen Perc-Instrumente stehen ab Eintrag 10 im Auswahlfeld „Klangvariante“.",
+        "en": "The new perc instruments start at entry 10 in the “Sound variant” box."
+      },
+      "highlight": "perc",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Öffne im Reiter „Mehr“ die Eigenschaften: Stelle bei einem Drum-Puck das Kit auf 3 (Lo-Fi) und schiebe die Hat mit „Panorama“ auf mindestens +0,4 nach rechts.",
+        "en": "Open the properties in the “More” tab: set the kit of one drum puck to 3 (lo-fi) and move the hat to the right with “Pan” to at least +0.4."
+      },
+      "highlight": "props",
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt und höre dein Kit. Mit S (Solo) und M (Stumm) hörst du jede Stimme einzeln.",
+        "en": "Start the beat and listen to your kit. S (solo) and M (mute) let you hear each voice on its own."
+      },
+      "goals": [
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -220,
+        "y": 140,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "snare",
+        "x": 190,
+        "y": 150,
+        "steps": "0000100000001000"
+      },
+      {
+        "type": "hat",
+        "x": -120,
+        "y": -190,
+        "steps": "0010001000100010"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Kick und Snare nutzen neue Varianten",
+        "en": "Kick and snare use new variants"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "variant",
+            "puck": "kick",
+            "min": 8
+          },
+          {
+            "goal": "variant",
+            "puck": "snare",
+            "min": 8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat nutzt eine neue Variante",
+        "en": "The hat uses a new variant"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "hat",
+        "min": 8
+      }
+    },
+    {
+      "text": {
+        "de": "Eine Perc nutzt ein neues Instrument",
+        "en": "A perc uses a new instrument"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "perc",
+        "min": 9
+      }
+    },
+    {
+      "text": {
+        "de": "Ein Drum-Puck hat das Kit „Lo-Fi“ (3)",
+        "en": "A drum puck has the “lo-fi” kit (3)"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": [
+          "kick",
+          "snare",
+          "hat",
+          "perc"
+        ],
+        "key": "kit",
+        "value": 3,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat liegt rechts im Stereobild (Panorama mindestens +0,4)",
+        "en": "The hat sits on the right (pan at least +0.4)"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "hat",
+        "key": "pan",
+        "min": 0.4,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Wo findest du Kit, Sättigung, Humanize und Panorama eines Drum-Pucks?",
+        "en": "Where do you find kit, saturation, humanize and pan of a drum puck?"
+      },
+      "options": [
+        {
+          "de": "Im Inspector im Reiter „Mehr“, Bereich „Eigenschaften“",
+          "en": "In the inspector in the “More” tab, “Properties” section"
+        },
+        {
+          "de": "Am Rand des Pucks",
+          "en": "On the rim of the puck"
+        },
+        {
+          "de": "Am Master in der Tischmitte",
+          "en": "On the master in the middle of the table"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Wie erreichst du neue Varianten wie Gabber oder Cross-Stick?",
+        "en": "How do you reach new variants such as Gabber or Cross stick?"
+      },
+      "options": [
+        {
+          "de": "Gar nicht, sie sind nur für den Export",
+          "en": "You can’t, they are only for export"
+        },
+        {
+          "de": "Über das Auswahlfeld „Klangvariante“ im Inspector",
+          "en": "With the “Sound variant” box in the inspector"
+        },
+        {
+          "de": "Nur durch Drehen am Rand",
+          "en": "Only by turning the rim"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "In welchem Bereich lässt sich die „Stimmung (Halbtöne)“ eines Drum-Pucks verschieben?",
+        "en": "In which range can a drum puck’s “Tuning (semitones)” be shifted?"
+      },
+      "options": [
+        {
+          "de": "Um höchstens einen Halbton",
+          "en": "By one semitone at most"
+        },
+        {
+          "de": "Von 0 bis 100 %",
+          "en": "From 0 to 100 %"
+        },
+        {
+          "de": "Um ±12 Halbtöne, also eine Oktave",
+          "en": "By ±12 semitones, so one octave"
+        }
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {
+    "de": "Kit-Schmied",
+    "en": "Kit smith"
+  }
+}

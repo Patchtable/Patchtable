@@ -1,0 +1,245 @@
+{
+  "id": "xe-lpg-formant",
+  "level": "expert",
+  "chapter": "ex-fxdeep",
+  "kind": "lesson",
+  "title": {
+    "de": "LPG und Formant: alle Einstellungen",
+    "en": "LPG and Formant: every setting"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Beim LPG kennst du Zerfall und Charakter schon in Kurzform. Hier drehst du alle Regler gezielt: Empfindlichkeit, Zerfall und die drei Charaktere. Beim FORMANT gehst du durch Vokal, Schärfe, Mix und das Auswahlfeld „Stimme“. Pluck mit LPG und Pad mit FORMANT liegen schon bereit.",
+    "en": "You already know decay and character of the LPG in short form. Here you turn every control on purpose: sensitivity, decay and the three characters. For FORMANT you go through vowel, sharpness, mix and the “Voice” choice. A Pluck with an LPG and a Pad with a FORMANT are ready."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Play“. Links läuft der Pluck durch das LPG, rechts das Pad durch den FORMANT.",
+        "en": "Start the beat with “Play”. On the left the Pluck runs through the LPG, on the right the Pad runs through the FORMANT."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "LPG, Rand = Empfindlichkeit: Sie bestimmt, wie weit sich das Tor bei einem Anschlag öffnet. Außenring = Zerfall: Er bestimmt, wie lange es offen bleibt. Drehe die Empfindlichkeit auf mindestens 80 % und den Zerfall auf mindestens 70 %.",
+        "en": "LPG, rim = Sensitivity: it decides how far the gate opens on a hit. Outer ring = Decay: it decides how long it stays open. Turn the sensitivity to at least 80 % and the decay to at least 70 %."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Dritter Regler = Charakter: „nur Lautstärke“ (links), „beides“ (Mitte), „nur Filter“ (rechts). Stelle ihn auf „nur Filter“, also ab 67 %. Der Ton wird nicht mehr leiser, sondern nur noch heller und dunkler. Probiere danach die anderen beiden zum Vergleich.",
+        "en": "Third control = Character: “volume only” (left), “both” (middle), “filter only” (right). Set it to “filter only”, i.e. 67 % or more. The tone no longer gets quieter, it only gets brighter and darker. Then try the other two for comparison."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Jetzt zum FORMANT. Rand = Vokal: stufenlos von A über E, I und O bis U. Stelle ihn ganz nach rechts auf U (ab 90 %).",
+        "en": "Now the FORMANT. Rim = Vowel: continuous from A through E, I and O to U. Set it all the way right to U (90 % or more)."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Außenring = Schärfe: Wie deutlich der Vokal herauskommt. Dritter Regler = Mix: wie viel Vokalfilter neben dem trockenen Pad. Stelle die Schärfe auf höchstens 30 % und den Mix auf höchstens 50 %: ein sanfter Hauch von Stimme.",
+        "en": "Outer ring = Sharpness: how clearly the vowel comes out. Third control = Mix: how much vowel filter next to the dry Pad. Set sharpness to 30 % at most and mix to 50 % at most: a soft breath of voice."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Öffne im Inspector das Auswahlfeld „Stimme“ mit Mann, Frau, Kind, Bass und Zwerg. Sie ändert, für welche Sprecherin oder welchen Sprecher die Vokale gebaut sind. Wähle „Kind“ und vergleiche mit „Bass“.",
+        "en": "In the inspector open the “Voice” choice with Man, Woman, Child, Bass and Dwarf. It changes which speaker the vowels are built for. Pick “Child” and compare with “Bass”."
+      },
+      "hint": {
+        "de": "Das Auswahlfeld sitzt im Reiter Klang; falls du es dort nicht findest, schau im Reiter Mehr.",
+        "en": "The choice is in the Sound tab; if you do not find it there, look in the More tab."
+      },
+      "goals": [
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 2,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.35,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "pluck",
+        "x": -340,
+        "y": -170,
+        "a": 0.3,
+        "b": 0.5,
+        "c": 0.6,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1001001010010010",
+        "notes": [
+          0,
+          null,
+          null,
+          2,
+          null,
+          null,
+          4,
+          null,
+          5,
+          null,
+          null,
+          4,
+          null,
+          null,
+          2,
+          null
+        ]
+      },
+      {
+        "type": "lpg",
+        "x": -340,
+        "y": 30,
+        "a": 0.5,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "pad",
+        "x": 340,
+        "y": -170,
+        "a": 0.4,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "formant",
+        "x": 340,
+        "y": 30,
+        "a": 0.25,
+        "b": 0.5,
+        "c": 0.8,
+        "level": 0.8,
+        "mute": false
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "LPG: Empfindlichkeit mindestens 80 %, Zerfall mindestens 70 %",
+        "en": "LPG: sensitivity at least 80 %, decay at least 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "lpg",
+            "which": "a",
+            "min": 0.8
+          },
+          {
+            "goal": "param",
+            "puck": "lpg",
+            "which": "b",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "LPG: Charakter „nur Filter“ (ab 67 %)",
+        "en": "LPG: character “filter only” (67 % or more)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "lpg",
+        "which": "c",
+        "min": 0.67
+      }
+    },
+    {
+      "text": {
+        "de": "FORMANT: Vokal U (ab 90 %)",
+        "en": "FORMANT: vowel U (90 % or more)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "formant",
+        "which": "a",
+        "min": 0.9
+      }
+    },
+    {
+      "text": {
+        "de": "FORMANT: Schärfe höchstens 30 %, Mix höchstens 50 %",
+        "en": "FORMANT: sharpness 30 % at most, mix 50 % at most"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "formant",
+            "which": "b",
+            "max": 0.3
+          },
+          {
+            "goal": "param",
+            "puck": "formant",
+            "which": "c",
+            "max": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "FORMANT: Stimme „Kind“",
+        "en": "FORMANT: voice “Child”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "formant",
+        "key": "voice",
+        "value": 2,
+        "default": 0
+      }
+    }
+  ],
+  "badge": {
+    "de": "Tor und Stimme",
+    "en": "Gate and voice"
+  }
+}

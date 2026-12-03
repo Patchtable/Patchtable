@@ -1,0 +1,104 @@
+{
+  "id": "first-table-3",
+  "level": "beginner",
+  "chapter": "first-table",
+  "kind": "lesson",
+  "title": {
+    "de": "Schritte setzen",
+    "en": "Setting steps"
+  },
+  "minutes": 7,
+  "intro": {
+    "de": "Rund um manche Pucks läuft ein Ring aus Punkten, der Step-Ring. Jeder Punkt ist ein Schritt im Takt. Ein leuchtender Punkt heißt: Hier spielt der Puck. So baust du ein Muster.",
+    "en": "Some pucks have a ring of dots around them, the step ring. Each dot is a step in the beat. A lit dot means the puck plays there. That is how you build a pattern."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Auf dem Tisch liegt eine Kick, die schon zwei Schläge spielt (Schritt 5 und 13). Starte den Takt und höre dir an, wie sie klingt.",
+        "en": "There is a Kick on the table that already plays two beats (steps 5 and 13). Start the beat and listen to how it sounds."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Tippe auf Punkte am Step-Ring der Kick, bis mindestens vier Schritte leuchten. Ein erneutes Tippen schaltet einen Schritt wieder aus.",
+        "en": "Tap dots on the step ring of the Kick until at least four steps are lit. Tapping again switches a step off."
+      },
+      "hint": {
+        "de": "Der erste Punkt oben im Ring ist der erste Schlag. Schalte zum Beispiel Schritt 1, 5, 9 und 13 ein – das ist „Vier auf den Boden“.",
+        "en": "The first dot at the top of the ring is the first beat. For example switch on steps 1, 5, 9 and 13: that is “four on the floor”."
+      },
+      "goals": [
+        1,
+        2
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -190,
+        "y": 120,
+        "a": 0.2,
+        "b": 0.35,
+        "c": 0.5,
+        "level": 0.9,
+        "mute": false,
+        "len": 16,
+        "steps": "0000100000001000",
+        "ex": {}
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Mindestens vier Schritte der Kick leuchten",
+        "en": "At least four steps of the Kick are lit"
+      },
+      "check": {
+        "goal": "steps_count",
+        "puck": "kick",
+        "min": 4
+      }
+    },
+    {
+      "text": {
+        "de": "Schritt 1 der Kick ist an",
+        "en": "Step 1 of the Kick is on"
+      },
+      "check": {
+        "goal": "step",
+        "puck": "kick",
+        "index": 1,
+        "on": true
+      }
+    }
+  ],
+  "badge": {
+    "de": "Takt im Griff",
+    "en": "Beat in hand"
+  }
+}

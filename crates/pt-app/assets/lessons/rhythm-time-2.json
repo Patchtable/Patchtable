@@ -1,0 +1,82 @@
+{
+  "id": "rhythm-time-2",
+  "level": "expert",
+  "chapter": "rhythm-time",
+  "kind": "lesson",
+  "title": {"de":"Lange Muster, krumme Längen, Groove","en":"Long patterns, odd lengths, groove"},
+  "minutes": 12,
+  "intro": {"de":"Muster müssen nicht 16 Schritte lang sein: Bis 64 Schritte, also vier Takte, passen auf einen Ring. Zwei Pucks mit verschiedener Länge laufen gegeneinander (Polyrhythmik). Und der Groove am Master und der Versatz je Schritt machen das Timing menschlich.","en":"Patterns need not be 16 steps long: up to 64 steps, i.e. four bars, fit on one ring. Two pucks of different lengths drift against each other (polyrhythm). And the groove on the master and the per-step offset make the timing human."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Wähle den Bass an und stelle im Inspector die Länge auf 48 Schritte, also drei Takte. Ab 33 Schritten zeigt der Ring einen Takt mit den Reitern 1 2 3 unter dem Ring.","en":"Select the Bass and set the length to 48 steps in the inspector, i.e. three bars. From 33 steps on the ring shows one bar with the tabs 1 2 3 below it."},
+      "hint": {"de":"Beim Abspielen läuft die Ansicht mit. Ein Klick auf einen Reiter hält den Takt fest, ein zweiter lässt sie wieder mitlaufen. Taste L ändert die Länge.","en":"During playback the view follows. Clicking a tab holds that bar, a second click lets it follow again. The L key changes the length."},
+      "highlight": "steps",
+      "goals": [1]
+    },
+    {
+      "text": {"de":"Setze die Länge der Hat auf 15. Sie läuft jetzt gegen die 16er der Kick. Die Anzeige in der Leiste nennt, wann alles wieder zusammentrifft.","en":"Set the Hat’s length to 15. It now drifts against the Kick’s 16. The display in the bar tells you when everything lines up again."},
+      "goals": [2]
+    },
+    {
+      "text": {"de":"Wähle den Master (Mitte des Tisches) und suche im Inspector die Groove-Vorlage. Wähle zum Beispiel „MPC 58 %“ oder „Locker“.","en":"Select the Master (middle of the table) and find the groove template in the inspector. Pick for example “MPC 58 %” or “Loose”."},
+      "hint": {"de":"Der Regler „Stärke“ blendet zwischen gerade und voller Vorlage.","en":"The “Amount” control fades between straight and the full template."},
+      "goals": [3]
+    },
+    {
+      "text": {"de":"Stelle im Step-Modus „Versatz“ der Hat (Knopf im Muster-Kopf) Schritt 7 auf mindestens +10 %. Ein Klick schaltet weiter: 0, +10, +25, −10, −25 %.","en":"In the “Offset” step mode of the Hat (button in the pattern header) set step 7 to at least +10 %. A click cycles on: 0, +10, +25, −10, −25 %."},
+      "hint": {"de":"Die Tasten Plus und Minus ändern den Versatz in 5-%-Schritten bis ±50 %.","en":"The plus and minus keys change the offset in 5 % steps up to ±50 %."},
+      "goals": [4]
+    },
+    {
+      "text": {"de":"Höre zu, wie das Muster atmet.","en":"Listen to the pattern breathe."},
+      "goals": [5]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.36363636363636365,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-340,"y":200,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"hat","x":340,"y":-130,"a":0.14,"b":0.15,"c":0.5,"level":0.8,"mute":false,"steps":"0010001000100010"},
+      {"type":"bass","x":-340,"y":-140,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Der Bass hat 48 Schritte","en":"The Bass has 48 steps"},
+      "check": {"goal":"length","puck":"bass","steps":48}
+    },
+    {
+      "text": {"de":"Die Hat hat 15 Schritte","en":"The Hat has 15 steps"},
+      "check": {"goal":"length","puck":"hat","steps":15}
+    },
+    {
+      "text": {"de":"Der Master hat eine Groove-Vorlage","en":"The Master has a groove template"},
+      "check": {"goal":"groove"}
+    },
+    {
+      "text": {"de":"Hat, Schritt 7: Versatz mindestens +10 %","en":"Hat, step 7: offset at least +10 %"},
+      "check": {"goal":"stepattr","puck":"hat","attr":"shf","index":7,"min":10}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Krumme Takte","en":"Odd bars"}
+}

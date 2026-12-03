@@ -1,0 +1,209 @@
+{
+  "id": "ad-extras",
+  "level": "advanced",
+  "chapter": "adv-drums",
+  "kind": "lesson",
+  "title": {
+    "de": "Zusatzregler der Drum-Pucks",
+    "en": "Extra controls of the drum pucks"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Kick, Snare und Hat haben im Inspector mehr Regler, als am Puck zu sehen sind. Du findest sie im Reiter „Mehr“ im Bereich „Eigenschaften“: Kit, Sättigung, Humanize, Abklingen, Stereobreite, Stimmung, Panorama und Länge. Hier probierst du die wichtigsten an einem laufenden Beat aus.",
+    "en": "Kick, snare and hat have more controls in the inspector than you see on the puck. You find them in the “More” tab in the “Properties” section: kit, saturation, humanize, decay, stereo width, tuning, pan and length. Here you try the most important ones on a running beat."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt. Klicke die KICK an, öffne im Inspector den Reiter „Mehr“ und im Bereich „Eigenschaften“ den Regler „Kit“. Er hat vier Stufen: 0 sauber, 1 klar, 2 warm, 3 Lo-Fi. Stelle ihn auf 2 (warm).",
+        "en": "Start the beat. Click the KICK, open the “More” tab in the inspector and find the “Kit” control in the “Properties” section. It has four steps: 0 clean, 1 clear, 2 warm, 3 lo-fi. Set it to 2 (warm)."
+      },
+      "hint": {
+        "de": "„Mehr“ ist der vierte Unterreiter des Inspectors (Klang · Rhythmus · Ausgang · Mehr). Das Kit gibt es bei Snare und Hat genauso.",
+        "en": "“More” is the fourth sub-tab of the inspector (Tone · Rhythm · Output · More). Snare and hat have the same kit control."
+      },
+      "highlight": "props",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle die SNARE. „Sättigung“ macht den Klang dichter und rauer; bei 0 bleibt er sauber. Ziehe sie auf mindestens 60 %. Dann die HAT: „Humanize“ (Vorgabe 50 %) lässt kleine Unterschiede von Schlag zu Schlag zu. Stelle es auf höchstens 10 %.",
+        "en": "Select the SNARE. “Saturation” makes the sound denser and rougher; at 0 it stays clean. Pull it to at least 60 %. Then the HAT: “Humanize” (default 50 %) allows small differences from hit to hit. Set it to 10 % or less."
+      },
+      "hint": {
+        "de": "Bei Humanize 0 klingt jeder Schlag gleich, bei hohen Werten lebendiger. Höre mit S (Solo) nur die Hat.",
+        "en": "At humanize 0 every hit sounds the same, higher values feel livelier. Use S (solo) to hear only the hat."
+      },
+      "goals": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle die KICK. „Abklingen“ bestimmt, wie lange der Schlag ausklingt, „Länge“ wie lang er insgesamt steht. Stelle bei der Kick „Abklingen“ auf höchstens 20 %: Der Schlag wird kurz und trocken. Probiere „Länge“ selbst aus.",
+        "en": "Select the KICK. “Decay” sets how long the hit fades out, “Length” how long it lasts overall. Set the kick’s “Decay” to 20 % or less: the hit gets short and dry. Try “Length” yourself."
+      },
+      "hint": {
+        "de": "Der Außenring (Tiefe/Decay) der Kick und „Abklingen“ im Reiter „Mehr“ wirken beide auf das Ausklingen. Dreh abwechselnd an beiden und höre, wie sie zusammenspielen.",
+        "en": "The kick’s outer ring (depth/decay) and “Decay” in the “More” tab both affect the fade-out. Turn them in turn and listen to how they work together."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "„Stimmung (Halbtöne)“ verschiebt die Tonhöhe um bis zu ±12 Halbtöne, also eine Oktave nach oben oder unten. Stelle sie bei der Kick auf −3 oder tiefer: Die Kick wird tiefer und dunkler.",
+        "en": "“Tuning (semitones)” shifts the pitch by up to ±12 semitones, one octave up or down. Set it on the kick to −3 or lower: the kick gets deeper and darker."
+      },
+      "hint": {
+        "de": "Bei der Snare und der Hat verschiebt dieselbe Stimmung deren Tonhöhe: Ein paar Halbtöne nach oben machen sie spitzer.",
+        "en": "On snare and hat the same tuning shifts their pitch: a few semitones up make them sharper."
+      },
+      "goals": [
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "„Panorama“ schiebt den Puck im Stereobild: −1 ganz links, 0 Mitte, +1 ganz rechts. Stelle die HAT auf mindestens +0,5. Die „Stereobreite“ macht den Klang eines Pucks breiter oder schmaler; probiere sie bei der Snare aus.",
+        "en": "“Pan” moves the puck in the stereo image: −1 far left, 0 centre, +1 far right. Set the HAT to +0.5 or more. “Stereobreite” (stereo width) makes the sound of a puck wider or narrower; try it on the snare."
+      },
+      "hint": {
+        "de": "Mit Kopfhörern hörst du Panorama und Stereobreite am deutlichsten.",
+        "en": "You hear pan and stereo width most clearly on headphones."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -220,
+        "y": 140,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "snare",
+        "x": 190,
+        "y": 150,
+        "steps": "0000100000001000"
+      },
+      {
+        "type": "hat",
+        "x": -120,
+        "y": -190,
+        "steps": "0010001000100010"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick nutzt das Kit „warm“ (2)",
+        "en": "The kick uses the “warm” kit (2)"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "kick",
+        "key": "kit",
+        "value": 2,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Die Snare ist gesättigt (Sättigung mindestens 60 %)",
+        "en": "The snare is saturated (saturation at least 60 %)"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "snare",
+        "key": "sat",
+        "min": 0.6,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat hat Humanize von höchstens 10 %",
+        "en": "The hat has humanize of 10 % or less"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "hat",
+        "key": "hum",
+        "max": 0.1,
+        "default": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick klingt kurz aus (Abklingen höchstens 20 %)",
+        "en": "The kick fades out quickly (decay 20 % or less)"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "kick",
+        "key": "dec",
+        "max": 0.2,
+        "default": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick ist mindestens 3 Halbtöne tiefer gestimmt",
+        "en": "The kick is tuned at least 3 semitones lower"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "kick",
+        "key": "tune",
+        "max": -3,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat liegt rechts im Stereobild (Panorama mindestens +0,5)",
+        "en": "The hat sits on the right (pan at least +0.5)"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "hat",
+        "key": "pan",
+        "min": 0.5,
+        "default": 0
+      }
+    }
+  ],
+  "badge": {
+    "de": "Feinschmecker",
+    "en": "Fine tuner"
+  }
+}

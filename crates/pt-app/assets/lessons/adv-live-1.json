@@ -1,0 +1,21 @@
+{
+  "id": "adv-live-1",
+  "level": "advanced",
+  "chapter": "advanced-live",
+  "kind": "lesson",
+  "title": {"de": "Die Bank", "en": "The bank"},
+  "minutes": 8,
+  "intro": {"de": "Die Bank ist dein Regal am linken Rand: Pucks mit allen Einstellungen ablegen und später wieder einfügen, auch in anderen Szenen. Sogar ganze Effektketten passen hinein.", "en": "The bank is your shelf on the left edge: store pucks with all their settings and insert them again later, even in other scenes. Whole effect chains fit in as well."},
+  "steps": [
+    {"text": {"de": "Falls die Bank nicht zu sehen ist, drücke B (Knopf „Bank“ oben). Wähle die KICK an und drücke im Inspector „In Bank“. Lege dann die SNARE ab, indem du sie auf die Bank ziehst. Der Puck bleibt liegen, die Bank bekommt eine Kopie.", "en": "If the bank is not visible, press B (the “Bank” button at the top). Select the KICK and press “To bank” in the inspector. Then store the SNARE by dragging it onto the bank. The puck stays where it is, the bank gets a copy."}, "hint": {"de": "Die Bank leuchtet beim Darüberziehen auf. „+ Auswahl“ im Bankfenster legt die gerade ausgewählten Pucks ab.", "en": "The bank lights up as you drag over it. “+ Selection” in the bank window stores the currently selected pucks."}, "highlight": "bank", "goals": [0]},
+    {"text": {"de": "Effektkette: Wähle das DELAY an, drücke Strg+K, tippe „Kette“ und führe „Effektkette in der Bank ablegen“ aus. Delay und Reverb dahinter werden ein einziger Eintrag.", "en": "Effect chain: select the DELAY, press Ctrl+K, type “chain” and run “Store effect chain in the bank”. Delay and the reverb behind it become a single entry."}, "hint": {"de": "Im Inspector gibt es für Effekte auch den Knopf „Kette“.", "en": "For effects the inspector also has a “Chain” button."}, "highlight": "commands", "goals": [1]},
+    {"text": {"de": "Füge die Kick wieder ein: Klicke in der Bank auf den Kick-Eintrag. Es liegt jetzt eine zweite Kick auf dem Tisch.", "en": "Insert the kick again: click the kick entry in the bank. There is now a second kick on the table."}, "hint": {"de": "Du kannst Einträge auch auf den Tisch ziehen. Rechtsklick auf einen Eintrag bietet Gruppe, Umbenennen und Überschreiben; „Exportieren“ speichert die ganze Bank als Datei.", "en": "You can also drag entries onto the table. Right-clicking an entry offers group, rename and overwrite; “Export” saves the whole bank as a file."}, "goals": [2]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "snare", "x": -250, "y": -40, "a": 0.14, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -120, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "arp", "x": 160, "y": -180, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "delay", "x": 330, "y": -280, "a": 0.5, "b": 0.45, "c": 0.5, "level": 0.8, "mute": false, "bypass": false, "steps": null}, {"type": "reverb", "x": 400, "y": -110, "a": 0.5, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "bypass": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Die Bank enthält mindestens zwei Einträge", "en": "The bank holds at least two entries"}, "check": {"goal": "bank", "min": 2}},
+    {"text": {"de": "Die Bank enthält mindestens drei Einträge (auch eine Kette)", "en": "The bank holds at least three entries (including a chain)"}, "check": {"goal": "bank", "min": 3}},
+    {"text": {"de": "Aus der Bank ist eine zweite Kick eingefügt", "en": "A second kick has been inserted from the bank"}, "check": {"goal": "puck", "type": "kick", "min": 2}}
+  ],
+  "badge": {"de": "Bank-Halter", "en": "Bank keeper"}
+}

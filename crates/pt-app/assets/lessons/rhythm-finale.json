@@ -1,0 +1,218 @@
+{
+  "id": "rhythm-finale",
+  "level": "beginner",
+  "chapter": "rhythm",
+  "kind": "finale",
+  "title": {
+    "de": "Dein Groove",
+    "en": "Your groove"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss baust du auf dem leeren Tisch einen eigenen Groove: Kick, Snare und Hat mit selbst gezeichneten Mustern, in einem ruhigen Tempo wie im Boom-Bap. Danach folgen drei Fragen zum Kapitel.",
+    "en": "To finish, build a groove of your own on the empty table: kick, snare and hat with patterns you draw yourself, at a relaxed tempo like boom-bap. Then come three questions about the chapter."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege eine Kick, eine Snare und eine Hat auf den leeren Tisch.",
+        "en": "Place a Kick, a Snare and a Hat on the empty table."
+      },
+      "goals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Zeichne die Muster: die Kick mit mindestens vier Schritten, die Snare auf 5 und 13, die Hat mit mindestens sechs Schritten.",
+        "en": "Draw the patterns: the kick with at least four steps, the snare on 5 and 13, the hat with at least six steps."
+      },
+      "hint": {
+        "de": "Die Kick auf 1, 5, 9 und 13 trägt den Beat. Wenn du magst, setze zusätzlich Schritt 11: schon klingt es lockerer.",
+        "en": "The kick on 1, 5, 9 and 13 carries the beat. If you like, add step 11 as well: it sounds looser right away."
+      },
+      "goals": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Stelle am Master (Mitte des Tisches) ein ruhiges Tempo zwischen 80 und 110 BPM ein und starte den Takt.",
+        "en": "Set a relaxed tempo between 80 and 110 BPM on the master (middle of the table) and start the beat."
+      },
+      "hint": {
+        "de": "Das Tempo stellst du mit dem Rand des Masters ein, oder du klopfst es mit der Taste T.",
+        "en": "You set the tempo with the rim of the master, or you tap it with the T key."
+      },
+      "goals": [
+        6,
+        7
+      ]
+    }
+  ],
+  "start": "empty",
+  "goals": [
+    {
+      "text": {
+        "de": "Eine Kick liegt auf dem Tisch",
+        "en": "A Kick is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "kick",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Eine Snare liegt auf dem Tisch",
+        "en": "A Snare is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "snare",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Eine Hat liegt auf dem Tisch",
+        "en": "A Hat is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "hat",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Mindestens vier Schritte der Kick leuchten",
+        "en": "At least four steps of the Kick are lit"
+      },
+      "check": {
+        "goal": "steps_count",
+        "puck": "kick",
+        "min": 4
+      }
+    },
+    {
+      "text": {
+        "de": "Die Snare spielt auf 5 und 13",
+        "en": "The Snare plays on 5 and 13"
+      },
+      "check": {
+        "goal": "pattern",
+        "puck": "snare",
+        "steps": [
+          5,
+          13
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Mindestens sechs Schritte der Hat leuchten",
+        "en": "At least six steps of the Hat are lit"
+      },
+      "check": {
+        "goal": "steps_count",
+        "puck": "hat",
+        "min": 6
+      }
+    },
+    {
+      "text": {
+        "de": "Das Tempo liegt zwischen 80 und 110 BPM",
+        "en": "The tempo is between 80 and 110 BPM"
+      },
+      "check": {
+        "goal": "bpm",
+        "min": 80,
+        "max": 110
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Was verteilt der Rand einer Kick, wenn du ihn nach rechts drehst?",
+        "en": "What does the rim of a kick spread when you turn it clockwise?"
+      },
+      "options": [
+        {
+          "de": "Mehr Schläge auf die Schritte des Rings",
+          "en": "More hits over the steps of the ring"
+        },
+        {
+          "de": "Die Tonart des Tisches",
+          "en": "The key of the table"
+        },
+        {
+          "de": "Das Tempo des Masters",
+          "en": "The tempo of the master"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Auf welchen Schritten spielt die Snare im klassischen Muster mit 16 Schritten?",
+        "en": "On which steps does the snare play in the classic 16-step pattern?"
+      },
+      "options": [
+        {
+          "de": "Auf 1, 5, 9 und 13",
+          "en": "On 1, 5, 9 and 13"
+        },
+        {
+          "de": "Auf 5 und 13",
+          "en": "On 5 and 13"
+        },
+        {
+          "de": "Auf jedem Schritt",
+          "en": "On every step"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Was passiert mit einem Puck, den du mit M stumm schaltest?",
+        "en": "What happens to a puck that you mute with M?"
+      },
+      "options": [
+        {
+          "de": "Er wird vom Tisch gelöscht",
+          "en": "It is deleted from the table"
+        },
+        {
+          "de": "Er spielt doppelt so schnell",
+          "en": "It plays twice as fast"
+        },
+        {
+          "de": "Er bleibt liegen, ist aber nicht mehr zu hören",
+          "en": "It stays on the table but is no longer heard"
+        }
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {
+    "de": "Groove-Bauer",
+    "en": "Groove builder"
+  }
+}

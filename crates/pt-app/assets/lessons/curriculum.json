@@ -1,0 +1,481 @@
+{
+ "version": 1,
+ "levels": [
+  {
+   "id": "beginner",
+   "symbol": "pad",
+   "title": {
+    "de": "Einsteiger",
+    "en": "Beginner"
+   },
+   "description": {
+    "de": "Der Tisch, die ersten Pucks, Nähe und Kabel, Master, Muster, Tempo und Tonart – und jeder Einsteiger-Puck mit allen seinen Reglern. Alles, was die Ansicht „Einsteiger“ in der App zeigt.",
+    "en": "The table, your first pucks, proximity and cables, master, patterns, tempo and key – and every beginner puck with all of its controls: everything the “Beginner” view of the app shows."
+   },
+   "chapters": [
+    {
+     "id": "first-table",
+     "symbol": "kick",
+     "title": {
+      "de": "Dein erster Tisch",
+      "en": "Your first table"
+     },
+     "description": {
+      "de": "Pucks auf den Tisch legen, drehen, Schritte setzen und den ersten Beat bauen.",
+      "en": "Place pucks on the table, turn them, set steps and build your first beat."
+     },
+     "lessons": [
+      "first-table-1",
+      "first-table-2",
+      "first-table-3",
+      "first-table-finale"
+     ]
+    },
+    {
+     "id": "rhythm",
+     "symbol": "snare",
+     "title": {
+      "de": "Rhythmus",
+      "en": "Rhythm"
+     },
+     "description": {
+      "de": "Kick, Snare und Hat, Step-Muster zeichnen, Tempo tippen und Stimmen stumm schalten.",
+      "en": "Kick, snare and hat, drawing step patterns, tapping the tempo and muting voices."
+     },
+     "lessons": [
+      "rhythm-1",
+      "rhythm-2",
+      "rhythm-3",
+      "rhythm-finale"
+     ]
+    },
+    {
+     "id": "pucks-drums",
+     "symbol": "kick",
+     "title": {
+      "de": "Schlagzeug-Pucks im Detail",
+      "en": "Drum pucks in detail"
+     },
+     "description": {
+      "de": "Kick, Snare, Hat und der Master: jeder Regler, die Klangvarianten, Pegel, Stumm und Solo.",
+      "en": "Kick, snare, hat and the master: every control, the sound variants, level, mute and solo."
+     },
+     "lessons": [
+      "pd-kick",
+      "pd-snare-hat",
+      "pd-master",
+      "pd-finale"
+     ]
+    },
+    {
+     "id": "melody-sound",
+     "symbol": "bass",
+     "title": {
+      "de": "Melodie und Klang",
+      "en": "Melody and sound"
+     },
+     "description": {
+      "de": "Bass, Arp, Pad und Chord in der Tonart, Effekte durch Nähe, dritter Regler und LFO.",
+      "en": "Bass, arp, pad and chord in key, effects by proximity, the third control and the LFO."
+     },
+     "lessons": [
+      "melody-1",
+      "melody-2",
+      "melody-3",
+      "melody-finale"
+     ]
+    },
+    {
+     "id": "pucks-melody",
+     "symbol": "bass",
+     "title": {
+      "de": "Melodie-Pucks im Detail",
+      "en": "Melody pucks in detail"
+     },
+     "description": {
+      "de": "Bass, Arp, Pad und Chord: Noten, Grundton, Dichte, Akkord und alle Klangvarianten.",
+      "en": "Bass, arp, pad and chord: notes, root, density, chord and all sound variants."
+     },
+     "lessons": [
+      "pm-bass",
+      "pm-arp",
+      "pm-pad-chord",
+      "pm-finale"
+     ]
+    },
+    {
+     "id": "pucks-fx",
+     "symbol": "filter",
+     "title": {
+      "de": "Effekte und LFO im Detail",
+      "en": "Effects and LFO in detail"
+     },
+     "description": {
+      "de": "Filter, Delay, Reverb, Dist und LFO: jeder Regler, jeder Typ und wie ein Effekt zu seiner Quelle findet.",
+      "en": "Filter, delay, reverb, dist and LFO: every control, every type and how an effect finds its source."
+     },
+     "lessons": [
+      "pf-filter",
+      "pf-delay-reverb",
+      "pf-dist-lfo",
+      "pf-finale"
+     ]
+    },
+    {
+     "id": "save-share",
+     "symbol": "master",
+     "title": {
+      "de": "Speichern und Teilen",
+      "en": "Save and share"
+     },
+     "description": {
+      "de": "Rückgängig, Auswahl und Duplizieren, Szenen, WAV-Aufnahme und der Weg zu Vorlagen und Link.",
+      "en": "Undo, selection and duplicating, scenes, WAV recording and the way to templates and links."
+     },
+     "lessons": [
+      "share-1",
+      "share-2",
+      "share-3",
+      "share-finale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "advanced",
+   "symbol": "arp",
+   "title": {
+    "de": "Fortgeschritten",
+    "en": "Advanced"
+   },
+   "description": {
+    "de": "Klassische Quellen und Effekte, Hüllkurve und Zufall, Mixer, Noten, Kabel, Bank, Szenen, Bewegungen, MIDI und Export – dazu alle Zusatzregler, Klangvarianten, Samples und Effekt-Einstellungen im Detail.",
+    "en": "Classic sources and effects, envelope and random, mixer, notes, cables, bank, scenes, movements, MIDI and export – plus all extra controls, sound variants, samples and effect settings in detail."
+   },
+   "chapters": [
+    {
+     "id": "advanced-sources",
+     "symbol": "fm",
+     "title": {
+      "de": "Klangquellen und Effekte",
+      "en": "Sources and effects"
+     },
+     "description": {
+      "de": "Noise, Fat, FM, Wave, Pluck, Modal und Granular, dazu Chorus, Ping-Pong, Crush, Sidechain und Comp.",
+      "en": "Noise, Fat, FM, Wave, Pluck, Modal and Granular, plus Chorus, Ping-Pong, Crush, Sidechain and Comp."
+     },
+     "lessons": [
+      "adv-sources-1",
+      "adv-sources-2",
+      "adv-sources-3",
+      "adv-sources-finale"
+     ]
+    },
+    {
+     "id": "adv-synth",
+     "symbol": "fat",
+     "title": {
+      "de": "Synth-Pucks im Detail",
+      "en": "Synth pucks in detail"
+     },
+     "description": {
+      "de": "Bass, Arp, Pad, Fat, Chord, FM, Wave, Pluck und Modal: Varianten, Charakter-Regler und Zusatzregler.",
+      "en": "Bass, arp, pad, fat, chord, FM, wave, pluck and modal: variants, character controls and extra controls."
+     },
+     "lessons": [
+      "as-bass-arp",
+      "as-pad-fat-chord",
+      "as-fm-wave",
+      "as-pluck-modal",
+      "as-finale"
+     ]
+    },
+    {
+     "id": "adv-samples",
+     "symbol": "sample",
+     "title": {
+      "de": "Samples, Slicer und VST",
+      "en": "Samples, slicer and VST"
+     },
+     "description": {
+      "de": "Optional: Sample, Slicer, Granular und VST mit Modi, Teilen, Körnern und Plugin-Einstellungen. Du brauchst dafür Audiodateien oder Plugins, die nicht jeder hat.",
+      "en": "Optional: sample, slicer, granular and VST with modes, slices, grains and plugin settings. You need audio files or plugins that not everyone has."
+     },
+     "lessons": [
+      "asm-sample",
+      "asm-slicer",
+      "asm-granular",
+      "asm-vst",
+      "asm-finale"
+     ],
+     "optional": true
+    },
+    {
+     "id": "adv-midi",
+     "symbol": "chord",
+     "optional": true,
+     "title": {
+      "de": "MIDI und Computer-Klavier",
+      "en": "MIDI and computer piano"
+     },
+     "description": {
+      "de": "Optional: Computer-Klavier, Spielhilfen, Noten aufnehmen sowie Regler, Takt und Szenen per MIDI. Alles geht auch ohne MIDI-Gerät.",
+      "en": "Optional: computer piano, play helpers, recording notes, and controls, clock and scenes via MIDI. Everything also works without a MIDI device."
+     },
+     "lessons": [
+      "midi-1",
+      "midi-2",
+      "midi-3",
+      "midi-finale"
+     ]
+    },
+    {
+     "id": "advanced-modulation",
+     "symbol": "lfo",
+     "title": {
+      "de": "Steuern und Modulieren",
+      "en": "Control and modulation"
+     },
+     "description": {
+      "de": "Hüllkurven, LFO und Zufall, Kabel von Hand, Slaves, Mixer und Limiter.",
+      "en": "Envelopes, LFO and random, manual cables, slaves, mixer and limiter."
+     },
+     "lessons": [
+      "adv-mod-1",
+      "adv-mod-2",
+      "adv-mod-3",
+      "adv-mod-finale"
+     ]
+    },
+    {
+     "id": "adv-moddeep",
+     "symbol": "lfo",
+     "title": {
+      "de": "Modulatoren im Detail",
+      "en": "Modulators in detail"
+     },
+     "description": {
+      "de": "LFO-Formen und Sync, Env, Random und der Quantisierer.",
+      "en": "LFO shapes and sync, env, random and the quantiser."
+     },
+     "lessons": [
+      "am-lfo",
+      "am-env-random",
+      "am-finale"
+     ]
+    },
+    {
+     "id": "adv-fx",
+     "symbol": "delay",
+     "title": {
+      "de": "Effekte im Detail",
+      "en": "Effects in detail"
+     },
+     "description": {
+      "de": "Filter-Arten, Dist, Crush, Delay-Modi, Ping-Pong, Stutter, Hallräume, Chorus, Flanger, Phaser, Comp, Sidechain, Pitch und Slave.",
+      "en": "Filter kinds, dist, crush, delay modes, ping-pong, stutter, reverb rooms, chorus, flanger, phaser, comp, sidechain, pitch and slave."
+     },
+     "lessons": [
+      "afx-filter-dist",
+      "afx-time",
+      "afx-space",
+      "afx-dynamics",
+      "afx-finale"
+     ]
+    },
+    {
+     "id": "advanced-music",
+     "symbol": "bass",
+     "title": {
+      "de": "Musik und Noten",
+      "en": "Music and notes"
+     },
+     "description": {
+      "de": "Musterlänge, Swing und Groove, der Noten-Editor mit Slide und Akzent, Akkordfolgen.",
+      "en": "Pattern length, swing and groove, the note editor with slide and accent, chord progressions."
+     },
+     "lessons": [
+      "adv-music-1",
+      "adv-music-2",
+      "adv-music-3",
+      "adv-music-finale"
+     ]
+    },
+    {
+     "id": "adv-drums",
+     "symbol": "perc",
+     "title": {
+      "de": "Schlagzeug: Zusatzregler und Varianten",
+      "en": "Drums: extra controls and variants"
+     },
+     "description": {
+      "de": "Kit, Sättigung, Humanize und Co., die neuen Klangvarianten sowie Perc und Noise im Detail.",
+      "en": "Kit, saturation, humanize and more, the new sound variants, plus perc and noise in detail."
+     },
+     "lessons": [
+      "ad-extras",
+      "ad-variants",
+      "ad-perc-noise",
+      "ad-finale"
+     ]
+    },
+    {
+     "id": "advanced-live",
+     "symbol": "bus",
+     "title": {
+      "de": "Live und Ablage",
+      "en": "Live and storage"
+     },
+     "description": {
+      "de": "Bank, Szenen und Überblenden, Bewegungen aufnehmen, MIDI-Grundlagen und Stem-Export.",
+      "en": "Bank, scenes and crossfades, recording motions, MIDI basics and stem export."
+     },
+     "lessons": [
+      "adv-live-1",
+      "adv-live-2",
+      "adv-live-3",
+      "adv-live-finale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "expert",
+   "symbol": "fat",
+   "title": {
+    "de": "Experte",
+    "en": "Expert"
+   },
+   "description": {
+    "de": "Eurorack-Module, Mod-Matrix, Ducking, Wahrscheinlichkeit und Ratchets, Song-Modus, Wavetable, Gruppen und Performance – mit allen Einstellungen der Experten-Pucks.",
+    "en": "Eurorack modules, mod matrix, ducking, probability and ratchets, song mode, wavetable, groups and performance – with every setting of the expert pucks."
+   },
+   "chapters": [
+    {
+     "id": "eurorack-lab",
+     "symbol": "reso",
+     "title": {
+      "de": "Eurorack-Werkstatt",
+      "en": "Eurorack workshop"
+     },
+     "description": {
+      "de": "Resonator, Ringmodulator, LPG, Formant, Frequenzschieber, Band-Echo und Shimmer – und wie du aus Kabeln eigene Module baust.",
+      "en": "Resonator, ring modulator, LPG, formant, frequency shifter, tape echo and shimmer – and how to build your own modules from cables."
+     },
+     "lessons": [
+      "eurorack-lab-1",
+      "eurorack-lab-2",
+      "eurorack-lab-3",
+      "eurorack-lab-finale"
+     ]
+    },
+    {
+     "id": "ex-fxdeep",
+     "symbol": "reso",
+     "title": {
+      "de": "Eurorack-Einstellungen",
+      "en": "Eurorack settings"
+     },
+     "description": {
+      "de": "Reso, Ring, LPG, Formant, Tape, Shift und Shimmer: jeder Regler und jedes Auswahlfeld.",
+      "en": "Reso, ring, LPG, formant, tape, shift and shimmer: every control and every selector."
+     },
+     "lessons": [
+      "xe-reso-ring",
+      "xe-lpg-formant",
+      "xe-tape-shift-shimmer",
+      "xe-finale"
+     ]
+    },
+    {
+     "id": "mod-dynamics",
+     "symbol": "follow",
+     "title": {
+      "de": "Modulation und Dynamik",
+      "en": "Modulation and dynamics"
+     },
+     "description": {
+      "de": "Mod-Matrix, Step CV, Gate, Follow, Ducking, Sidechain, Aftertouch und der Kurven-Editor.",
+      "en": "Mod matrix, step CV, gate, follow, ducking, sidechain, aftertouch and the curve editor."
+     },
+     "lessons": [
+      "mod-dynamics-1",
+      "mod-dynamics-2",
+      "mod-dynamics-3",
+      "mod-dynamics-finale"
+     ]
+    },
+    {
+     "id": "ex-moddeep",
+     "symbol": "stepcv",
+     "title": {
+      "de": "Experten-Modulatoren im Detail",
+      "en": "Expert modulators in detail"
+     },
+     "description": {
+      "de": "Step CV, Gate, Follow und Touch: alle Regler und das Ziel in der Mod-Matrix.",
+      "en": "Step CV, gate, follow and touch: all controls and the target in the mod matrix."
+     },
+     "lessons": [
+      "xm-stepcv-gate",
+      "xm-follow-touch",
+      "xm-finale"
+     ]
+    },
+    {
+     "id": "rhythm-time",
+     "symbol": "stepcv",
+     "title": {
+      "de": "Rhythmus und Zeit",
+      "en": "Rhythm and time"
+     },
+     "description": {
+      "de": "Chance und Ratchets, lange Muster, krumme Längen, Groove, Wavetable, Skalen-Quantisierer und der Song-Modus.",
+      "en": "Chance and ratchets, long patterns, odd lengths, groove, wavetable, scale quantiser and song mode."
+     },
+     "lessons": [
+      "rhythm-time-1",
+      "rhythm-time-2",
+      "rhythm-time-3",
+      "rhythm-time-finale"
+     ]
+    },
+    {
+     "id": "stage-ensemble",
+     "symbol": "bus",
+     "title": {
+      "de": "Bühne und Zusammenspiel",
+      "en": "Stage and ensemble"
+     },
+     "description": {
+      "de": "Performance-Ansicht, MIDI-Controller, Tonart per Taste, Ordnung am Tisch, Export und Sparmodus.",
+      "en": "Performance view, MIDI controllers, key by note, order on the table, export and eco mode."
+     },
+     "lessons": [
+      "stage-ensemble-1",
+      "stage-ensemble-2",
+      "stage-ensemble-3",
+      "stage-ensemble-finale"
+     ]
+    },
+    {
+     "id": "ex-midi",
+     "symbol": "chord",
+     "optional": true,
+     "title": {
+      "de": "MIDI für Experten",
+      "en": "MIDI for experts"
+     },
+     "description": {
+      "de": "Optional: MIDI-Kanäle je Puck, Tasten-Aktionen, Noten ausgeben und MIDI-Datei exportieren.",
+      "en": "Optional: MIDI channel per puck, key actions, outputting notes and exporting a MIDI file."
+     },
+     "lessons": [
+      "xmidi-1",
+      "xmidi-finale"
+     ]
+    }
+   ]
+  }
+ ]
+}

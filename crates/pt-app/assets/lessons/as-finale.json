@@ -1,0 +1,261 @@
+{
+  "id": "as-finale",
+  "level": "advanced",
+  "chapter": "adv-synth",
+  "kind": "finale",
+  "title": {
+    "de": "Deine Synth-Band",
+    "en": "Your synth band"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss baust du aus dem Kapitel „Synth-Pucks im Detail“ eine kleine Synth-Band: eine tiefe Stimme, zwei Klangfarben-Pucks, eine Fläche und eine besondere Klangvariante. Danach folgen drei Fragen.",
+    "en": "To finish, build a small synth band from the chapter “Synth pucks in detail”: a low voice, two tone-colour pucks, a pad and a special sound variant. Then come three questions."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege eine tiefe Stimme auf den Tisch: einen BASS oder einen FAT.",
+        "en": "Place a low voice on the table: a BASS or a FAT."
+      },
+      "hint": {
+        "de": "Bass ist einstimmig und tief, Fat ein breiter Unisono-Synth.",
+        "en": "Bass is monophonic and deep, Fat is a wide unison synth."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege mindestens zwei Pucks aus FM, WAVE, PLUCK und MODAL dazu.",
+        "en": "Add at least two pucks from FM, WAVE, PLUCK and MODAL."
+      },
+      "hint": {
+        "de": "Du darfst auch zwei gleiche nehmen, etwa zwei Modals mit verschiedenem Grundton. Halte etwas Abstand, damit sie sich nicht verdecken.",
+        "en": "You may also take two of the same, for example two Modals with different roots. Keep some distance so they do not cover each other."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Ergänze eine Fläche: einen PAD oder einen CHORD.",
+        "en": "Add a pad voice: a PAD or a CHORD."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle bei einem FM, WAVE, PLUCK oder MODAL im Feld „Klangvariante“ (Inspector, Reiter „Puck“, Unterreiter „Klang“) eine Variante weiter hinten in der Liste, ab der sechsten.",
+        "en": "On an FM, WAVE, PLUCK or MODAL pick a variant further back in the list, from the sixth on, in the “Sound variant” field (inspector, tab “Puck”, sub-tab “Sound”)."
+      },
+      "hint": {
+        "de": "Zum Beispiel Marimba (FM), Rohrblatt (Wave), Koto (Pluck) oder Handpan (Modal).",
+        "en": "For example Marimba (FM), Reed (Wave), Koto (Pluck) or Handpan (Modal)."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt und höre dir deine Synth-Band an. Mit M schaltest du einzelne Stimmen stumm.",
+        "en": "Start the beat and listen to your synth band. Mute single voices with M."
+      },
+      "highlight": "play",
+      "goals": [
+        4,
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -220,
+        "y": 140,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "hat",
+        "x": -120,
+        "y": -190,
+        "a": 0.14,
+        "b": 0.15,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Ein BASS oder FAT liegt auf dem Tisch",
+        "en": "A BASS or FAT is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": [
+          "bass",
+          "fat"
+        ],
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Mindestens zwei Pucks aus FM, WAVE, PLUCK und MODAL",
+        "en": "At least two pucks from FM, WAVE, PLUCK and MODAL"
+      },
+      "check": {
+        "goal": "puck",
+        "type": [
+          "fm",
+          "wave",
+          "pluck",
+          "modal"
+        ],
+        "min": 2
+      }
+    },
+    {
+      "text": {
+        "de": "Ein PAD oder CHORD liegt auf dem Tisch",
+        "en": "A PAD or CHORD is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": [
+          "pad",
+          "chord"
+        ],
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Eine Klangvariante ab der sechsten ist gewählt",
+        "en": "A sound variant from the sixth on is chosen"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": [
+          "fm",
+          "wave",
+          "pluck",
+          "modal"
+        ],
+        "min": 5
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Es klingt",
+        "en": "It sounds"
+      },
+      "check": {
+        "goal": "heard",
+        "min_db": -25
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Wie heißt der dritte Regler des FM-Pucks, und was legt er fest?",
+        "en": "What is the third control of the FM puck called, and what does it set?"
+      },
+      "options": [
+        {
+          "de": "Panorama: ob der Klang links oder rechts liegt",
+          "en": "Pan: whether the sound sits left or right"
+        },
+        {
+          "de": "Verhältnis: wie die beiden Schwingungen zueinander stehen (z. B. 1:3 für Glocke)",
+          "en": "Ratio: how the two oscillations relate to each other (e.g. 1:3 for bell)"
+        },
+        {
+          "de": "Tempo: wie schnell das Muster läuft",
+          "en": "Tempo: how fast the pattern runs"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Was stellt der Außenring bei PLUCK und MODAL ein?",
+        "en": "What does the outer ring set on PLUCK and MODAL?"
+      },
+      "options": [
+        {
+          "de": "Die Tonart des Tisches",
+          "en": "The key of the table"
+        },
+        {
+          "de": "Die Anzahl der Schläge im Ring",
+          "en": "The number of hits in the ring"
+        },
+        {
+          "de": "Das Abklingen: wie lange der Ton nachklingt",
+          "en": "The decay: how long the note rings"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "q": {
+        "de": "Wo wählst du die Klangvariante bei FAT und CHORD, da der dritte Regler dort etwas anderes bedeutet (Cutoff bzw. Rhythmus)?",
+        "en": "Where do you pick the sound variant on FAT and CHORD, since the third control means something else there (cutoff or rhythm)?"
+      },
+      "options": [
+        {
+          "de": "Im Inspector im Bereich „Eigenschaften“",
+          "en": "In the inspector in the “Properties” section"
+        },
+        {
+          "de": "Am Master in der Tischmitte",
+          "en": "On the master in the middle of the table"
+        },
+        {
+          "de": "Gar nicht, beide haben nur einen Klang",
+          "en": "Not at all, both have just one sound"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "badge": {
+    "de": "Synth-Band",
+    "en": "Synth band"
+  }
+}

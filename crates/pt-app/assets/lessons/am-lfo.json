@@ -1,0 +1,186 @@
+{
+  "id": "am-lfo",
+  "level": "advanced",
+  "chapter": "adv-moddeep",
+  "kind": "lesson",
+  "title": {
+    "de": "LFO im Detail",
+    "en": "The LFO in detail"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Du kennst den LFO schon. Jetzt schaust du genauer hin: Wohin wirkt er, welche Formen gibt es, wie wählst du Rate und Tiefe? Der LFO hat neun Formen und bewegt immer den Hauptregler seines Ziels.",
+    "en": "You already know the LFO. Now take a closer look: where does it act, which shapes are there, how do you pick rate and depth? The LFO has nine shapes and always moves the main control of its target."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Der LFO liegt neben der Kick und bewegt deren Pegel: Der Hauptregler eines Schlagzeug-Pucks ist die Lautstärke. Starte den Takt und höre das Auf und Ab.",
+        "en": "The LFO sits next to the Kick and moves its level: the main control of a drum puck is its volume. Start the beat and hear the up and down."
+      },
+      "hint": {
+        "de": "Jeder Puck hat einen eigenen Hauptregler als Ziel, beim Filter ist es der Cutoff. Einen anderen Regler als Ziel wählst du erst ab Experte (Eigenschaften → Ziel-Regler).",
+        "en": "Every puck has its own main control as target; for the filter it is the cutoff. Choosing a different control as target is only possible from Expert (Properties → Target control)."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Ziehe den LFO nun neben den FILTER links, näher an ihm als am Bass. Jetzt wandert der Cutoff statt der Kick-Lautstärke.",
+        "en": "Now drag the LFO next to the FILTER on the left, closer to it than to the bass. Now the cutoff moves instead of the kick volume."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle den LFO an und öffne im Inspector („Puck“ → „Klang“) den Abschnitt „Variante“, Auswahlfeld „Form“. Es gibt Sinus, Dreieck, Säge, Rechteck, Sample & Hold, Zufall weich, Treppe, Exponential und Dreieck schief. Wähle eine andere Form als Sinus.",
+        "en": "Select the LFO and open the “Variant” section in the inspector (“Puck” → “Sound”), selection box “Shape”. There are sine, triangle, saw, square, sample & hold, smooth random, steps, exponential and skewed triangle. Pick a shape other than sine."
+      },
+      "hint": {
+        "de": "Sinus und Dreieck gleiten sanft, die Säge steigt und fällt schlagartig, das Rechteck springt zwischen zwei Werten, Sample & Hold hält immer wieder einen neuen Wert. Probiere mehrere aus, am besten auch Treppe.",
+        "en": "Sine and triangle glide softly, the saw rises and drops abruptly, the square jumps between two values, sample & hold keeps holding a new value. Try several, preferably the steps shape too."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des LFO heißt „Rate“: wie schnell er schwingt. Drehe ihn unter 20 %: ein langer Sweep. Laut Hilfe kann ein LFO auch mit dem Takt synchron laufen, dann bleibt er im Tempo des Tisches.",
+        "en": "The rim of the LFO is called “Rate”: how fast it swings. Turn it below 20 %: a long sweep. According to the help, an LFO can also run in sync with the beat, so it stays in the table’s tempo."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Tiefe“: wie weit der LFO den Regler bewegt. Drehe ihn auf mindestens 70 %, damit der Cutoff weit schwingt.",
+        "en": "The outer ring is called “Depth”: how far the LFO moves the control. Turn it to at least 70 % so the cutoff swings widely."
+      },
+      "goals": [
+        4
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": 260,
+        "y": 200,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -300,
+        "y": 130,
+        "a": 0.4,
+        "b": 0.45,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "filter",
+        "x": -300,
+        "y": -30,
+        "a": 0.6,
+        "b": 0.25,
+        "c": 0.17,
+        "level": 0.8,
+        "mute": false,
+        "bypass": false
+      },
+      {
+        "type": "lfo",
+        "x": 340,
+        "y": 60,
+        "a": 0.4,
+        "b": 0.5
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der LFO bewegt den Filter",
+        "en": "The LFO moves the filter"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "lfo",
+        "to": "filter"
+      }
+    },
+    {
+      "text": {
+        "de": "Der LFO hat eine andere Form als Sinus",
+        "en": "The LFO uses a shape other than sine"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "lfo",
+        "key": "shape",
+        "min": 1,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Die Rate des LFO steht unter 20 %",
+        "en": "The LFO rate is below 20 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "lfo",
+        "which": "a",
+        "max": 0.2
+      }
+    },
+    {
+      "text": {
+        "de": "Die Tiefe des LFO steht auf mindestens 70 %",
+        "en": "The LFO depth is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "lfo",
+        "which": "b",
+        "min": 0.7
+      }
+    }
+  ],
+  "badge": {
+    "de": "LFO-Profi",
+    "en": "LFO pro"
+  }
+}

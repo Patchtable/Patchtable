@@ -1,0 +1,321 @@
+{
+  "id": "afx-space",
+  "level": "advanced",
+  "chapter": "adv-fx",
+  "kind": "lesson",
+  "title": {
+    "de": "Raum und Bewegung: Hall, Chorus, Flanger, Phaser und Auto-Wah",
+    "en": "Space and movement: reverb, chorus, flanger, phaser and auto-wah"
+  },
+  "minutes": 12,
+  "intro": {
+    "de": "Fünf Effekte, die dem Klang Raum und Bewegung geben. Pad, Arp und Bass liegen schon bei ihren Effekten. Du wählst Räume, Stimmen, LFO-Formen, Stufen und Filterarten im Abschnitt „Variante“ und stellst Feinregler im Reiter „Mehr“ ein.",
+    "en": "Five effects that give the sound space and movement. Pad, arp and bass already sit next to their effects. You pick rooms, voices, LFO shapes, stages and filter kinds in the section “Variante” and set fine controls in the tab “Mehr” (more)."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Der REVERB oben in der Mitte macht Hall: Rand a ist der „Anteil“, Außenring b die „Dämpfung“. Im Inspector, Reiter „Klang“, Abschnitt „Variante“, wählst du den „Raum“: Hall, Raum, Platte, Kathedrale, Studio, Ambient, „Dunkler Saal“ oder Tunnel. Wähle „Ambient“ und starte den Takt.",
+        "en": "The REVERB at the top centre makes reverb: the rim a is the “Amount”, the outer ring b the “Damping”. In the inspector, tab “Klang” (tone), section “Variante” (variant), you pick the “Raum” (room): Hall, Room, Plate, Cathedral, Studio, Ambient, “Dark hall” or Tunnel. Pick “Ambient” and start the beat."
+      },
+      "hint": {
+        "de": "Die Räume Studio, Ambient, Dunkler Saal und Tunnel sind neu. Gemessene Nachhallzeit bei Standard-Länge: Studio 0,7 s, Ambient 5,6 s, Dunkler Saal 4,2 s, Tunnel 9,5 s.",
+        "en": "The rooms Studio, Ambient, Dark hall and Tunnel are new. Measured reverb time at default length: Studio 0.7 s, Ambient 5.6 s, Dark hall 4.2 s, Tunnel 9.5 s."
+      },
+      "highlight": "reverb",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Reiter „Mehr“ des Reverbs sitzen zwei Feinregler: Die „Nachhall-Länge“ bestimmt, wie lange der Hall steht. Die „Modulation“ bewegt den Hall leicht. Stelle beide auf mindestens 80 %.",
+        "en": "In the tab “Mehr” (more) of the reverb sit two fine controls: the “Nachhall-Länge” (reverb length) sets how long the reverb lasts. The “Modulation” moves the reverb slightly. Set both to at least 80 %."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der CHORUS links oben verdoppelt den Pad und verstimmt ihn leicht: Rand a ist die „Rate“, Außenring b die „Tiefe“, im Inspector c der „Mix“. Im Abschnitt „Variante“ wählst du die „Stimmen“: 2, 4 oder „6 (Ensemble)“. Wähle 6.",
+        "en": "The CHORUS at the top left doubles the pad and detunes it slightly: the rim a is the “Rate”, the outer ring b the “Depth”, and in the inspector c is the “Mix”. In the section “Variante” you pick the “Stimmen” (voices): 2, 4 or “6 (ensemble)”. Pick 6."
+      },
+      "hint": {
+        "de": "Mehr Stimmen brauchen mehr Rechenleistung. Sechs Stimmen kosten etwa das Anderthalbfache von vier.",
+        "en": "More voices need more processing power. Six voices cost about one and a half times as much as four."
+      },
+      "highlight": "chorus",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der FLANGER unten links gibt dem Arp den Düsenklang: a „Rate“, b „Feedback“, c „Mix“. Im Abschnitt „Variante“ ist die „LFO-Form“ Sinus oder Dreieck: Wähle „Dreieck“. Im Reiter „Mehr“ stellst du die „Tiefe des Durchlaufs“ fast ganz auf (mindestens 1,3 von 1,5) und den „Stereo-Versatz“ auf mindestens 70 %.",
+        "en": "The FLANGER at the bottom left gives the arp its jet sound: a “Rate”, b “Feedback”, c “Mix”. In the section “Variante” the “LFO-Form” is sine or triangle: pick “Triangle”. In the tab “Mehr” set the “Tiefe des Durchlaufs” (sweep depth) almost all the way up (at least 1.3 of 1.5) and the “Stereo-Versatz” (stereo offset) to at least 70 %."
+      },
+      "hint": {
+        "de": "Mit dem Dreieck läuft der Durchlauf gleichmäßig.",
+        "en": "With the triangle the sweep runs evenly."
+      },
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Der PHASER daneben lässt wandernde Kerben durch den Arp ziehen: a „Rate“, b „Tiefe“, c „Mix“. Im Abschnitt „Variante“ wählst du die „Stufen“ von 4 bis 12. Wähle mindestens 10. Im Reiter „Mehr“ stellst du die „Rückkopplung“ auf mindestens 70 %.",
+        "en": "The PHASER next to it sends travelling notches through the arp: a “Rate”, b “Depth”, c “Mix”. In the section “Variante” you pick the “Stufen” (stages) from 4 to 12. Pick at least 10. In the tab “Mehr” set the “Rückkopplung” (feedback) to at least 70 %."
+      },
+      "hint": {
+        "de": "Der „Stereo-Versatz“ im Reiter „Mehr“ verschiebt die Phase zwischen links und rechts.",
+        "en": "The “Stereo-Versatz” in the tab “Mehr” shifts the phase between left and right."
+      },
+      "highlight": "phaser",
+      "goals": [
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Der AUTO-WAH rechts ist ein Filter, das von allein wandert: a „Rate“, b „Tiefe“, c „Grundfrequenz“. Im Abschnitt „Variante“ wählst du die „Filterart“ (Tiefpass, Bandpass, Hochpass, Kerbe, Spitze): Wähle „Kerbe“ oder „Spitze“. Im Reiter „Mehr“: „Anteil der Lautstärke-Folge“ auf mindestens 80 %, „Resonanz“ auf mindestens 10.",
+        "en": "The AUTO-WAH on the right is a filter that moves by itself: a “Rate”, b “Depth”, c “Base frequency”. In the section “Variante” you pick the “Filterart” (filter kind: low-pass, band-pass, high-pass, notch, peak): pick “Notch” or “Peak”. In the tab “Mehr”: “Anteil der Lautstärke-Folge” (loudness follow amount) to at least 80 %, “Resonanz” (resonance) to at least 10."
+      },
+      "hint": {
+        "de": "Die Lautstärke-Folge lässt das Filter zusätzlich der Lautstärke des Basses folgen.",
+        "en": "The loudness follow lets the filter additionally follow the loudness of the bass."
+      },
+      "highlight": "autofilter",
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "pad",
+        "x": -380,
+        "y": -220
+      },
+      {
+        "type": "chorus",
+        "x": -190,
+        "y": -220
+      },
+      {
+        "type": "reverb",
+        "x": 0,
+        "y": -220
+      },
+      {
+        "type": "arp",
+        "x": -380,
+        "y": 200
+      },
+      {
+        "type": "flanger",
+        "x": -190,
+        "y": 200
+      },
+      {
+        "type": "phaser",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "type": "bass",
+        "x": 480,
+        "y": 0,
+        "steps": "1010101110101010",
+        "notes": [
+          0,
+          null,
+          0,
+          null,
+          3,
+          null,
+          0,
+          5,
+          3,
+          null,
+          0,
+          null,
+          7,
+          null,
+          5,
+          null
+        ]
+      },
+      {
+        "type": "autofilter",
+        "x": 300,
+        "y": 0
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Reverb: Raum „Ambient“",
+        "en": "Reverb: room “Ambient”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "reverb",
+        "key": "room",
+        "is": "ambient"
+      }
+    },
+    {
+      "text": {
+        "de": "Reverb: Nachhall-Länge und Modulation ab 80 %",
+        "en": "Reverb: reverb length and modulation from 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "reverb",
+            "key": "decay",
+            "min": 0.8,
+            "default": 0.35
+          },
+          {
+            "goal": "ex",
+            "puck": "reverb",
+            "key": "mod",
+            "min": 0.8,
+            "default": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Chorus: 6 Stimmen",
+        "en": "Chorus: 6 voices"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "chorus",
+        "key": "voices",
+        "min": 6,
+        "max": 6,
+        "default": 4
+      }
+    },
+    {
+      "text": {
+        "de": "Flanger: LFO-Form „Dreieck“",
+        "en": "Flanger: LFO shape “Triangle”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "flanger",
+        "key": "fwave",
+        "min": 1,
+        "max": 1,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Flanger: Tiefe ab 1,3 und Stereo-Versatz ab 70 %",
+        "en": "Flanger: depth from 1.3 and stereo offset from 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "flanger",
+            "key": "depth",
+            "min": 1.3,
+            "default": 1.0
+          },
+          {
+            "goal": "ex",
+            "puck": "flanger",
+            "key": "stereo",
+            "min": 0.7,
+            "default": 0.25
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Phaser: mindestens 10 Stufen, Rückkopplung ab 70 %",
+        "en": "Phaser: at least 10 stages, feedback from 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "phaser",
+            "key": "stages",
+            "min": 10,
+            "default": 4
+          },
+          {
+            "goal": "ex",
+            "puck": "phaser",
+            "key": "fb",
+            "min": 0.7,
+            "default": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Auto-Wah: Kerbe oder Spitze, Lautstärke-Folge ab 80 %, Resonanz ab 10",
+        "en": "Auto-wah: notch or peak, loudness follow from 80 %, resonance from 10"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "autofilter",
+            "key": "type",
+            "min": 3,
+            "default": 0
+          },
+          {
+            "goal": "ex",
+            "puck": "autofilter",
+            "key": "env",
+            "min": 0.8,
+            "default": 0.4
+          },
+          {
+            "goal": "ex",
+            "puck": "autofilter",
+            "key": "q",
+            "min": 10,
+            "default": 3.0
+          }
+        ]
+      }
+    }
+  ],
+  "badge": {
+    "de": "Raumgestalter",
+    "en": "Space designer"
+  }
+}

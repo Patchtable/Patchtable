@@ -1,0 +1,189 @@
+{
+  "id": "pm-bass",
+  "level": "beginner",
+  "chapter": "pucks-melody",
+  "kind": "lesson",
+  "title": {
+    "de": "Der Bass im Detail",
+    "en": "The bass in detail"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Der Bass ist die tiefe Stimme deines Tisches. Hier lernst du alle drei Regler kennen: den Rand „Noten“, den Außenring „Cutoff“ und den dritten Regler „Wellenform“ mit seinen Klangvarianten. Zum Schluss hörst du, wie die Skala oben den Bass verändert.",
+    "en": "The bass is the low voice of your table. Here you get to know all three controls: the rim “Notes”, the outer ring “Cutoff” and the third control “Waveform” with its sound variants. At the end you hear how the scale in the top bar changes the bass."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Kick und Hat laufen schon, der Bass spielt sechs Töne pro Takt.",
+        "en": "Start the beat with “Start”. Kick and hat are already running, the bass plays six notes per bar."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des Basses heißt „Noten“: Er bestimmt, wie viele Töne im Takt gespielt werden. Drehe ihn auf mindestens 80 % und hör, wie die Bass-Linie dichter wird.",
+        "en": "The rim of the bass is called “Notes”: it sets how many notes are played per bar. Turn it to at least 80 % and listen as the bass line gets denser."
+      },
+      "hint": {
+        "de": "Welche Töne es sind, bestimmen Tonart und Skala. Der Rand legt nur fest, wie viele es sind.",
+        "en": "Which notes they are is decided by key and scale. The rim only sets how many there are."
+      },
+      "highlight": "bass",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Cutoff“: Er lässt die Höhen durch oder nicht. Drehe ihn auf höchstens 20 %, dann klingt der Bass dumpf und rund. Drehst du ihn auf, wird er hell und bissig.",
+        "en": "The outer ring is called “Cutoff”: it lets the high frequencies through or not. Turn it to 20 % or less and the bass sounds dull and round. Turn it up and it gets bright and biting."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler c heißt „Wellenform“, die Form des Grundklangs. Du wählst sie im Inspector (Reiter „Klang“) im Feld „Klangvariante“. Höre „Sub-Sinus“ und „Reese“ und bleibe bei „Acid (303)“.",
+        "en": "The third control c is called “Waveform”, the shape of the basic sound. You choose it in the inspector (tab “Tone”) in the field “Sound variant”. Listen to “Sub sine” and “Reese” and stay with “Acid (303)”."
+      },
+      "hint": {
+        "de": "Es gibt 14 Varianten, zum Beispiel Rechteck + Sub, FM-Bass, Pluck-Bass, Wobble, Donk, Moog-Leiter und Funk-Slap.",
+        "en": "There are 14 variants, for example Square + sub, FM bass, Pluck bass, Wobble, Donk, Moog ladder and Funk slap."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Bei „Acid (303)“ erscheint unter dem Feld ein Zusatzregler „Resonanz“. Er betont den Bereich um den Cutoff. Drehe ihn auf mindestens 80 %.",
+        "en": "With “Acid (303)” an extra control “Resonance” appears below the field. It emphasises the area around the cutoff. Turn it to at least 80 %."
+      },
+      "hint": {
+        "de": "Jede Variante hat ihren eigenen Zusatzregler, etwa „Pulsbreite“ oder „Verstimmung“. Der Name steht immer neben dem Regler.",
+        "en": "Every variant has its own extra control, such as “Pulse width” or “Detune”. The name is always shown next to the control."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Oben in der Leiste stehen Tonart und Skala. Der Bass folgt ihnen. Wähle die Skala „Dur“: Dieselbe Bass-Linie klingt nun hell statt dunkel wie in Moll.",
+        "en": "In the top bar you find key and scale. The bass follows them. Choose the scale “Major”: the same bass line now sounds bright instead of dark as in minor."
+      },
+      "highlight": "key",
+      "goals": [
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "hat",
+        "x": 0,
+        "y": -240,
+        "steps": "0010001000100010"
+      },
+      {
+        "type": "bass",
+        "x": 230,
+        "y": 130
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand des Basses („Noten“) steht auf mindestens 80 %",
+        "en": "The rim of the Bass (“Notes”) is at 80 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "bass",
+        "which": "a",
+        "min": 0.8
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Basses („Cutoff“) steht auf höchstens 20 %",
+        "en": "The outer ring of the Bass (“Cutoff”) is at 20 % or less"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "bass",
+        "which": "b",
+        "max": 0.2
+      }
+    },
+    {
+      "text": {
+        "de": "Der Bass spielt die Klangvariante „Acid (303)“",
+        "en": "The Bass plays the sound variant “Acid (303)”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "bass",
+        "index": 4
+      }
+    },
+    {
+      "text": {
+        "de": "Die „Resonanz“ des Basses steht auf mindestens 80 %",
+        "en": "The “Resonance” of the Bass is at 80 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "bass",
+        "which": "c",
+        "min": 0.6,
+        "max": 0.6249
+      }
+    },
+    {
+      "text": {
+        "de": "Die Skala ist „Dur“",
+        "en": "The scale is “Major”"
+      },
+      "check": {
+        "goal": "key",
+        "scale": "major"
+      }
+    }
+  ],
+  "badge": {
+    "de": "Bass-Kenner",
+    "en": "Bass expert"
+  }
+}

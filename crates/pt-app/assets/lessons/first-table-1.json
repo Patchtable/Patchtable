@@ -1,0 +1,111 @@
+{
+  "id": "first-table-1",
+  "level": "beginner",
+  "chapter": "first-table",
+  "kind": "lesson",
+  "title": {
+    "de": "Pucks auf den Tisch legen",
+    "en": "Place pucks on the table"
+  },
+  "minutes": 5,
+  "intro": {
+    "de": "Ein Patchtable-Tisch besteht aus Pucks: runden Bausteinen, die Klang machen oder ihn verändern. Hier legst du die ersten zwei auf eine leere Fläche und startest den Takt.",
+    "en": "A Patchtable table is made of pucks: round building blocks that make sound or shape it. Here you place your first two on an empty surface and start the beat."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Wähle in der Leiste unten den Puck „Kick“ und ziehe ihn auf den Tisch. Er darf überall liegen.",
+        "en": "Pick the “Kick” puck in the bar at the bottom and drag it onto the table. It can go anywhere."
+      },
+      "hint": {
+        "de": "Die Leiste zeigt kleine runde Symbole mit Namen. Halte die Maustaste auf dem Kick gedrückt, ziehe auf die Fläche und lass los. Auf dem Handy: ein Finger genügt.",
+        "en": "The bar shows small round symbols with names. Hold the mouse button on the Kick, drag onto the surface and let go. On a phone one finger is enough."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen „Bass“ dazu, ein Stück neben die Kick.",
+        "en": "Add a “Bass” a little way from the Kick."
+      },
+      "hint": {
+        "de": "Der Bass sitzt in der gleichen Leiste. Du brauchst nur einen.",
+        "en": "The Bass is in the same bar. You only need one."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Beide Pucks schicken ihren Klang von allein zum Master, der festen Scheibe in der Mitte des Tisches. Du musst nichts verkabeln: Pucks verbinden sich durch Nähe.",
+        "en": "Both pucks send their sound to the master by themselves, the fixed disc in the middle of the table. You do not have to cable anything: pucks connect by proximity."
+      },
+      "highlight": "master"
+    },
+    {
+      "text": {
+        "de": "Drücke „Start“ (oder die Leertaste). Du solltest die Kick pumpen hören.",
+        "en": "Press “Start” (or the space bar). You should hear the Kick pumping."
+      },
+      "hint": {
+        "de": "Wenn nichts klingt: Prüfe die Lautstärke deines Geräts. Der Ton startet erst nach einem Klick.",
+        "en": "If nothing sounds, check your device volume. Sound only starts after a click."
+      },
+      "goals": [
+        2,
+        3
+      ]
+    }
+  ],
+  "start": "empty",
+  "goals": [
+    {
+      "text": {
+        "de": "Eine Kick liegt auf dem Tisch",
+        "en": "A Kick is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "kick",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Ein Bass liegt auf dem Tisch",
+        "en": "A Bass is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "bass",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Du hörst etwas",
+        "en": "You hear something"
+      },
+      "check": {
+        "goal": "heard"
+      }
+    }
+  ],
+  "badge": {
+    "de": "Erste Pucks gelegt",
+    "en": "First pucks placed"
+  }
+}

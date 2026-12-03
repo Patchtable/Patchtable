@@ -1,0 +1,73 @@
+{
+  "id": "stage-ensemble-3",
+  "level": "expert",
+  "chapter": "stage-ensemble",
+  "kind": "lesson",
+  "title": {"de":"Ordnung am Tisch: Namen, Gruppen, Farben","en":"Order on the table: names, groups, colours"},
+  "minutes": 10,
+  "intro": {"de":"Sobald viele Pucks liegen oder mehrere Menschen am selben Gerät spielen, hilft Ordnung. In dieser Übung bereitest du einen Tisch so vor, dass man sich sofort zurechtfindet: Namen, Farben, Gruppen und eine Ausgangsszene.","en":"As soon as many pucks are on the table or several people play on the same device, order helps. In this exercise you prepare a table so that anyone finds their way at once: names, colours, groups and a starting scene."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [4]
+    },
+    {
+      "text": {"de":"Ordnung zahlt sich aus, sobald es voll wird: Namen zeigen, was ein Puck tut, Farben und Gruppen (1 bis 8) sortieren die Pucks, und eine Ausgangsszene ist der Stand, zu dem du jederzeit zurückspringst.","en":"Order pays off as soon as it gets crowded: names show what a puck does, colours and groups (1 to 8) sort the pucks, and a starting scene is the state you can jump back to at any time."},
+      "hint": {"de":"Namen, Farben und Gruppen stehen in den Eigenschaften des Pucks und werden mit dem Tisch gespeichert.","en":"Names, colours and groups are in the puck’s properties and are saved with the table."}
+    },
+    {
+      "text": {"de":"Gib der Kick einen Namen (Inspector → Eigenschaften → Name), zum Beispiel „Boom“. Er steht dann auf dem Tisch.","en":"Give the Kick a name (inspector → Properties → Name), for example “Boom”. It then shows on the table."},
+      "highlight": "props",
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Lege den Bass in eine Gruppe (Eigenschaften → Gruppe, 1 bis 8) und gib der Hat eine eigene Farbe. So ordnest du: Gruppe 1 für den Rhythmus, Gruppe 2 für die Melodie.","en":"Put the Bass in a group (Properties → Group, 1 to 8) and give the Hat a colour of its own. That is how you sort things out: group 1 for rhythm, group 2 for melody."},
+      "hint": {"de":"Gruppen und Farben sind nur Ordnung: Sie ändern den Klang nicht.","en":"Groups and colours are only for order: they do not change the sound."},
+      "goals": [1,2]
+    },
+    {
+      "text": {"de":"Speichere den Tisch als Szene 1: Das ist dein Ausgangspunkt, zu dem du jederzeit zurückspringst.","en":"Store the table as scene 1: your starting point you can jump back to at any time."},
+      "highlight": "tab_scenes",
+      "goals": [3]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-340,"y":200,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"bass","x":340,"y":190,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]},
+      {"type":"hat","x":0,"y":-230,"a":0.14,"b":0.15,"c":0.5,"level":0.8,"mute":false,"steps":"0010001000100010"}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Die Kick hat einen Namen","en":"The Kick has a name"},
+      "check": {"goal":"prop","puck":"kick","name":true}
+    },
+    {
+      "text": {"de":"Der Bass liegt in einer Gruppe","en":"The Bass is in a group"},
+      "check": {"goal":"prop","puck":"bass","group":true}
+    },
+    {
+      "text": {"de":"Die Hat hat eine eigene Farbe","en":"The Hat has a colour of its own"},
+      "check": {"goal":"prop","puck":"hat","color":true}
+    },
+    {
+      "text": {"de":"Szene 1 ist gespeichert","en":"Scene 1 is stored"},
+      "check": {"goal":"scene_saved","slot":1}
+    },
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    }
+  ],
+  "badge": {"de":"Gut sortiert","en":"Well organised"}
+}

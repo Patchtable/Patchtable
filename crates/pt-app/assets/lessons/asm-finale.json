@@ -1,0 +1,261 @@
+{
+  "id": "asm-finale",
+  "level": "advanced",
+  "chapter": "adv-samples",
+  "kind": "finale",
+  "title": {
+    "de": "Dein Sample-Set",
+    "en": "Your sample set"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss baust du ein kleines Sample-Set: Sample, Slicer und Granular, jeder mit einer eigenen Einstellung. Der VST-Puck ist optional. Danach folgen drei Fragen.",
+    "en": "To finish, build a small sample set: Sample, Slicer and Granular, each with a setting of its own. The VST puck is optional. Then come three questions."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege einen SAMPLE-, einen SLICE- und einen GRANULAR-Puck auf den Tisch (Reiter „Klangquellen“).",
+        "en": "Place a SAMPLE, a SLICE and a GRANULAR puck on the table (tab “Sound sources”)."
+      },
+      "hint": {
+        "de": "Halte etwas Abstand, damit sich die Pucks nicht verdecken.",
+        "en": "Keep some distance so the pucks do not cover each other."
+      },
+      "goals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "SAMPLE: Wähle mit dem dritten Regler (Modus) einen anderen Modus als Ein-Schuss, zum Beispiel Schleife oder Ping-Pong.",
+        "en": "SAMPLE: with the third control (mode) pick a mode other than One-shot, for example Loop or Ping-pong."
+      },
+      "hint": {
+        "de": "Ein-Schuss liegt ganz links. Alles rechts davon zählt.",
+        "en": "One-shot is at the far left. Everything to its right counts."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "SLICE: Stelle die Teile (Rand) über 70 %. Im Bereich „Noten“ kannst du danach wählen, welcher Teil bei welchem Schritt spielt.",
+        "en": "SLICE: set the parts (rim) above 70 %. Afterwards you can choose in the “Notes” section which part plays on which step."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "GRANULAR: Stelle die Dichte (dritter Regler im Inspector) über 70 %.",
+        "en": "GRANULAR: set the density (third control in the inspector) above 70 %."
+      },
+      "hint": {
+        "de": "Spiele auch mit Position und Korngröße. Wer ein VST3-Plugin hat, darf zusätzlich einen VST-Puck dazulegen.",
+        "en": "Play with position and grain size, too. If you have a VST3 plugin you may add a VST puck as well."
+      },
+      "goals": [
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt und höre dir dein Sample-Set an. Mit M schaltest du einzelne Pucks stumm.",
+        "en": "Start the beat and listen to your sample set. Mute single pucks with M."
+      },
+      "highlight": "play",
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -220,
+        "y": 140,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "hat",
+        "x": -120,
+        "y": -190,
+        "a": 0.14,
+        "b": 0.15,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Ein SAMPLE-Puck liegt auf dem Tisch",
+        "en": "A SAMPLE puck is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "sample",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Ein SLICE-Puck liegt auf dem Tisch",
+        "en": "A SLICE puck is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "slicer",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Ein GRANULAR-Puck liegt auf dem Tisch",
+        "en": "A GRANULAR puck is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "granular",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "SAMPLE hat einen anderen Modus als Ein-Schuss",
+        "en": "SAMPLE has a mode other than One-shot"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "sample",
+        "which": "c",
+        "min": 0.2
+      }
+    },
+    {
+      "text": {
+        "de": "SLICE hat viele Teile (über 70 %)",
+        "en": "SLICE has many parts (above 70 %)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "slicer",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "GRANULAR hat eine hohe Dichte (über 70 %)",
+        "en": "GRANULAR has a high density (above 70 %)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "granular",
+        "which": "c",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Was bedeutet der Wert eines Schritts im Noten-Bereich beim SLICE-Puck?",
+        "en": "What does the value of a step in the notes section mean on the SLICE puck?"
+      },
+      "options": [
+        {
+          "de": "Die Tonhöhe in Halbtönen",
+          "en": "The pitch in semitones"
+        },
+        {
+          "de": "Die Lautstärke des Schritts",
+          "en": "The volume of the step"
+        },
+        {
+          "de": "Die Nummer des Teils, der gespielt wird",
+          "en": "The number of the part that is played"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "q": {
+        "de": "Was stellt der Außenring des GRANULAR-Pucks ein?",
+        "en": "What does the outer ring of the GRANULAR puck set?"
+      },
+      "options": [
+        {
+          "de": "Die Korngröße",
+          "en": "The grain size"
+        },
+        {
+          "de": "Die Stelle im Sample, aus der die Körner kommen",
+          "en": "The spot in the sample the grains come from"
+        },
+        {
+          "de": "Wie viele Körner pro Sekunde starten",
+          "en": "How many grains start per second"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Was braucht ein VST-Puck, damit er Töne spielt?",
+        "en": "What does a VST puck need in order to play notes?"
+      },
+      "options": [
+        {
+          "de": "Eine Audiodatei, die auf den Puck gezogen wird",
+          "en": "An audio file dropped onto the puck"
+        },
+        {
+          "de": "Ein geladenes VST3-Instrument",
+          "en": "A loaded VST3 instrument"
+        },
+        {
+          "de": "Einen Reverb-Puck in der Nähe",
+          "en": "A reverb puck nearby"
+        }
+      ],
+      "correct": 1
+    }
+  ],
+  "badge": {
+    "de": "Sample-Set",
+    "en": "Sample set"
+  }
+}

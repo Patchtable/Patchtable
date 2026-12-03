@@ -1,0 +1,100 @@
+{
+  "id": "mod-dynamics-2",
+  "level": "expert",
+  "chapter": "mod-dynamics",
+  "kind": "lesson",
+  "title": {"de":"Step CV und Gate: Sequenzer für Regler","en":"Step CV and Gate: sequencers for controls"},
+  "minutes": 12,
+  "intro": {"de":"STEP CV ist ein kleiner Schritt-Sequenzer, der keine Töne spielt, sondern einen Regler bewegt: ein Wert je Schritt. GATE lässt Schritte seines Ziels nach Wahrscheinlichkeit und Teiler aus. Der Filter links bekommt eine Melodie aus Reglerwerten, die volle Hat rechts wird gelichtet.","en":"STEP CV is a small step sequencer that plays no notes but moves a control: one value per step. GATE skips steps of its target by probability and divider. The filter on the left gets a melody of control values, the full hat on the right is thinned out."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Lege STEP CV (Reiter „Modulation“) neben den Filter links. Er steuert nun den Cutoff.","en":"Place STEP CV (“Modulation” tab) next to the filter on the left. It now controls the cutoff."},
+      "highlight": "stepcv",
+      "goals": [1]
+    },
+    {
+      "text": {"de":"Öffne den Inspector des STEP CV. Im Editor „Wert pro Schritt“ (−7 bis +7) setzt ein Klick Wert und Schritt: Schritt 1 auf mindestens +4, Schritt 3 auf höchstens −3.","en":"Open the STEP CV inspector. In the “Value per step” editor (−7 to +7) a click sets value and step: step 1 to at least +4, step 3 to at most −3."},
+      "hint": {"de":"Auch die Pfeiltasten ändern Wert und Schritt, die Leertaste schaltet einen Schritt.","en":"The arrow keys also change value and step, and the space bar toggles a step."},
+      "highlight": "notes",
+      "goals": [2,3]
+    },
+    {
+      "text": {"de":"Drehe das Gleiten (Außenring) auf mindestens 40 %: Die Werte rutschen ineinander, statt zu springen.","en":"Turn the glide (outer ring) to at least 40 %: the values slide into each other instead of jumping."},
+      "goals": [4]
+    },
+    {
+      "text": {"de":"Lege GATE neben die Hat rechts. Es bewegt keinen Regler, sondern lässt Schritte der Hat aus.","en":"Place GATE next to the hat on the right. It moves no control but skips steps of the hat."},
+      "highlight": "gate",
+      "goals": [5]
+    },
+    {
+      "text": {"de":"Stelle die Wahrscheinlichkeit (Rand) auf höchstens 80 % und den Teiler (Außenring) auf „jeder 2.“, etwa 20 bis 30 %. Die Hat variiert, ohne dass du ein neues Muster zeichnest.","en":"Set the probability (rim) to 80 % at most and the divider (outer ring) to “every 2nd”, about 20 to 30 %. The hat varies without you drawing a new pattern."},
+      "hint": {"de":"Der Zufall ist festgelegt: Export und Live-Spiel klingen gleich.","en":"The randomness is fixed: export and live playing sound the same."},
+      "goals": [6,7]
+    },
+    {
+      "text": {"de":"Höre dir beide an.","en":"Listen to both."},
+      "goals": [8]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.45454545454545453,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"bass","x":-360,"y":110,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]},
+      {"type":"filter","x":-360,"y":-90,"a":0.4,"b":0.35,"c":0.17,"level":0.8,"mute":false,"bypass":false},
+      {"type":"hat","x":360,"y":90,"a":0.14,"b":0.15,"c":0.5,"level":0.8,"mute":false,"steps":"1111111111111111"},
+      {"type":"kick","x":0,"y":270,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"STEP CV moduliert den Filter","en":"STEP CV modulates the filter"},
+      "check": {"goal":"mod","from":"stepcv","to":"filter"}
+    },
+    {
+      "text": {"de":"STEP CV: Schritt 1 steht auf mindestens +4","en":"STEP CV: step 1 is at +4 or more"},
+      "check": {"goal":"note","puck":"stepcv","index":1,"min":4}
+    },
+    {
+      "text": {"de":"STEP CV: Schritt 3 steht auf höchstens −3","en":"STEP CV: step 3 is at −3 or less"},
+      "check": {"goal":"note","puck":"stepcv","index":3,"max":-3}
+    },
+    {
+      "text": {"de":"STEP CV: Gleiten mindestens 40 %","en":"STEP CV: glide at least 40 %"},
+      "check": {"goal":"param","puck":"stepcv","which":"b","min":0.4}
+    },
+    {
+      "text": {"de":"GATE lichtet die Hat","en":"GATE thins out the Hat"},
+      "check": {"goal":"mod","from":"gate","to":"hat"}
+    },
+    {
+      "text": {"de":"GATE: Wahrscheinlichkeit höchstens 80 %","en":"GATE: probability 80 % at most"},
+      "check": {"goal":"param","puck":"gate","which":"a","max":0.8}
+    },
+    {
+      "text": {"de":"GATE: Teiler „jeder 2.“ (20 bis 30 %)","en":"GATE: divider “every 2nd” (20 to 30 %)"},
+      "check": {"goal":"param","puck":"gate","which":"b","min":0.2,"max":0.3}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Reglerfolge","en":"Control sequence"}
+}

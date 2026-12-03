@@ -1,0 +1,135 @@
+{
+  "id": "rhythm-1",
+  "level": "beginner",
+  "chapter": "rhythm",
+  "kind": "lesson",
+  "title": {
+    "de": "Das Schlagzeug-Trio",
+    "en": "The drum trio"
+  },
+  "minutes": 6,
+  "intro": {
+    "de": "Ein Beat besteht meist aus drei Stimmen: der Kick (tief, der Pulsschlag), der Snare (die Betonung) und der Hi-Hat (das Flimmern dazwischen). Hier ergänzt du eine laufende Kick um Snare und Hat.",
+    "en": "A beat usually has three voices: the kick (deep, the pulse), the snare (the accent) and the hi-hat (the shimmer in between). Here you add a snare and a hat to a kick that is already on the table."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“ (oder der Leertaste). Die Kick spielt schon.",
+        "en": "Start the beat with “Start” (or the space bar). The kick is already on the table."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Ziehe eine „Snare“ aus der Leiste unten auf den Tisch, ein Stück neben die Kick.",
+        "en": "Drag a “Snare” from the bar at the bottom onto the table, a little way from the kick."
+      },
+      "hint": {
+        "de": "Die Snare steht im Reiter „Klangquellen“, gleich neben der Kick.",
+        "en": "The snare is in the “Sound sources” tab, right next to the kick."
+      },
+      "highlight": "snare",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege eine „Hat“ dazu.",
+        "en": "Add a “Hat”."
+      },
+      "hint": {
+        "de": "Auch die Hat findest du im Reiter „Klangquellen“, neben der Snare.",
+        "en": "The hat is in the “Sound sources” tab as well, next to the snare."
+      },
+      "highlight": "hat",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Die Hat spielt noch zu selten. Drehe ihren Rand nach rechts, bis er mindestens halb voll steht. Die Anzeige nennt dir die Zahl der Schläge.",
+        "en": "The hat still plays too rarely. Turn its rim clockwise until it is at least half full. The display tells you the number of hits."
+      },
+      "hint": {
+        "de": "Der Rand verteilt die Schläge gleichmäßig auf die 16 Schritte des Rings: je weiter rechts, desto mehr. Hör zu, wie aus einzelnen Tropfen ein Flimmern wird.",
+        "en": "The rim spreads the hits evenly over the 16 steps of the ring: the further right, the more. Listen as single drops turn into a shimmer."
+      },
+      "goals": [
+        3
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -200,
+        "y": 140
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Eine Snare liegt auf dem Tisch",
+        "en": "A Snare is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "snare",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Eine Hat liegt auf dem Tisch",
+        "en": "A Hat is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "hat",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand der Hat steht auf mindestens 50 %",
+        "en": "The rim of the Hat is at 50 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "hat",
+        "which": "a",
+        "min": 0.5
+      }
+    }
+  ],
+  "badge": {
+    "de": "Schlagzeug-Trio",
+    "en": "Drum trio"
+  }
+}

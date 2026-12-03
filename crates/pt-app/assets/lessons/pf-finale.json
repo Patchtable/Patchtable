@@ -1,0 +1,243 @@
+{
+  "id": "pf-finale",
+  "level": "beginner",
+  "chapter": "pucks-fx",
+  "kind": "finale",
+  "title": {
+    "de": "Dein Effekt-Setup",
+    "en": "Your effect setup"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss baust du ein eigenes Setup: Der Bass bekommt einen Filter mit Resonanz, ein LFO bewegt den Filter, und die Kick läuft durch ein Delay. Danach folgen drei Fragen zum Kapitel.",
+    "en": "To finish, build a setup of your own: the bass gets a filter with resonance, an LFO moves the filter, and the kick runs through a delay. Then come three questions about the chapter."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege einen FILTER dicht an den Bass (er muss in der Reichweite des Basses liegen).",
+        "en": "Place a FILTER close to the bass (it has to be within the bass’s range)."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Stelle den Filter ein: Cutoff unter 50 % und Resonanz auf mindestens 60 %.",
+        "en": "Set up the filter: cutoff below 50 % and resonance at least 60 %."
+      },
+      "goals": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen LFO neben den Filter, näher an ihm als am Bass. Er bewegt dann den Cutoff.",
+        "en": "Place an LFO next to the filter, closer to it than to the bass. It then moves the cutoff."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege ein DELAY dicht an die Kick und drehe sein Feedback auf mindestens 60 %.",
+        "en": "Place a DELAY close to the kick and turn its feedback to at least 60 %."
+      },
+      "goals": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt und höre, wie alles zusammenspielt.",
+        "en": "Start the beat and hear how everything works together."
+      },
+      "highlight": "play",
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": 250,
+        "y": 230,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -330,
+        "y": 110
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Bass läuft durch einen Filter",
+        "en": "The bass runs through a filter"
+      },
+      "check": {
+        "goal": "cable",
+        "from": "bass",
+        "to": "filter"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Cutoff des Filters steht unter 50 %",
+        "en": "The filter cutoff is below 50 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "filter",
+        "which": "a",
+        "max": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "Die Resonanz des Filters steht auf mindestens 60 %",
+        "en": "The filter resonance is at least 60 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "filter",
+        "which": "b",
+        "min": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "Ein LFO bewegt den Filter",
+        "en": "An LFO moves the filter"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "lfo",
+        "to": "filter"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick läuft durch ein Delay",
+        "en": "The kick runs through a delay"
+      },
+      "check": {
+        "goal": "cable",
+        "from": "kick",
+        "to": "delay"
+      }
+    },
+    {
+      "text": {
+        "de": "Das Feedback des Delays steht auf mindestens 60 %",
+        "en": "The delay feedback is at least 60 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "delay",
+        "which": "b",
+        "min": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Was macht die Resonanz eines Filters?",
+        "en": "What does the resonance of a filter do?"
+      },
+      "options": [
+        {
+          "de": "Sie legt das Tempo des Tisches fest",
+          "en": "It sets the tempo of the table"
+        },
+        {
+          "de": "Sie betont die Töne rund um den Cutoff",
+          "en": "It emphasises the tones around the cutoff"
+        },
+        {
+          "de": "Sie wählt die Tonart",
+          "en": "It chooses the key"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Worauf rastet die Zeit des Delays ein?",
+        "en": "What does the delay time snap to?"
+      },
+      "options": [
+        {
+          "de": "Auf Notenwerte wie 1/16, 1/8 oder 1/4",
+          "en": "Note values such as 1/16, 1/8 or 1/4"
+        },
+        {
+          "de": "Auf Millisekunden von Hand",
+          "en": "Milliseconds set by hand"
+        },
+        {
+          "de": "Auf die Tonart des Tisches",
+          "en": "The key of the table"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Was bewegt ein LFO?",
+        "en": "What does an LFO move?"
+      },
+      "options": [
+        {
+          "de": "Die Noten des Basses",
+          "en": "The notes of the bass"
+        },
+        {
+          "de": "Die Kabel zwischen den Pucks",
+          "en": "The cables between the pucks"
+        },
+        {
+          "de": "Den Hauptregler des nächsten Pucks",
+          "en": "The main control of the nearest puck"
+        }
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {
+    "de": "Effekt-Meister",
+    "en": "Effects master"
+  }
+}

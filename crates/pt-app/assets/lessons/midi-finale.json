@@ -1,0 +1,186 @@
+{
+ "id": "midi-finale",
+ "level": "advanced",
+ "chapter": "adv-midi",
+ "kind": "finale",
+ "title": {
+  "de": "MIDI-Check",
+  "en": "MIDI check"
+ },
+ "minutes": 8,
+ "intro": {
+  "de": "Zum Abschluss nimmst du drei Noten auf den Bass auf und speicherst eine Szene. Danach folgen drei Fragen.",
+  "en": "To finish, you record three notes onto the bass and store a scene. Then come three questions."
+ },
+ "steps": [
+  {
+   "text": {
+    "de": "Öffne den Reiter „MIDI“, klicke den BASS an und nimm bei stehendem Takt mindestens drei Noten per Schritt-Eingabe auf (Esc beendet).",
+    "en": "Open the “MIDI” tab, click the BASS and record at least three notes by step entry with the beat stopped (Esc ends it)."
+   },
+   "highlight": "bass",
+   "goals": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "text": {
+    "de": "Speichere die Szene und starte den Takt.",
+    "en": "Store the scene and start the beat."
+   },
+   "highlight": "play",
+   "goals": [
+    3,
+    4
+   ]
+  }
+ ],
+ "start": {
+  "v": 4,
+  "key": 9,
+  "scale": "minor",
+  "prog": "off",
+  "master": {
+   "a": 0.4,
+   "b": 0.8,
+   "c": 0
+  },
+  "pucks": [
+   {
+    "type": "kick",
+    "x": -380,
+    "y": 200,
+    "steps": "1000100010001000"
+   },
+   {
+    "type": "bass",
+    "x": -380,
+    "y": -200,
+    "steps": "0000000000000000"
+   }
+  ]
+ },
+ "goals": [
+  {
+   "text": {
+    "de": "Der Reiter MIDI ist offen",
+    "en": "The MIDI tab is open"
+   },
+   "check": {
+    "goal": "event",
+    "name": "tab_midi"
+   }
+  },
+  {
+   "text": {
+    "de": "Der BASS ist angewählt",
+    "en": "The BASS is selected"
+   },
+   "check": {
+    "goal": "selected",
+    "type": "bass"
+   }
+  },
+  {
+   "text": {
+    "de": "Der BASS hat mindestens drei belegte Schritte",
+    "en": "The BASS has at least three filled steps"
+   },
+   "check": {
+    "goal": "steps_count",
+    "puck": "bass",
+    "min": 3
+   }
+  },
+  {
+   "text": {
+    "de": "Eine Szene ist gespeichert",
+    "en": "A scene is stored"
+   },
+   "check": {
+    "goal": "event",
+    "name": "scene_store"
+   }
+  },
+  {
+   "text": {
+    "de": "Der Takt läuft",
+    "en": "The beat is running"
+   },
+   "check": {
+    "goal": "playing"
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "de": "Was passiert mit „Noten aufnehmen“, wenn der Takt steht?",
+    "en": "What happens with “Record notes” when the beat is stopped?"
+   },
+   "options": [
+    {
+     "de": "Es ist eine Schritt-Eingabe: Jede Note füllt den nächsten Schritt",
+     "en": "It is step entry: each note fills the next step"
+    },
+    {
+     "de": "Nichts: Aufnehmen geht nur bei laufendem Takt",
+     "en": "Nothing: recording only works with the beat running"
+    },
+    {
+     "de": "Die Noten werden als WAV-Datei gespeichert",
+     "en": "The notes are saved as a WAV file"
+    }
+   ],
+   "correct": 0
+  },
+  {
+   "q": {
+    "de": "Wo schaltest du die MIDI-Eingänge ein?",
+    "en": "Where do you switch on the MIDI inputs?"
+   },
+   "options": [
+    {
+     "de": "Im Reiter MIDI unter „Spielhilfen“",
+     "en": "In the MIDI tab under “Play helpers”"
+    },
+    {
+     "de": "In den Einstellungen unter MIDI, Eingang ankreuzen",
+     "en": "In the settings under MIDI, tick the input"
+    },
+    {
+     "de": "Im Inspector des Masters",
+     "en": "In the inspector of the master"
+    }
+   ],
+   "correct": 1
+  },
+  {
+   "q": {
+    "de": "Was bewirkt „Programmwechsel ruft Szenen ab“?",
+    "en": "What does “Program change recalls scenes” do?"
+   },
+   "options": [
+    {
+     "de": "Programm 0 bis 7 schaltet Szene 1 bis 8 um",
+     "en": "Program 0 to 7 switches scene 1 to 8"
+    },
+    {
+     "de": "Es wechselt die Klangvariante des Pucks",
+     "en": "It changes the sound variant of the puck"
+    },
+    {
+     "de": "Es ändert das Tempo",
+     "en": "It changes the tempo"
+    }
+   ],
+   "correct": 0
+  }
+ ],
+ "badge": {
+  "de": "MIDI-Spieler",
+  "en": "MIDI player"
+ }
+}

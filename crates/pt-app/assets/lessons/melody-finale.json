@@ -1,0 +1,260 @@
+{
+  "id": "melody-finale",
+  "level": "beginner",
+  "chapter": "melody-sound",
+  "kind": "finale",
+  "title": {
+    "de": "Dein Klang",
+    "en": "Your sound"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Jetzt baust du aus allem Gelernten einen lebendigen Klang: eine neue Tonart, ein Bass mit wanderndem Filter und ein Arp mit Hall. Der LFO bewegt dabei von allein einen Regler. Danach folgen drei Fragen zum Kapitel.",
+    "en": "Now you build a lively sound from everything you have learned: a new key, a bass with a moving filter and an arp with reverb. The LFO moves a control all by itself. Then come three questions about the chapter."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Wähle oben in der Leiste die Tonart „A“ und die Skala „Dorisch“.",
+        "en": "In the top bar choose the key “A” and the scale “Dorian”."
+      },
+      "highlight": "key",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege ein Filter in die Nähe des Basses. Der Bass klingt nun durch das Filter.",
+        "en": "Place a Filter near the bass. The bass now sounds through the filter."
+      },
+      "highlight": "filter",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen LFO (Reiter „Modulation“) so, dass das Filter sein nächster Nachbar ist. Der LFO dreht jetzt von allein am Cutoff des Filters.",
+        "en": "Place an LFO (tab “Modulation”) so that the filter is its nearest neighbour. The LFO now turns the filter cutoff by itself."
+      },
+      "hint": {
+        "de": "Der LFO bewegt den Puck, der ihm in Reichweite am nächsten liegt. Wähle ihn an und prüfe im gestrichelten Kreis, wen er erreicht. Halte ihn vom Bass fern.",
+        "en": "The LFO moves the puck nearest to it within range. Select it and check in the dashed circle whom it reaches. Keep it away from the bass."
+      },
+      "highlight": "lfo",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Drehe den Außenring des LFOs (Tiefe) auf mindestens 70 %, dann wandert der Filter weit.",
+        "en": "Turn the outer ring of the LFO (depth) to at least 70 %, and the filter sweeps far."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen Reverb neben den Arp, damit der Arp Hall bekommt.",
+        "en": "Place a Reverb next to the arp so the arp gets reverb."
+      },
+      "highlight": "reverb",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt und hör dir deinen Klang an.",
+        "en": "Start the beat and listen to your sound."
+      },
+      "highlight": "play",
+      "goals": [
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": 0,
+        "y": 330,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -430,
+        "y": -190
+      },
+      {
+        "type": "arp",
+        "x": 450,
+        "y": 170
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Tonart A, Skala Dorisch",
+        "en": "Key A, scale Dorian"
+      },
+      "check": {
+        "goal": "key",
+        "root": "A",
+        "scale": "dorian"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Bass läuft durch ein Filter zum Master",
+        "en": "The Bass runs through a Filter to the master"
+      },
+      "check": {
+        "goal": "chain",
+        "types": [
+          "bass",
+          "filter",
+          "master"
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Ein LFO bewegt das Filter",
+        "en": "An LFO moves the Filter"
+      },
+      "check": {
+        "goal": "mod",
+        "from": "lfo",
+        "to": "filter"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Tiefe des LFOs steht auf mindestens 70 %",
+        "en": "The depth of the LFO is at 70 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "lfo",
+        "which": "b",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Der Arp läuft durch einen Reverb zum Master",
+        "en": "The Arp runs through a Reverb to the master"
+      },
+      "check": {
+        "goal": "chain",
+        "types": [
+          "arp",
+          "reverb",
+          "master"
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Du hörst etwas",
+        "en": "You hear something"
+      },
+      "check": {
+        "goal": "heard"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Wonach richten sich Bass, Arp, Pad und Chord?",
+        "en": "What do bass, arp, pad and chord follow?"
+      },
+      "options": [
+        {
+          "de": "Nach der Lautstärke des Masters",
+          "en": "The volume of the master"
+        },
+        {
+          "de": "Nach Tonart und Skala oben in der Leiste",
+          "en": "The key and scale in the top bar"
+        },
+        {
+          "de": "Nach der Farbe des Pucks",
+          "en": "The colour of the puck"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Wohin schickt eine Quelle ihr Signal, wenn kein Effekt in Reichweite liegt?",
+        "en": "Where does a source send its signal when no effect is in range?"
+      },
+      "options": [
+        {
+          "de": "Direkt zum Master in der Mitte",
+          "en": "Straight to the master in the middle"
+        },
+        {
+          "de": "Nirgendwohin, sie bleibt still",
+          "en": "Nowhere, it stays silent"
+        },
+        {
+          "de": "Zur nächsten Kick",
+          "en": "To the nearest kick"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "q": {
+        "de": "Was macht ein LFO?",
+        "en": "What does an LFO do?"
+      },
+      "options": [
+        {
+          "de": "Er nimmt den Klang als Datei auf",
+          "en": "It records the sound as a file"
+        },
+        {
+          "de": "Er stellt das Tempo des Tisches ein",
+          "en": "It sets the tempo of the table"
+        },
+        {
+          "de": "Er bewegt von allein einen Regler des nächsten Pucks in Reichweite",
+          "en": "It moves a control of the nearest puck in range by itself"
+        }
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {
+    "de": "Klangbildner",
+    "en": "Sound shaper"
+  }
+}

@@ -1,0 +1,23 @@
+# Automatische Pull-Requests für neue Fassungen der Abhängigkeiten (Prüfbericht 01.12.2026, M-2).
+# Sicherheitsmeldungen prüft zusätzlich der Job „Lieferkette“ in .github/workflows/ci.yml (cargo-deny).
+# Die Website ist ein eigenes Projekt und wird dort mit tools/check-deps.js geprüft.
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      # Kleine Versionssprünge gesammelt, damit nicht jede Woche zwanzig PRs entstehen
+      minor-and-patch:
+        update-types: ["minor", "patch"]
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+  - package-ecosystem: gradle
+    directory: "/android"
+    schedule:
+      interval: weekly

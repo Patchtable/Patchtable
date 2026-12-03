@@ -1,0 +1,24 @@
+{
+  "id": "adv-sources-1",
+  "level": "advanced",
+  "chapter": "advanced-sources",
+  "kind": "lesson",
+  "title": {"de": "Rauschen, Fat und FM", "en": "Noise, Fat and FM"},
+  "minutes": 10,
+  "intro": {"de": "Fortgeschrittene bekommen neue Klangquellen. Drei davon lernst du jetzt kennen: Noise für Rausch-Schläge, Fat für einen breiten, verstimmten Klang und FM für metallische, glockige Töne. Du startest mit einer Kick und einer Hat.", "en": "Advanced opens up new sound sources. You meet three of them now: Noise for hissy hits, Fat for a wide, detuned sound and FM for metallic, bell-like tones. You start with a Kick and a Hat."},
+  "steps": [
+    {"text": {"de": "Öffne den Reiter „Klangquellen“ und lege einen NOISE-Puck auf den Tisch (zweite Gruppe, gleich neben BASS). Er spielt rhythmische Rausch-Schläge, etwa als Snare-Schicht oder Becken. Ziehe seinen Außenring zurück: Je weniger Klangfarbe, desto dunkler das Rauschen. Stelle sie unter 30 %.", "en": "Open the “Sound sources” tab and place a NOISE puck on the table (second group, right next to BASS). It plays rhythmic noise hits, for example as a snare layer or a cymbal. Pull its outer ring back: the lower the tone setting, the darker the noise. Set it below 30 %."}, "hint": {"de": "Der Außenring ist der Kreis um den Puck; beim Ziehen zeigt eine Zahl den Wert. Alternativ klickst du den Puck an und nutzt den Regler im Inspector rechts.", "en": "The outer ring is the circle around the puck; a number shows the value while you drag. Alternatively click the puck and use the slider in the inspector on the right."}, "highlight": "noise", "goals": [0]},
+    {"text": {"de": "Lege einen FAT-Puck dazu. Er besteht aus fünf gegeneinander verstimmten Sägezähnen plus Sub-Sinus. Drehe die Verstimmung (Außenring) über 70 %: Der Klang wird breiter und schwebender.", "en": "Add a FAT puck. It is made of five detuned sawtooth waves plus a sub sine. Turn the detune (outer ring) above 70 %: the sound gets wider and more floating."}, "hint": {"de": "Fat folgt der Tonart. Mit dem Rand wählst du den Grundton.", "en": "Fat follows the key. The rim sets the root note."}, "highlight": "fat", "goals": [1]},
+    {"text": {"de": "Lege einen FM-Puck dazu. Eine Schwingung moduliert die andere; der Index (Außenring) bestimmt, wie scharf und metallisch der Klang wird. Stelle den Index über 70 %.", "en": "Add an FM puck. One oscillation modulates another; the index (outer ring) decides how sharp and metallic the sound gets. Set the index above 70 %."}, "hint": {"de": "Der dritte Regler im Inspector (Verhältnis) verändert die Klangfarbe zusätzlich: ganzzahlige Verhältnisse klingen glockig, andere rauer.", "en": "The third slider in the inspector (ratio) changes the colour further: whole-number ratios sound bell-like, others rougher."}, "highlight": "fm", "goals": [2]},
+    {"text": {"de": "Starte den Takt und höre die neuen Quellen einzeln: Mit S (Solo) hörst du nur den ausgewählten Puck, mit M schaltest du einen stumm.", "en": "Start the beat and listen to the new sources one by one: S (solo) plays only the selected puck, M mutes one."}, "hint": {"de": "Alle drei spielen ein automatisches Muster, das aus dem Hauptregler entsteht. Ein Klick auf Punkte am Step-Ring macht daraus dein eigenes Muster.", "en": "All three play an automatic pattern derived from the main control. Clicking dots on the step ring turns it into your own pattern."}, "highlight": "play", "goals": [3, 4]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -120, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "NOISE ist dunkel (Klangfarbe unter 30 %)", "en": "NOISE is dark (tone below 30 %)"}, "check": {"goal": "param", "puck": "noise", "which": "b", "max": 0.3}},
+    {"text": {"de": "FAT ist stark verstimmt (über 70 %)", "en": "FAT is strongly detuned (above 70 %)"}, "check": {"goal": "param", "puck": "fat", "which": "b", "min": 0.7}},
+    {"text": {"de": "FM hat einen scharfen Index (über 70 %)", "en": "FM has a sharp index (above 70 %)"}, "check": {"goal": "param", "puck": "fm", "which": "b", "min": 0.7}},
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}},
+    {"text": {"de": "Du hörst etwas", "en": "You hear something"}, "check": {"goal": "heard", "min_db": -25}}
+  ],
+  "badge": {"de": "Dreifach-Klang", "en": "Triple tone"}
+}

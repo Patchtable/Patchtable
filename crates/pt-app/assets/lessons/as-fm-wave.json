@@ -1,0 +1,253 @@
+{
+  "id": "as-fm-wave",
+  "level": "advanced",
+  "chapter": "adv-synth",
+  "kind": "lesson",
+  "title": {
+    "de": "FM und Wave im Detail",
+    "en": "FM and Wave in detail"
+  },
+  "minutes": 11,
+  "intro": {
+    "de": "Zwei Synth-Pucks mit vielen Klangfarben: Beim FM verbiegt eine Schwingung die andere, beim WAVE blendest du zwischen Wellenformen. Du lernst bei beiden Rand, Außenring und den dritten Regler samt Klangvarianten kennen. Auf dem Tisch liegen schon Kick, FM und WAVE.",
+    "en": "Two synth pucks with lots of tone colours: with FM one oscillation bends the other, with WAVE you blend between waveforms. For both you learn the rim, the outer ring and the third control including the sound variants. A kick, an FM and a WAVE are already on the table."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Klicke den FM-Puck an. Sein Rand ist der Grundton (höher gedreht = höherer Ton), der Außenring der Index: Je höher, desto schärfer und metallischer wird der Klang. Stelle den Grundton über 70 % und den Index über 80 %.",
+        "en": "Click the FM puck. Its rim is the root (turned up = higher note), its outer ring is the index: the higher it is, the sharper and more metallic the sound gets. Set the root above 70 % and the index above 80 %."
+      },
+      "hint": {
+        "de": "Beim Ziehen zeigt eine Zahl den Wert. Alternativ nutzt du die Regler im Inspector rechts.",
+        "en": "A number shows the value while you drag. Alternatively use the sliders in the inspector on the right."
+      },
+      "highlight": "fm",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler heißt beim FM Verhältnis. Im Inspector (Reiter „Puck“, Unterreiter „Klang“) zeigt das Feld „Klangvariante“ den Namen des Verhältnisses; es legt fest, wie die beiden Schwingungen zueinander stehen. Wähle „Glocke (1:3)“.",
+        "en": "On the FM puck the third control is called ratio. In the inspector (tab “Puck”, sub-tab “Sound”) the “Sound variant” field shows the name of the ratio; it sets how the two oscillations relate to each other. Choose “Glocke (1:3)” (bell)."
+      },
+      "hint": {
+        "de": "Die acht Verhältnisse: 1:0,5 Sub-Bass · 1:1 E-Piano · 1:1,5 Orgel · 1:2 Flöte · 1:3 Glocke · 1:4 Marimba · 1:5 Metall · 1:7 Glas/Gong. Probiere ruhig mehrere und höre den Unterschied.",
+        "en": "The eight ratios: 1:0.5 sub bass · 1:1 e-piano · 1:1.5 organ · 1:2 flute · 1:3 bell · 1:4 marimba · 1:5 metal · 1:7 glass/gong. Feel free to try several and hear the difference."
+      },
+      "highlight": "fm",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Auswahlfeld „Klangvariante“ warten noch sechs weitere FM-Klänge: DX-Bass, Wurli, Brass, Bell-Pad, Clav und Slap-Bass. Bei ihnen bleibt der dritte Regler als Charakter-Regler („Zerfall des Klangs“) übrig. Wähle eine dieser sechs.",
+        "en": "Six more FM sounds wait in the “Sound variant” field: DX bass, Wurli, Brass, Bell pad, Clav and Slap bass. With them the third slider stays as a character control (“Sound decay”). Pick one of these six."
+      },
+      "hint": {
+        "de": "Laut Doku: DX-Bass ist ein tiefer 1:1-Bass mit kurzem Anschlag, Brass lässt die Helligkeit anschwellen, Clav ist kurz und perkussiv, Bell-Pad blendet weich ein.",
+        "en": "According to the docs: DX bass is a deep 1:1 bass with a short attack, Brass lets the brightness swell, Clav is short and percussive, Bell pad fades in softly."
+      },
+      "highlight": "fm",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Nun der WAVE-Puck. Sein Rand ist wieder der Grundton, der Außenring heißt Morph: Er blendet stufenlos zwischen den vier Wellenformen einer Tabelle. Stelle den Grundton über 60 % und den Morph über 80 %.",
+        "en": "Now the WAVE puck. Its rim is the root again, its outer ring is called morph: it blends smoothly between the four waveforms of a table. Set the root above 60 % and the morph above 80 %."
+      },
+      "hint": {
+        "de": "Drehe den Morph langsam hin und her, solange der Takt läuft: So hörst du, wie sich die Wellenform verändert.",
+        "en": "Turn the morph slowly back and forth while the beat runs: that way you hear the waveform change."
+      },
+      "highlight": "wave",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler heißt Tabelle. Er wählt die Sammlung der Wellenformen: Klassik, Orgel, Vokal, Glas oder Digital. Wähle „Glas“.",
+        "en": "The third control is called table. It picks the collection of waveforms: Classic, Organ, Vowel, Glass or Digital. Choose “Glass”."
+      },
+      "hint": {
+        "de": "Die fünf Tabellen teilen den Regler in fünf gleiche Stücke: Klassik ganz links, Digital ganz rechts. Der Name erscheint im Inspector.",
+        "en": "The five tables split the slider into five equal parts: Classic at the far left, Digital at the far right. The name shows in the inspector."
+      },
+      "highlight": "wave",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Vier weitere Tabellen (Nr. 6 bis 9) gibt es nur im Auswahlfeld „Klangvariante“: Vokal 2, Sync, Resonanz und Rohrblatt. Wähle eine davon, drehe am Morph und starte den Takt mit der Leertaste.",
+        "en": "Four more tables (no. 6 to 9) exist only in the “Sound variant” field: Vowels 2, Sync, Resonance and Reed. Pick one, turn the morph and start the beat with the space bar."
+      },
+      "hint": {
+        "de": "Auch bei diesen vier Tabellen bestimmt der Morph, wie die Wellenform überblendet.",
+        "en": "With these four tables, too, the morph decides how the waveform fades over."
+      },
+      "highlight": "wave",
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "fm",
+        "x": 210,
+        "y": -130,
+        "a": 0.3,
+        "b": 0.4,
+        "c": 0.4,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "wave",
+        "x": -30,
+        "y": -220,
+        "a": 0.3,
+        "b": 0.25,
+        "c": 0.1,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "FM: Grundton über 70 % und Index über 80 %",
+        "en": "FM: root above 70 % and index above 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "fm",
+            "which": "a",
+            "min": 0.7
+          },
+          {
+            "goal": "param",
+            "puck": "fm",
+            "which": "b",
+            "min": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "FM klingt wie eine Glocke (1:3)",
+        "en": "FM sounds like a bell (1:3)"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "fm",
+        "index": 4
+      }
+    },
+    {
+      "text": {
+        "de": "Eine der sechs neuen FM-Klangvarianten ist gewählt",
+        "en": "One of the six new FM sound variants is chosen"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "fm",
+        "min": 8
+      }
+    },
+    {
+      "text": {
+        "de": "WAVE: Grundton über 60 %, Morph über 80 %",
+        "en": "WAVE: root above 60 %, morph above 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "wave",
+            "which": "a",
+            "min": 0.6
+          },
+          {
+            "goal": "param",
+            "puck": "wave",
+            "which": "b",
+            "min": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "WAVE nutzt die Tabelle „Glas“",
+        "en": "WAVE uses the “Glass” table"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "wave",
+        "index": 3
+      }
+    },
+    {
+      "text": {
+        "de": "WAVE nutzt eine der Tabellen 6 bis 9",
+        "en": "WAVE uses one of tables 6 to 9"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "wave",
+        "min": 5
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    }
+  ],
+  "badge": {
+    "de": "Klangformer",
+    "en": "Sound shaper"
+  }
+}

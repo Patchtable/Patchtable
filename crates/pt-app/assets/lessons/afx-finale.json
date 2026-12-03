@@ -1,0 +1,333 @@
+{
+  "id": "afx-finale",
+  "level": "advanced",
+  "chapter": "adv-fx",
+  "kind": "finale",
+  "title": {
+    "de": "Deine Effektkette",
+    "en": "Your effect chain"
+  },
+  "minutes": 12,
+  "intro": {
+    "de": "Zum Abschluss baust du auf einem kleinen Tisch eigene Effekte aus dem Kapitel auf: ein Filter mit Zusatzart, ein Delay mit neuem Echo-Modus, eine Dist mit Zusatzkennlinie und ein Reverb mit neuem Raum. Danach folgen drei Fragen.",
+    "en": "To finish, you build your own effects from the chapter on a small table: a filter with an extra kind, a delay with a new echo mode, a dist with an extra curve and a reverb with a new room. Then come three questions."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege einen FILTER (Reiter „Klang & Mix“, erste Gruppe) dicht neben den BASS. Wähle ihn an und suche im Inspector, Reiter „Klang“, Abschnitt „Variante“, eine „Zusatzart“ aus: Kerbe, Spitze, Kamm oder Tiefpass 24 dB.",
+        "en": "Place a FILTER (tab “Tone & mix”, first group) close to the BASS. Select it and pick a “Zusatzart” (extra kind) in the inspector, tab “Klang” (tone), section “Variante” (variant): Notch, Peak, Comb or Low-pass 24 dB."
+      },
+      "hint": {
+        "de": "Nähe heißt: nur wenige Puck-Durchmesser Abstand. Eine Linie zeigt die Verbindung.",
+        "en": "Near means only a few puck diameters. A line shows the connection."
+      },
+      "highlight": "filter",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege ein DELAY (Reiter „Raum & Zeit“, erste Gruppe) neben den ARP. Wähle im Abschnitt „Variante“ einen neuen „Echo-Modus“: Tape-Echo, Dub, Ducked oder Punktiert.",
+        "en": "Place a DELAY (tab “Space & time”, first group) next to the ARP. In the section “Variante” pick a new “Echo-Modus” (echo mode): Tape echo, Dub, Ducked or Dotted."
+      },
+      "highlight": "delay",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege eine DIST (Reiter „Klang & Mix“, zweite Gruppe) neben die KICK und wähle eine „Zusatzkennlinie“: Röhre, Gleichrichter, Band-Sättigung oder Dreieck-Faltung.",
+        "en": "Place a DIST (tab “Tone & mix”, second group) next to the KICK and pick a “Zusatzkennlinie” (extra curve): Tube, Rectifier, Tape saturation or Triangle fold."
+      },
+      "highlight": "dist",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen REVERB (Reiter „Raum & Zeit“, zweite Gruppe) hinter das Delay, auf die Seite weg vom Arp. So läuft der Arp erst durch das Delay, dann durch den Hall. Wähle einen neuen „Raum“: Studio, Ambient, Dunkler Saal oder Tunnel.",
+        "en": "Place a REVERB (tab “Space & time”, second group) behind the delay, on the side away from the arp. The arp then runs through the delay first and through the reverb after. Pick a new “Raum” (room): Studio, Ambient, Dark hall or Tunnel."
+      },
+      "hint": {
+        "de": "Der Reverb muss näher am Delay liegen als am Arp.",
+        "en": "The reverb must be closer to the delay than to the arp."
+      },
+      "highlight": "reverb",
+      "goals": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt und höre dir deine Kette an. Schalte mit Bypass einzelne Effekte aus und wieder ein, um zu hören, was jeder tut.",
+        "en": "Start the beat and listen to your chain. Switch single effects off and on with bypass to hear what each one does."
+      },
+      "highlight": "play",
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -380,
+        "y": 200,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -380,
+        "y": -200,
+        "steps": "1010101110101010",
+        "notes": [
+          0,
+          null,
+          0,
+          null,
+          3,
+          null,
+          0,
+          5,
+          3,
+          null,
+          0,
+          null,
+          7,
+          null,
+          5,
+          null
+        ]
+      },
+      {
+        "type": "arp",
+        "x": 380,
+        "y": -200
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Bass läuft durch einen Filter mit gewählter Zusatzart",
+        "en": "The bass runs through a filter with an extra kind chosen"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "cable",
+            "from": "bass",
+            "to": "filter"
+          },
+          {
+            "goal": "ex",
+            "puck": "filter",
+            "key": "fkind",
+            "min": 1,
+            "default": 0
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Arp läuft durch ein Delay mit neuem Echo-Modus",
+        "en": "The arp runs through a delay with a new echo mode"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "cable",
+            "from": "arp",
+            "to": "delay"
+          },
+          {
+            "goal": "ex",
+            "puck": "delay",
+            "key": "mode",
+            "min": 3,
+            "default": 0
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick läuft durch eine Dist mit Zusatzkennlinie",
+        "en": "The kick runs through a dist with an extra curve"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "cable",
+            "from": "kick",
+            "to": "dist"
+          },
+          {
+            "goal": "ex",
+            "puck": "dist",
+            "key": "dkind",
+            "min": 1,
+            "default": 0
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Arp läuft durch das Delay in einen Reverb",
+        "en": "The arp runs through the delay into a reverb"
+      },
+      "check": {
+        "goal": "chain",
+        "types": [
+          "arp",
+          "delay",
+          "reverb"
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Reverb hat einen neuen Raum",
+        "en": "The reverb has a new room"
+      },
+      "check": {
+        "goal": "any",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "reverb",
+            "key": "room",
+            "is": "studio"
+          },
+          {
+            "goal": "ex",
+            "puck": "reverb",
+            "key": "room",
+            "is": "ambient"
+          },
+          {
+            "goal": "ex",
+            "puck": "reverb",
+            "key": "room",
+            "is": "dark"
+          },
+          {
+            "goal": "ex",
+            "puck": "reverb",
+            "key": "room",
+            "is": "tunnel"
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Es klingt",
+        "en": "It sounds"
+      },
+      "check": {
+        "goal": "heard",
+        "min_db": -25
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Was bewirkt die „Asymmetrie“ im Reiter „Mehr“ der Dist?",
+        "en": "What does the “Asymmetrie” (asymmetry) in the tab “Mehr” of the dist do?"
+      },
+      "options": [
+        {
+          "de": "Sie verteilt das Signal auf links und rechts",
+          "en": "It spreads the signal over left and right"
+        },
+        {
+          "de": "Sie erzeugt gerade Obertöne",
+          "en": "It produces even overtones"
+        },
+        {
+          "de": "Sie verlängert die Echos",
+          "en": "It lengthens the echoes"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Was bedeutet der „Auto-Pan“ (c) beim Tremolo?",
+        "en": "What does the “Auto-pan” (c) on the tremolo mean?"
+      },
+      "options": [
+        {
+          "de": "Das Tremolo folgt dem Tempo des Masters",
+          "en": "The tremolo follows the tempo of the master"
+        },
+        {
+          "de": "Das Tremolo wird in Oktaven nach oben geschoben",
+          "en": "The tremolo is shifted up in octaves"
+        },
+        {
+          "de": "Der Klang wandert zwischen links und rechts",
+          "en": "The sound travels between left and right"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "q": {
+        "de": "Wie weit kann der PITCH-Puck die Tonhöhe verschieben?",
+        "en": "How far can the PITCH puck shift the pitch?"
+      },
+      "options": [
+        {
+          "de": "Bis zu eine Oktave nach oben oder unten",
+          "en": "Up to one octave up or down"
+        },
+        {
+          "de": "Nur um einen Halbton",
+          "en": "Only by one semitone"
+        },
+        {
+          "de": "Bis zu vier Oktaven nach oben",
+          "en": "Up to four octaves up"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "badge": {
+    "de": "Effekt-Architekt",
+    "en": "Effect architect"
+  }
+}

@@ -1,0 +1,172 @@
+# Patchtable – laufende Prüfung bei jedem Push und Pull-Request.
+# Erklärung und Grenzen: docs/GITHUB-ACTIONS.md
+#
+#  - Tests:  cargo test --workspace auf Ubuntu (Linux ist die am besten getestete Plattform)
+#  - Bauprobe: cargo build --release -p pt-app auf Windows und macOS (+ Tests von pt-core und pt-net)
+#  - Clippy und Android-Typprüfung laufen mit, blockieren aber nichts (continue-on-error)
+#  - Streng und blockierend: Clippy für pt-net (-D warnings, kein unwrap) und cargo-deny (Sicherheitsmeldungen, Quellen, Versionsregeln)
+#
+# Bewusst NICHT enthalten: `cargo fmt --check` (der Quelltext ist nicht mit rustfmt formatiert, die Prüfung würde immer scheitern).
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+    paths-ignore:
+      - "**.md"
+      - "docs/screenshots/**"
+  pull_request:
+    paths-ignore:
+      - "**.md"
+      - "docs/screenshots/**"
+  workflow_dispatch:
+  # Wöchentlich (montags 05:17 UTC): neue Sicherheitsmeldungen zu unveränderten Abhängigkeiten
+  schedule:
+    - cron: "17 5 * * 1"
+
+# Ein neuer Lauf auf demselben Zweig ersetzt den alten
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+  RUST_BACKTRACE: "1"
+
+jobs:
+  # ---------------------------------------------------------------------------------------------------------------
+  test-linux:
+    name: Tests (Linux, ganzes Workspace)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      # Zwingend nötig: build-essential (auf dem Runner vorhanden), pkg-config und libasound2-dev (ALSA für cpal/midir).
+      # Vorsorglich (laut BUILD.md): X11, XKB, Wayland, XCB, OpenGL – eframe lädt sie erst zur Laufzeit nach.
+      - name: Systempakete installieren
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            pkg-config libasound2-dev \
+            libx11-dev libxkbcommon-dev libwayland-dev libxcb1-dev libgl1-mesa-dev
+
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+        with:
+          toolchain: stable
+      - run: rustc -Vv && cargo -V
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+
+      - name: Tests (alle Crates)
+        run: cargo test --workspace --locked
+
+  # ---------------------------------------------------------------------------------------------------------------
+  # Clippy ist nur eine Warnung: Der Stand hat noch rund 70 Stilhinweise (STATUS.md). Der Job gilt auch bei Fehlern als bestanden.
+  clippy:
+    name: Clippy (nur Hinweis)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Systempakete installieren
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            pkg-config libasound2-dev \
+            libx11-dev libxkbcommon-dev libwayland-dev libxcb1-dev libgl1-mesa-dev
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+        with:
+          toolchain: stable
+          components: clippy
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+      - name: cargo clippy (Warnungen, kein -D warnings)
+        run: cargo clippy --workspace --locked
+
+  # ---------------------------------------------------------------------------------------------------------------
+  # Netzwerk-Crate streng: pt-net verarbeitet fremde Eingaben (Update-Manifest, TURN-Antworten). Keine Warnung und kein unwrap() im Bibliothekscode.
+  # `--no-deps` prüft nur pt-net (die Hinweise in pt-core/pt-app bleiben in „clippy“ oben).
+  clippy-net:
+    name: Clippy streng (pt-net)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+        with:
+          toolchain: stable
+          components: clippy
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+      - name: cargo clippy -p pt-net (Warnungen und unwrap sind Fehler)
+        run: cargo clippy -p pt-net --lib --no-deps --locked -- -D warnings -D clippy::unwrap_used
+
+  # ---------------------------------------------------------------------------------------------------------------
+  # Lieferkette (Prüfbericht 01.12.2026, M-2): bekannte Sicherheitslücken (RustSec), gezogene Versionen, fremde Quellen, Versionsregeln.
+  # Läuft auch wöchentlich (schedule), damit eine neue Meldung zu unveränderten Abhängigkeiten auffällt. Konfiguration: deny.toml.
+  supply-chain:
+    name: Lieferkette (cargo-deny)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5 (cargo-deny 0.22.2)
+        with:
+          command: check advisories bans sources
+          log-level: warn
+
+  # ---------------------------------------------------------------------------------------------------------------
+  build-desktop:
+    name: Bauprobe (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Windows, os: windows-latest }
+          - { name: macOS, os: macos-latest }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+        with:
+          toolchain: stable
+      - run: rustc -Vv && cargo -V
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+
+      # Windows: eingebettetes Symbol über build.rs/embed-resource (rc.exe der Visual-Studio-Build-Tools, auf dem Runner vorhanden)
+      - name: Release-Build von pt-app
+        run: cargo build --release -p pt-app --locked
+
+      # Auf Windows/macOS laufen nur die Kerne ohne Audio-Gerät und Fenster; pt-audio/pt-app/pt-vst werden auf Linux getestet.
+      - name: Tests (pt-core, pt-net)
+        run: cargo test -p pt-core -p pt-net --locked
+
+  # ---------------------------------------------------------------------------------------------------------------
+  # Typprüfung des Android-Zweigs mit dem NDK (ohne Gradle, ohne APK). Informativ: der Zweig wurde noch nie auf einem Gerät gebaut.
+  android-check:
+    name: Android (Typprüfung, nur Hinweis)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+        with:
+          toolchain: stable
+          targets: aarch64-linux-android,armv7-linux-androideabi,x86_64-linux-android,i686-linux-android
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+      # NDK-Version laut docs/ANDROID.md und android/app/build.gradle.kts (ndkVersion)
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4
+        with:
+          packages: "platform-tools platforms;android-36 ndk;27.2.12479018"
+      - name: cargo-ndk bereitstellen
+        run: |
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/27.2.12479018" >> "$GITHUB_ENV"
+          command -v cargo-ndk || cargo install cargo-ndk --locked --version 4.1.2
+      # alle vier ABIs des Release-Baus (Tablets und Chromebooks: ARM 64/32 Bit, Intel 64/32 Bit)
+      - name: cargo ndk check (arm64-v8a, armeabi-v7a, x86_64, x86)
+        run: cargo ndk -t arm64-v8a -t armeabi-v7a -t x86_64 -t x86 --platform 26 check -p pt-android --locked

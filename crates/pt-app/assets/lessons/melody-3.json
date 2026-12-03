@@ -1,0 +1,191 @@
+{
+  "id": "melody-3",
+  "level": "beginner",
+  "chapter": "melody-sound",
+  "kind": "lesson",
+  "title": {
+    "de": "Echo, Hall und Filter",
+    "en": "Echo, reverb and filter"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Effekte brauchen keine Kabel: Jede Quelle schickt ihr Signal an den nächsten Effekt in Reichweite, sonst direkt an den Master. Wählst du einen Puck aus, zeigt ein gestrichelter Kreis seine Reichweite. So baust du Ketten, indem du Pucks einfach nebeneinanderlegst.",
+    "en": "Effects need no cables: every source sends its signal to the nearest effect in range, otherwise straight to the master. When you select a puck, a dashed circle shows its range. You build chains simply by placing pucks next to each other."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Arp, Bass und Kick laufen schon, noch ohne Effekte.",
+        "en": "Start the beat with “Start”. Arp, bass and kick are already running, still without effects."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege ein Delay (Reiter „Raum & Zeit“) in die Nähe des Arps, innerhalb seines gestrichelten Kreises. Der Arp läuft jetzt durch das Echo.",
+        "en": "Place a Delay (tab “Space & time”) near the arp, inside its dashed circle. The arp now runs through the echo."
+      },
+      "hint": {
+        "de": "Wähle den Arp an, dann siehst du den Kreis. Das Delay muss darin liegen.",
+        "en": "Select the arp and you see the circle. The delay has to be inside it."
+      },
+      "highlight": "delay",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen Reverb (ebenfalls „Raum & Zeit“) so, dass das Delay ihn erreicht und er näher an der Tischmitte liegt als das Delay. Die Kette heißt jetzt Arp, Delay, Reverb, Master.",
+        "en": "Place a Reverb (also “Space & time”) so that the delay reaches it and it lies closer to the middle of the table than the delay. The chain is now arp, delay, reverb, master."
+      },
+      "hint": {
+        "de": "Liegen zwei Effekte gegenseitig am nächsten, geht der näher am Master gelegene zum Master. Darum steht der Reverb vorn, das Delay hinten.",
+        "en": "If two effects are each other’s nearest, the one closer to the master goes to the master. That is why the reverb goes in front and the delay behind."
+      },
+      "highlight": "reverb",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Drehe den Rand des Reverbs (Anteil) auf mindestens 60 %.",
+        "en": "Turn the rim of the reverb (amount) to at least 60 %."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege ein Filter (Reiter „Klang & Mix“) in die Nähe des Basses. Weit weg vom Hall, damit der Bass allein durch das Filter läuft.",
+        "en": "Place a Filter (tab “Tone & mix”) near the bass. Keep it far from the reverb so the bass runs through the filter alone."
+      },
+      "highlight": "filter",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Drehe den Rand des Filters (Cutoff) unter 50 %: Der Bass klingt dumpfer. Drehst du zurück, wird er wieder offen.",
+        "en": "Turn the rim of the filter (cutoff) below 50 %: the bass sounds duller. Turn it back and it opens up again."
+      },
+      "goals": [
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "arp",
+        "x": -470,
+        "y": 170
+      },
+      {
+        "type": "bass",
+        "x": 430,
+        "y": -200
+      },
+      {
+        "type": "kick",
+        "x": 0,
+        "y": 330,
+        "steps": "1000100010001000"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Arp läuft direkt durch ein Delay",
+        "en": "The Arp runs straight into a Delay"
+      },
+      "check": {
+        "goal": "cable",
+        "from": "arp",
+        "to": "delay"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kette Arp, Delay, Reverb, Master steht",
+        "en": "The chain Arp, Delay, Reverb, Master is in place"
+      },
+      "check": {
+        "goal": "chain",
+        "types": [
+          "arp",
+          "delay",
+          "reverb",
+          "master"
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand des Reverbs steht auf mindestens 60 %",
+        "en": "The rim of the Reverb is at 60 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "reverb",
+        "which": "a",
+        "min": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "Der Bass läuft durch ein Filter zum Master",
+        "en": "The Bass runs through a Filter to the master"
+      },
+      "check": {
+        "goal": "chain",
+        "types": [
+          "bass",
+          "filter",
+          "master"
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand des Filters steht unter 50 %",
+        "en": "The rim of the Filter is below 50 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "filter",
+        "which": "a",
+        "max": 0.5
+      }
+    }
+  ],
+  "badge": {
+    "de": "Raumklang",
+    "en": "Room sound"
+  }
+}

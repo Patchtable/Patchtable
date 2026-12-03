@@ -1,0 +1,26 @@
+[package]
+name = "pt-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false # never on crates.io; makes path dependencies without a version acceptable for cargo-deny
+
+[dependencies]
+pt-core = { path = "../pt-core" }
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+log.workspace = true
+cpal = "0.15"
+crossbeam-channel = "0.5"
+parking_lot = "0.12"
+symphonia = { version = "0.5", default-features = false, features = ["mp3", "wav", "flac", "ogg", "vorbis", "aac", "isomp4", "pcm"] }
+arc-swap = "1"
+
+# midir has no Android driver; there `midi_backend` replaces it (see docs/ANDROID.md)
+[target.'cfg(not(target_os = "android"))'.dependencies]
+midir = "0.10"
+
+# Multi-core operation: worker threads of the pool get high priority on Windows / MMCSS "Pro Audio"
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Threading"] }

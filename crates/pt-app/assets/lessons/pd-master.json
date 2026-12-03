@@ -1,0 +1,200 @@
+{
+  "id": "pd-master",
+  "level": "beginner",
+  "chapter": "pucks-drums",
+  "kind": "lesson",
+  "title": {
+    "de": "Der Master und der Mix",
+    "en": "The master and the mix"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Der Master in der Tischmitte hält alles zusammen: Sein Rand ist das Tempo, sein Außenring das Volumen, sein dritter Regler der Swing. Dazu kommen für jeden Puck Pegel, Stumm und Solo, mit denen du den Mix abmischst.",
+    "en": "The master in the middle of the table holds everything together: its rim is the tempo, its outer ring the volume, its third control the swing. On top of that every puck has level, mute and solo for mixing."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Kick, Snare und Hat laufen mit einem fertigen Muster.",
+        "en": "Start the beat with “Start”. Kick, snare and hat run with a ready-made pattern."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des Masters heißt „Tempo“ (70 bis 180 BPM). Drehe ihn so weit, dass die Anzeige mindestens 150 BPM zeigt. Das Tippen mit der Taste T kennst du schon aus „Tempo tippen“.",
+        "en": "The rim of the master is called “Tempo” (70 to 180 BPM). Turn it until the display shows at least 150 BPM. You already know tapping with the T key from “Tap the tempo”."
+      },
+      "highlight": "master",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Masters heißt „Volumen“ und regelt die Lautstärke aller Pucks zusammen. Drehe ihn auf höchstens 50 %: Alles wird leiser.",
+        "en": "The outer ring of the master is called “Volume” and sets the loudness of all pucks together. Turn it to 50 % or less: everything gets quieter."
+      },
+      "hint": {
+        "de": "Danach darfst du wieder aufdrehen. Es zählt, dass du den Außenring gefunden hast.",
+        "en": "Afterwards you may turn it back up. What counts is that you found the outer ring."
+      },
+      "highlight": "master",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler des Masters ist „Swing“. Wähle den Master in der Mitte an und schiebe im Inspector „Swing“ auf mindestens 40 %. Die Schritte rutschen leicht aus dem Gleichtakt, der Beat wird lockerer.",
+        "en": "The third control of the master is “Swing”. Select the master in the middle and slide “Swing” to at least 40 % in the inspector. The steps slip slightly off the even grid and the beat loosens up."
+      },
+      "highlight": "master",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Jeder Puck hat einen „Pegel“. Wähle die Hat an und stelle im Inspector (Reiter „Klang“) ihren Pegel auf höchstens 50 %. So sitzt sie leiser im Mix.",
+        "en": "Every puck has a “Level”. Select the hat and set its level to 50 % or less in the inspector (tab “Sound”). It now sits quieter in the mix."
+      },
+      "highlight": "hat",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle die Snare an und drücke M: Sie ist stumm. Wähle dann die Kick an und drücke S: Solo, nur die Kick ist zu hören. Schalte danach beides mit denselben Tasten wieder aus.",
+        "en": "Select the snare and press M: it is muted. Then select the kick and press S: solo, only the kick is heard. Afterwards switch both off again with the same keys."
+      },
+      "hint": {
+        "de": "Stumm nimmt einen Puck aus dem Mix, Solo lässt nur den gewählten Puck übrig. Beides kannst du auch mit der kleinen Leiste S, M, B über dem Puck schalten.",
+        "en": "Mute takes a puck out of the mix, solo leaves only the selected puck. You can also switch both with the small S, M, B bar above the puck."
+      },
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "steps": "1000100010001000",
+        "level": 0.8
+      },
+      {
+        "type": "snare",
+        "x": 230,
+        "y": 130,
+        "steps": "0000100000001000",
+        "level": 0.8
+      },
+      {
+        "type": "hat",
+        "x": 0,
+        "y": -240,
+        "steps": "0010001000100010",
+        "level": 0.8
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Das Tempo liegt bei mindestens 150 BPM",
+        "en": "The tempo is at 150 BPM or more"
+      },
+      "check": {
+        "goal": "bpm",
+        "min": 150
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Masters („Volumen“) steht auf höchstens 50 %",
+        "en": "The outer ring of the master (“Volume”) is at 50 % or less"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "master",
+        "which": "b",
+        "max": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "Der Swing des Masters steht auf mindestens 40 %",
+        "en": "The master’s swing is at 40 % or more"
+      },
+      "check": {
+        "goal": "swing",
+        "puck": "master",
+        "min": 0.4
+      }
+    },
+    {
+      "text": {
+        "de": "Der Pegel der Hat liegt bei höchstens 50 %",
+        "en": "The level of the Hat is at 50 % or less"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "hat",
+        "which": "level",
+        "max": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "Die Snare ist stumm",
+        "en": "The Snare is muted"
+      },
+      "check": {
+        "goal": "mute",
+        "puck": "snare",
+        "on": true
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick steht auf Solo",
+        "en": "The Kick is on solo"
+      },
+      "check": {
+        "goal": "solo",
+        "puck": "kick"
+      }
+    }
+  ],
+  "badge": {
+    "de": "Mischpult-Profi",
+    "en": "Mixing pro"
+  }
+}

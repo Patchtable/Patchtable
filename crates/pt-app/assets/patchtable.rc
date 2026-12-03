@@ -1,0 +1,35 @@
+// Windows-Ressourcen der Programmdatei: Symbol (Explorer, Taskleiste, Verknuepfungen) und Versionsangaben
+#define VER_MAJOR 0
+#define VER_MINOR 1
+#define VER_PATCH 1
+
+1 ICON "patchtable.ico"
+
+1 VERSIONINFO
+FILEVERSION VER_MAJOR,VER_MINOR,VER_PATCH,0
+PRODUCTVERSION VER_MAJOR,VER_MINOR,VER_PATCH,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040704B0"
+    BEGIN
+      VALUE "CompanyName", "Scarala"
+      VALUE "FileDescription", "Patchtable"
+      VALUE "FileVersion", "0.1.1"
+      VALUE "InternalName", "patchtable"
+      VALUE "LegalCopyright", "GPL-3.0-or-later (siehe LICENSE)"
+      VALUE "OriginalFilename", "patchtable.exe"
+      VALUE "ProductName", "Patchtable"
+      VALUE "ProductVersion", "0.1.1"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0407, 1200
+  END
+END

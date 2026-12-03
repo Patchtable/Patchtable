@@ -1,0 +1,304 @@
+{
+  "id": "afx-filter-dist",
+  "level": "advanced",
+  "chapter": "adv-fx",
+  "kind": "lesson",
+  "title": {
+    "de": "Filter, Dist und Crush im Detail",
+    "en": "Filter, Dist and Crush in detail"
+  },
+  "minutes": 12,
+  "intro": {
+    "de": "Drei Effekte, die den Klang formen, verbiegen und zerhacken. Der Filter bekommt neue Zusatzarten, die Dist neue Kennlinien samt Asymmetrie und Anteil, der Crush eine eigene Rundung. Alles findest du im Inspector: Varianten im Reiter „Klang“, Feinregler im Reiter „Mehr“.",
+    "en": "Three effects that shape, bend and shred the sound. The filter gets new extra kinds, the dist new curves with asymmetry and amount, the crush its own rounding. You find everything in the inspector: variants in the tab “Klang” (tone), fine controls in the tab “Mehr” (more)."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Der FILTER links oben nimmt den Bass auf. Rand a heißt „Cutoff“: zurückgedreht klingt der Bass dumpf. Außenring b heißt „Resonanz“: Er betont die Frequenz am Cutoff. Stelle den Cutoff auf höchstens 25 % und die Resonanz auf mindestens 70 %. Starte den Takt mit „Start“.",
+        "en": "The FILTER at the top left takes up the bass. The rim a is called “Cutoff”: turned back, the bass sounds dull. The outer ring b is called “Resonance”: it emphasises the frequency at the cutoff. Set the cutoff to 25 % at most and the resonance to at least 70 %. Start the beat with “Start”."
+      },
+      "hint": {
+        "de": "Der dritte Regler c wählt den Typ: Tiefpass, Hochpass oder Bandpass, je als SVF oder als Moog-Leiter. Die Anzeige im Inspector nennt den Namen.",
+        "en": "The third control c picks the type: low-pass, high-pass or band-pass, each as SVF or as Moog ladder. The display in the inspector shows the name."
+      },
+      "highlight": "filter",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle den Filter an. Im Inspector, Reiter „Klang“, Abschnitt „Variante“, steht das Feld „Zusatzart“ auf „Nach Regler c“. Wähle „Kerbe“: Sie schneidet die Frequenz am Cutoff heraus. Wähle danach „Kamm (+)“ oder „Kamm (−)“: ein Kammfilter, bei dem b die Rückkopplung ist.",
+        "en": "Select the filter. In the inspector, tab “Klang” (tone), section “Variante” (variant), the field “Zusatzart” (extra kind) is set to “By knob c”. Pick “Notch” (Kerbe): it cuts out the frequency at the cutoff. Then pick “Comb (+)” or “Comb (−)”: a comb filter where b is the feedback."
+      },
+      "hint": {
+        "de": "Der Cutoff stellt beim Kamm die Tonhöhe ein. „Spitze“ hebt nur die Frequenz am Cutoff an, „Tiefpass 24 dB“ ist ein steilerer Tiefpass.",
+        "en": "With the comb, the cutoff sets the pitch. “Peak” (Spitze) lifts only the frequency at the cutoff, “Low-pass 24 dB” is a steeper low-pass."
+      },
+      "goals": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Die DIST rechts oben verzerrt die Kick. Rand a heißt „Drive“: Je höher, desto stärker die Verzerrung. Außenring b heißt „Ton“ und färbt den Klang. Drehe den Drive auf mindestens 75 %.",
+        "en": "The DIST at the top right distorts the kick. The rim a is called “Drive”: the higher, the stronger the distortion. The outer ring b is called “Tone” and colours the sound. Turn the drive to at least 75 %."
+      },
+      "hint": {
+        "de": "Der dritte Regler c wählt den Typ: Weich, Hart, Wavefolder oder Chebyshev. Bei Chebyshev bestimmt der Drive die Menge der Obertöne.",
+        "en": "The third control c picks the type: soft, hard, wavefolder or Chebyshev. With Chebyshev the drive sets the amount of overtones."
+      },
+      "highlight": "dist",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Abschnitt „Variante“ steht die „Zusatzkennlinie“. Wähle „Röhre“: Die positive Halbwelle sättigt früher, es entstehen gerade Obertöne. Im Reiter „Mehr“ stellst du die „Asymmetrie“ auf mindestens 60 % und den „Anteil“ (Original / verzerrt) auf höchstens 60 %.",
+        "en": "The section “Variante” holds the “Zusatzkennlinie” (extra curve). Pick “Tube” (Röhre): the positive half-wave saturates earlier, which adds even overtones. In the tab “Mehr” (more) set the “Asymmetrie” (asymmetry) to at least 60 % and the “Anteil” (original / distorted) to 60 % at most."
+      },
+      "hint": {
+        "de": "Weitere Kennlinien: „Gleichrichter“ (fügt eine Oktave hinzu), „Band-Sättigung“ (weicher) und „Dreieck-Faltung“. Mit weniger Anteil mischt sich das saubere Original zurück.",
+        "en": "More curves: “Rectifier” (adds an octave), “Tape saturation” (softer) and “Triangle fold”. With less amount the clean original blends back in."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Der CRUSH unten rechts zerhackt die Hat. Rand a heißt „Bits“: Je weiter aufgedreht, desto weniger Bits, also gröber. Außenring b heißt „Downsample“ und senkt die Abtastrate. Im Inspector ist c der „Mix“. Stelle a auf mindestens 80 %, b auf mindestens 60 % und c auf höchstens 50 %.",
+        "en": "The CRUSH at the bottom right shreds the hat. The rim a is called “Bits”: the further you turn it up, the fewer bits, so the coarser the sound. The outer ring b is called “Downsample” and lowers the sample rate. In the inspector c is the “Mix”. Set a to at least 80 %, b to at least 60 % and c to 50 % at most."
+      },
+      "hint": {
+        "de": "Der Mix c blendet das zerstörte Signal zum Original: Bei kleinem Wert bleibt mehr vom sauberen Klang.",
+        "en": "The mix c blends the crushed signal with the original: with a low value more of the clean sound remains."
+      },
+      "highlight": "crush",
+      "goals": [
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Abschnitt „Variante“ wählst du die „Rundung“: „Hart“ ist die Vorgabe, „Dither“ mischt vor dem Runden leises Rauschen zu, „Weich“ macht lineare Übergänge zwischen den gehaltenen Werten, „µ-Law“ rundet leise Pegel feiner. Wähle „µ-Law“.",
+        "en": "In the section “Variante” you pick the “Rundung” (rounding): “Hart” (hard) is the default, “Dither” adds faint noise before rounding, “Weich” (soft) makes linear transitions between the held values, “µ-law” rounds quiet levels more finely. Pick “µ-law”."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "bass",
+        "x": -380,
+        "y": -200,
+        "steps": "1010101110101010",
+        "notes": [
+          0,
+          null,
+          0,
+          null,
+          3,
+          null,
+          0,
+          5,
+          3,
+          null,
+          0,
+          null,
+          7,
+          null,
+          5,
+          null
+        ]
+      },
+      {
+        "type": "filter",
+        "x": -190,
+        "y": -200
+      },
+      {
+        "type": "kick",
+        "x": 380,
+        "y": -200,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "dist",
+        "x": 190,
+        "y": -200
+      },
+      {
+        "type": "hat",
+        "x": 380,
+        "y": 200,
+        "steps": "1010101010101010"
+      },
+      {
+        "type": "crush",
+        "x": 190,
+        "y": 200
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Filter: Cutoff höchstens 25 %, Resonanz mindestens 70 %",
+        "en": "Filter: cutoff 25 % at most, resonance at least 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "filter",
+            "which": "a",
+            "max": 0.25
+          },
+          {
+            "goal": "param",
+            "puck": "filter",
+            "which": "b",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Filter: Zusatzart „Kerbe“ gewählt",
+        "en": "Filter: extra kind “Notch” chosen"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "filter",
+        "key": "fkind",
+        "min": 1,
+        "max": 1,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Filter: Zusatzart „Kamm (+)“ oder „Kamm (−)“ gewählt",
+        "en": "Filter: extra kind “Comb (+)” or “Comb (−)” chosen"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "filter",
+        "key": "fkind",
+        "min": 3,
+        "max": 4,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Dist: Drive mindestens 75 %",
+        "en": "Dist: drive at least 75 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "dist",
+        "which": "a",
+        "min": 0.75
+      }
+    },
+    {
+      "text": {
+        "de": "Dist: Zusatzkennlinie „Röhre“, Asymmetrie ab 60 %, Anteil bis 60 %",
+        "en": "Dist: extra curve “Tube”, asymmetry from 60 %, amount up to 60 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "dist",
+            "key": "dkind",
+            "min": 1,
+            "max": 1,
+            "default": 0
+          },
+          {
+            "goal": "ex",
+            "puck": "dist",
+            "key": "bias",
+            "min": 0.6,
+            "default": 0
+          },
+          {
+            "goal": "ex",
+            "puck": "dist",
+            "key": "mix",
+            "max": 0.6,
+            "default": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Crush: Bits ab 80 %, Downsample ab 60 %, Mix bis 50 %",
+        "en": "Crush: bits from 80 %, downsample from 60 %, mix up to 50 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "crush",
+            "which": "a",
+            "min": 0.8
+          },
+          {
+            "goal": "param",
+            "puck": "crush",
+            "which": "b",
+            "min": 0.6
+          },
+          {
+            "goal": "param",
+            "puck": "crush",
+            "which": "c",
+            "max": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Crush: Rundung „µ-Law“",
+        "en": "Crush: rounding “µ-law”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "crush",
+        "key": "cmode",
+        "min": 3,
+        "max": 3,
+        "default": 0
+      }
+    }
+  ],
+  "badge": {
+    "de": "Klangformer",
+    "en": "Sound shaper"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "adv-music-finale",
+  "level": "advanced",
+  "chapter": "advanced-music",
+  "kind": "finale",
+  "title": {"de": "Deine Melodie", "en": "Your melody"},
+  "minutes": 12,
+  "intro": {"de": "Zum Abschluss schreibst du auf einem leeren Tisch eine eigene Basslinie: mit Noten, Slide, Akzent, ungewöhnlicher Länge, Swing und Akkordfolge. Danach folgen drei Fragen.", "en": "To finish, you write your own bass line on an empty table: with notes, slide, accent, an unusual length, swing and a chord progression. Then come three questions."},
+  "steps": [
+    {"text": {"de": "Lege einen BASS auf den Tisch, klicke ihn an und schalte im Step-Raster mindestens acht Schritte ein.", "en": "Place a BASS on the table, click it and turn on at least eight steps in the step grid."}, "highlight": "bass", "goals": [0]},
+    {"text": {"de": "Öffne „Tonhöhe pro Schritt“: Setze Schritt 1 auf den Grundton und Schritt 5 mindestens drei Stufen höher.", "en": "Open “Pitch per step”: set step 1 to the root and step 5 at least three degrees higher."}, "highlight": "notes", "goals": [1, 2]},
+    {"text": {"de": "Gib der Linie Leben: ein Slide auf einem der Schritte 2 bis 8 und ein Akzent auf Schritt 1.", "en": "Give the line life: a slide on one of steps 2 to 8 and an accent on step 1."}, "goals": [3, 4]},
+    {"text": {"de": "Kürze das Muster auf 9 bis 15 Schritte (Bereich „Länge und Swing“ oder Taste L).", "en": "Shorten the pattern to 9 to 15 steps (“Length and swing” section or key L)."}, "goals": [5]},
+    {"text": {"de": "Sorge für Groove: Swing am Master (mindestens 60 %) oder eine Groove-Vorlage. Wähle außerdem eine Akkordfolge.", "en": "Add groove: master swing (at least 60 %) or a groove template. Also choose a chord progression."}, "highlight": "master", "goals": [6, 7]},
+    {"text": {"de": "Starte den Takt und höre dir deine Melodie an.", "en": "Start the beat and listen to your melody."}, "highlight": "play", "goals": [8]}
+  ],
+  "start": "empty",
+  "goals": [
+    {"text": {"de": "Mindestens acht Schritte des Basses sind an", "en": "At least eight steps of the bass are on"}, "check": {"goal": "steps_count", "puck": "bass", "min": 8}},
+    {"text": {"de": "Schritt 1 liegt auf dem Grundton", "en": "Step 1 is on the root"}, "check": {"goal": "note", "puck": "bass", "index": 1, "degree": 0}},
+    {"text": {"de": "Schritt 5 liegt mindestens drei Stufen höher", "en": "Step 5 is at least three degrees higher"}, "check": {"goal": "note", "puck": "bass", "index": 5, "min": 3}},
+    {"text": {"de": "Ein Schritt zwischen 2 und 8 hat einen Slide", "en": "A step between 2 and 8 has a slide"}, "check": {"goal": "any", "of": [{"goal": "stepattr", "puck": "bass", "attr": "slide", "index": 2, "on": true}, {"goal": "stepattr", "puck": "bass", "attr": "slide", "index": 3, "on": true}, {"goal": "stepattr", "puck": "bass", "attr": "slide", "index": 4, "on": true}, {"goal": "stepattr", "puck": "bass", "attr": "slide", "index": 5, "on": true}, {"goal": "stepattr", "puck": "bass", "attr": "slide", "index": 6, "on": true}, {"goal": "stepattr", "puck": "bass", "attr": "slide", "index": 7, "on": true}, {"goal": "stepattr", "puck": "bass", "attr": "slide", "index": 8, "on": true}]}},
+    {"text": {"de": "Schritt 1 hat einen Akzent", "en": "Step 1 has an accent"}, "check": {"goal": "stepattr", "puck": "bass", "attr": "acc", "index": 1, "on": true}},
+    {"text": {"de": "Das Muster ist kürzer als 16 Schritte (9 bis 15)", "en": "The pattern is shorter than 16 steps (9 to 15)"}, "check": {"goal": "length", "puck": "bass", "min": 9, "max": 15}},
+    {"text": {"de": "Swing am Master oder eine Groove-Vorlage", "en": "Master swing or a groove template"}, "check": {"goal": "any", "of": [{"goal": "swing", "puck": "master", "min": 0.4}, {"goal": "groove"}]}},
+    {"text": {"de": "Eine Akkordfolge ist gewählt", "en": "A chord progression is chosen"}, "check": {"goal": "prog"}},
+    {"text": {"de": "Es klingt", "en": "It sounds"}, "check": {"goal": "heard", "min_db": -25}}
+  ],
+  "quiz": [
+    {"q": {"de": "Was bewirkt Swing?", "en": "What does swing do?"}, "options": [{"de": "Er macht das Tempo schneller", "en": "It makes the tempo faster"}, {"de": "Er verzögert jede zweite 16tel", "en": "It delays every second sixteenth"}, {"de": "Er verstimmt alle Töne leicht", "en": "It slightly detunes all notes"}], "correct": 1},
+    {"q": {"de": "Was bedeutet Slide bei einem Schritt?", "en": "What does slide mean on a step?"}, "options": [{"de": "Der Ton gleitet vom vorigen in die neue Tonhöhe, ohne neuen Anschlag", "en": "The note glides from the previous pitch to the new one without a new attack"}, {"de": "Der Schritt wird doppelt so laut", "en": "The step becomes twice as loud"}, {"de": "Der Schritt springt eine Oktave nach oben", "en": "The step jumps up an octave"}], "correct": 0},
+    {"q": {"de": "Was geschieht mit einer gewählten Akkordfolge?", "en": "What happens with a chosen chord progression?"}, "options": [{"de": "Nur die Drums wechseln das Tempo", "en": "Only the drums change tempo"}, {"de": "Bass, Arp, FM, Akkord und Pad wandern gemeinsam taktweise durch die Stufen", "en": "Bass, Arp, FM, Chord and Pad travel together through the degrees, bar by bar"}, {"de": "Die Muster aller Pucks werden gelöscht", "en": "The patterns of all pucks are deleted"}], "correct": 1}
+  ],
+  "badge": {"de": "Eigene Melodie", "en": "Own melody"}
+}

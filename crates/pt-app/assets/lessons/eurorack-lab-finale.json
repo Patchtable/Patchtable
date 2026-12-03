@@ -1,0 +1,115 @@
+{
+  "id": "eurorack-lab-finale",
+  "level": "expert",
+  "chapter": "eurorack-lab",
+  "kind": "finale",
+  "title": {"de":"Dein Modul aus Kabeln","en":"Your module made of cables"},
+  "minutes": 14,
+  "intro": {"de":"Zum Abschluss baust du aus mehreren Modulen eine eigene Stimme: Eine PERC läuft über LPG und TAPE zum Master und schickt über ein zweites Kabel zugleich Signal in einen RESO. Mehrere Kabel von einem Ausgang gibt es nur im Kabel-Modus, in dem der Tisch hier steht. Danach folgen drei Fragen.","en":"To finish, you build your own voice from several modules: a PERC runs through LPG and TAPE to the master and also sends signal into a RESO through a second cable. Several cables from one output exist only in cable mode, which this table is in. Then come three questions."},
+  "steps": [
+    {
+      "text": {"de":"Lege eine PERC (Reiter „Klangquellen“) auf den Tisch und setze mindestens vier Schritte.","en":"Place a PERC (“Sound sources” tab) on the table and set at least four steps."},
+      "hint": {"de":"Die Schritte setzt du am Step-Ring des Pucks oder im Inspector.","en":"You set steps on the puck’s step ring or in the inspector."},
+      "highlight": "perc",
+      "goals": [0,1]
+    },
+    {
+      "text": {"de":"Lege LPG und TAPE dazu und ziehe die Kabel PERC → LPG → TAPE → Master.","en":"Add LPG and TAPE and draw the cables PERC → LPG → TAPE → Master."},
+      "goals": [2]
+    },
+    {
+      "text": {"de":"Zweites Kabel: Lege einen RESO dazu. Halte Umschalt gedrückt und ziehe von der Buchse der PERC auf den RESO. Das erste Kabel bleibt bestehen.","en":"Second cable: add a RESO. Hold Shift and drag from the PERC’s socket onto the RESO. The first cable stays."},
+      "hint": {"de":"Dasselbe geht im Inspector der PERC unter „Weitere Kabel“. Der RESO schickt sein Signal selbst zum Master.","en":"The same works in the PERC’s inspector under “More cables”. The RESO sends its signal to the master itself."},
+      "highlight": "cables",
+      "goals": [3]
+    },
+    {
+      "text": {"de":"Stelle den Zerfall des LPG auf höchstens 40 % und den Mix des RESO auf höchstens 50 % (dritter Regler), damit der Resonator nur würzt.","en":"Set the LPG decay to 40 % at most and the RESO mix to 50 % at most (third control), so the resonator only seasons."},
+      "goals": [4,5]
+    },
+    {
+      "text": {"de":"Starte den Takt und höre dir deine Stimme an.","en":"Start the beat and listen to your voice."},
+      "goals": [6,7]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "cables": "manual",
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.43636363636363634,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-320,"y":200,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"bass","x":330,"y":190,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Eine PERC liegt auf dem Tisch","en":"A PERC is on the table"},
+      "check": {"goal":"puck","type":"perc"}
+    },
+    {
+      "text": {"de":"Mindestens vier Schritte der PERC leuchten","en":"At least four steps of the PERC are lit"},
+      "check": {"goal":"steps_count","puck":"perc","min":4}
+    },
+    {
+      "text": {"de":"Kabel: PERC → LPG → TAPE → Master","en":"Cables: PERC → LPG → TAPE → Master"},
+      "check": {"goal":"chain","types":["perc","lpg","tape","master"],"manual":true}
+    },
+    {
+      "text": {"de":"Zweites Kabel: PERC → RESO","en":"Second cable: PERC → RESO"},
+      "check": {"goal":"cable","from":"perc","to":"reso","manual":true}
+    },
+    {
+      "text": {"de":"LPG: Zerfall höchstens 40 %","en":"LPG: decay 40 % at most"},
+      "check": {"goal":"param","puck":"lpg","which":"b","max":0.4}
+    },
+    {
+      "text": {"de":"RESO: Mix höchstens 50 %","en":"RESO: mix 50 % at most"},
+      "check": {"goal":"param","puck":"reso","which":"c","max":0.5}
+    },
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "quiz": [
+    {
+      "q": {"de":"Was macht RESO mit einer Hi-Hat?","en":"What does RESO do to a hi-hat?"},
+      "options": [
+        {"de":"Er macht aus dem Rauschen einen gestimmten, tonalen Klang","en":"It turns the noise into a tuned, pitched sound"},
+        {"de":"Er wiederholt sie tempo-synchron wie ein Echo","en":"It repeats it in time like an echo"},
+        {"de":"Er verschiebt alle Frequenzen um feste Hertz","en":"It moves all frequencies by fixed hertz"}
+      ],
+      "correct": 0
+    },
+    {
+      "q": {"de":"Wie steckst du von einer Buchse ein zweites Kabel, ohne das erste zu lösen?","en":"How do you add a second cable from a socket without removing the first?"},
+      "options": [
+        {"de":"Ein Ausgang hat immer genau ein Kabel","en":"An output always has exactly one cable"},
+        {"de":"Mit Umschalt beim Ziehen (im Kabel-Modus)","en":"With Shift while dragging (in cable mode)"},
+        {"de":"Mit einem Doppelklick auf den Puck","en":"With a double click on the puck"}
+      ],
+      "correct": 1
+    },
+    {
+      "q": {"de":"Worin unterscheidet sich SHIFT vom Tonhöhenschieber PITCH?","en":"How does SHIFT differ from the pitch shifter PITCH?"},
+      "options": [
+        {"de":"SHIFT ändert nur das Tempo","en":"SHIFT only changes the tempo"},
+        {"de":"Es gibt keinen Unterschied","en":"There is no difference"},
+        {"de":"SHIFT addiert feste Hertz zu jeder Frequenz und klingt dadurch inharmonisch, PITCH verschiebt in Halbtönen","en":"SHIFT adds fixed hertz to every frequency and so sounds inharmonic, PITCH moves in semitones"}
+      ],
+      "correct": 2
+    }
+  ],
+  "badge": {"de":"Modul-Bauer","en":"Module builder"}
+}

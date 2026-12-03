@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Which folders the FileProvider (share / save) may expose at all. Audit report 2026-12-01, M-3:
+     previously "." in files/, external-files/ and cache/ – that included the entire private app folder (including config/ with the token file).
+     Now only the folders the app writes tables and exports to (android.rs: PATCHTABLE_DOCS_DIR/Patchtable) and a
+     dedicated subfolder in the cache. Not exposed: config/, data/, inbox/, token.json. -->
+<paths>
+    <!-- Tables, samples, exports on the "external" app storage: Android/data/<package>/files/Patchtable/… -->
+    <external-files-path name="patchtable" path="Patchtable/" />
+    <!-- Fallback without external storage: files/Patchtable/… (PATCHTABLE_DOCS_DIR = internal folder) -->
+    <files-path name="patchtable_intern" path="Patchtable/" />
+    <!-- Copies for sharing: cache/exports/… (only this subfolder, not the whole cache) -->
+    <cache-path name="exports" path="exports/" />
+</paths>

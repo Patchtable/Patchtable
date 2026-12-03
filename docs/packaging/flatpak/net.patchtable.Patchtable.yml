@@ -1,0 +1,62 @@
+# Flatpak manifest for Patchtable (application ID net.patchtable.Patchtable).
+# NOT built from source: tools/ci/package-linux-flatpak.sh places the finished binary and the generated
+# files (.desktop, metadata, icon, MIME) next to this manifest and calls flatpak-builder. The package therefore ships the same
+# binary as the other Linux packages (built against glibc 2.35 or older, runs in the newer runtime).
+# For Flathub it would have to be built from source instead (vendor the cargo sources) – see docs/LINUX.md.
+app-id: net.patchtable.Patchtable
+runtime: org.freedesktop.Platform
+runtime-version: '25.08'
+sdk: org.freedesktop.Sdk
+command: patchtable
+# No appstream-compose: since Freedesktop SDK 25.08 it is no longer part of the SDK, and flatpak-builder before 1.4.4 (Ubuntu 22.04/24.04)
+# otherwise aborts with "bwrap: execvp appstream-compose: No such file or directory". The bundle does not need the catalogue entry
+# (the metainfo file is still part of the package); for Flathub this line would be dropped.
+appstream-compose: false
+
+finish-args:
+  # Window: Wayland, otherwise X11; graphics acceleration
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  - --device=dri
+  # Sound via PulseAudio/PipeWire; MIDI devices (ALSA sequencer, /dev/snd) need device access
+  - --socket=pulseaudio
+  - --device=all
+  # Only for the update check (GitHub); otherwise the app stays offline
+  - --share=network
+  # Tables, recordings, samples: Documents, Music, Downloads; the user's VST3 plugins read-only (many do not run in the sandbox)
+  - --filesystem=xdg-documents
+  - --filesystem=xdg-music
+  - --filesystem=xdg-download
+  - --filesystem=~/.vst3:ro
+
+build-options:
+  strip: false
+  no-debuginfo: true
+
+modules:
+  - name: patchtable
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 patchtable /app/bin/patchtable
+      - install -Dm644 net.patchtable.Patchtable.desktop /app/share/applications/net.patchtable.Patchtable.desktop
+      - install -Dm644 net.patchtable.Patchtable.metainfo.xml /app/share/metainfo/net.patchtable.Patchtable.metainfo.xml
+      - install -Dm644 net.patchtable.Patchtable.svg /app/share/icons/hicolor/scalable/apps/net.patchtable.Patchtable.svg
+      - install -Dm644 net.patchtable.Patchtable.xml /app/share/mime/packages/net.patchtable.Patchtable.xml
+      - install -Dm644 LICENSE /app/share/licenses/net.patchtable.Patchtable/LICENSE
+      - install -Dm644 THIRD-PARTY-LICENSES.txt /app/share/licenses/net.patchtable.Patchtable/THIRD-PARTY-LICENSES.txt
+    sources:
+      - type: file
+        path: patchtable
+      - type: file
+        path: net.patchtable.Patchtable.desktop
+      - type: file
+        path: net.patchtable.Patchtable.metainfo.xml
+      - type: file
+        path: net.patchtable.Patchtable.svg
+      - type: file
+        path: net.patchtable.Patchtable.xml
+      - type: file
+        path: LICENSE
+      - type: file
+        path: THIRD-PARTY-LICENSES.txt

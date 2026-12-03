@@ -1,0 +1,232 @@
+{
+  "id": "pd-finale",
+  "level": "beginner",
+  "chapter": "pucks-drums",
+  "kind": "finale",
+  "title": {
+    "de": "Dein Schlagzeug",
+    "en": "Your drums"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss baust du auf dem leeren Tisch dein eigenes Schlagzeug und setzt dabei Regler aus dem ganzen Kapitel ein: Klangvariante, Decay, Schläge und Swing. Danach folgen drei Fragen.",
+    "en": "To finish, you build your own drum kit on the empty table and use controls from the whole chapter: sound variant, decay, hits and swing. Then come three questions."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege eine Kick, eine Snare und eine Hat auf den leeren Tisch.",
+        "en": "Place a Kick, a Snare and a Hat on the empty table."
+      },
+      "hint": {
+        "de": "Alle drei findest du im Reiter „Klangquellen“ der Leiste unten.",
+        "en": "You find all three in the “Sound sources” tab of the bar at the bottom."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Gib der Kick einen anderen Klang als „808-Sub“: Wähle sie an und nimm im Feld „Klangvariante“ (Inspector, Reiter „Klang“) eine andere Variante. Drehe den Außenring der Snare („Decay“) auf mindestens 60 %.",
+        "en": "Give the kick a different sound than “808-Sub”: select it and pick another variant in the field “Sound variant” (inspector, tab “Sound”). Turn the outer ring of the snare (“Decay”) to at least 60 %."
+      },
+      "goals": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Drehe den Rand der Hat („Schläge“) auf mindestens 50 %, damit sie flimmert.",
+        "en": "Turn the rim of the hat (“Hits”) to at least 50 % so that it shimmers."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle den Master in der Mitte an und schiebe im Inspector den „Swing“ auf mindestens 30 %.",
+        "en": "Select the master in the middle and slide the “Swing” in the inspector to at least 30 %."
+      },
+      "highlight": "master",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt und hör dir dein Schlagzeug an.",
+        "en": "Start the beat and listen to your drums."
+      },
+      "highlight": "play",
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": "empty",
+  "goals": [
+    {
+      "text": {
+        "de": "Kick, Snare und Hat liegen auf dem Tisch",
+        "en": "Kick, Snare and Hat are on the table"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "puck",
+            "type": "kick",
+            "min": 1
+          },
+          {
+            "goal": "puck",
+            "type": "snare",
+            "min": 1
+          },
+          {
+            "goal": "puck",
+            "type": "hat",
+            "min": 1
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick spielt eine andere Klangvariante als „808-Sub“",
+        "en": "The Kick plays a different sound variant than “808-Sub”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "kick",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring der Snare („Decay“) steht auf mindestens 60 %",
+        "en": "The outer ring of the Snare (“Decay”) is at 60 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "snare",
+        "which": "b",
+        "min": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand der Hat („Schläge“) steht auf mindestens 50 %",
+        "en": "The rim of the Hat (“Hits”) is at 50 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "hat",
+        "which": "a",
+        "min": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "Der Swing des Masters steht auf mindestens 30 %",
+        "en": "The master’s swing is at 30 % or more"
+      },
+      "check": {
+        "goal": "swing",
+        "puck": "master",
+        "min": 0.3
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Du hörst etwas",
+        "en": "You hear something"
+      },
+      "check": {
+        "goal": "heard"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Wie heißt der Außenring der Hat?",
+        "en": "What is the outer ring of the hat called?"
+      },
+      "options": [
+        {
+          "de": "Decay",
+          "en": "Decay"
+        },
+        {
+          "de": "Offen",
+          "en": "Open"
+        },
+        {
+          "de": "Tiefe",
+          "en": "Depth"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Was stellt der Rand des Masters in der Tischmitte ein?",
+        "en": "What does the rim of the master in the middle of the table set?"
+      },
+      "options": [
+        {
+          "de": "Die Lautstärke aller Pucks",
+          "en": "The loudness of all pucks"
+        },
+        {
+          "de": "Den Swing",
+          "en": "The swing"
+        },
+        {
+          "de": "Das Tempo",
+          "en": "The tempo"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "q": {
+        "de": "Wo wählst du die Klangvariante einer Kick?",
+        "en": "Where do you choose the sound variant of a kick?"
+      },
+      "options": [
+        {
+          "de": "Im Inspector im Auswahlfeld „Klangvariante“",
+          "en": "In the inspector in the “Sound variant” field"
+        },
+        {
+          "de": "Mit dem Rand „Schläge“",
+          "en": "With the “Hits” rim"
+        },
+        {
+          "de": "Mit dem Pegel",
+          "en": "With the level"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "badge": {
+    "de": "Schlagzeug-Meister",
+    "en": "Drum master"
+  }
+}

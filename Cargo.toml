@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["crates/pt-core", "crates/pt-audio", "crates/pt-vst", "crates/pt-net", "crates/pt-app", "crates/pt-android"]
+
+[workspace.package]
+version = "0.1.1"
+edition = "2021"
+license = "GPL-3.0-or-later"
+authors = ["Patchtable.net"]
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+thiserror = "1"
+log = "0.4"
+flate2 = "1"
+base64 = "0.22"
+crc32fast = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+
+# Sound generation: one codegen unit per crate (better inlining decisions in the DSP core), noticeable on Android
+[profile.release.package.pt-audio]
+codegen-units = 1
+[profile.release.package.pt-core]
+codegen-units = 1

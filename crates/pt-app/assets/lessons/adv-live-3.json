@@ -1,0 +1,22 @@
+{
+  "id": "adv-live-3",
+  "level": "advanced",
+  "chapter": "advanced-live",
+  "kind": "lesson",
+  "title": {"de": "Bewegungen und MIDI", "en": "Motions and MIDI"},
+  "minutes": 10,
+  "intro": {"de": "Bewegungen schneiden dein Reglerdrehen mit und spielen es als Schleife ab. Danach wirfst du einen Blick auf MIDI: Auch ohne Gerät kannst du die Computer-Tastatur als Klavier benutzen.", "en": "Motions record your knob turning and play it back as a loop. Then you take a look at MIDI: even without a device you can use the computer keyboard as a piano."},
+  "steps": [
+    {"text": {"de": "Starte den Takt: Eine Bewegung lässt sich nur bei laufender Wiedergabe aufnehmen.", "en": "Start the beat: a motion can only be recorded while playback runs."}, "highlight": "play", "goals": [0]},
+    {"text": {"de": "Öffne den Reiter „Bewegung“, wähle die Länge 2 Takte und klicke „● Bewegung aufnehmen“ (oder Taste A). Die Aufnahme beginnt am nächsten Taktanfang.", "en": "Open the “Motion” tab, pick a length of 2 bars and click “● Record motion” (or key A). Recording starts at the next bar start."}, "highlight": "tab_auto"},
+    {"text": {"de": "Drehe, solange die Aufnahme läuft, am FILTER (Rand: Cutoff). Nach 2 Takten läuft deine Bewegung als Schleife weiter.", "en": "While recording, turn the FILTER (rim: cutoff). After 2 bars your motion keeps looping."}, "hint": {"de": "Jeder Regler, den du anfasst, bekommt eine eigene Spur. Spuren lassen sich einzeln aus- und anschalten oder löschen.", "en": "Every control you touch gets its own lane. Lanes can be switched on and off or deleted individually."}, "highlight": "filter", "goals": [1]},
+    {"text": {"de": "Öffne den Reiter „MIDI“. Hier verbindest du ein Keyboard oder einen Controller (Chrome, Edge, Firefox). Ohne Gerät schaltest du „Tastatur als Klavier“ ein: Die Tasten A bis Ö spielen dann den ausgewählten Melodie-Puck, Z und X ändern die Oktave. Mit „Regler zuweisen“ verbindest du später einen Regler am Tisch mit einem Knopf am Controller.", "en": "Open the “MIDI” tab. Here you connect a keyboard or controller (Chrome, Edge, Firefox). Without a device switch on “Keyboard as piano”: the keys A to Ö then play the selected melodic puck, Z and X change the octave. Later “Assign control” links a control on the table to a knob on your controller."}, "hint": {"de": "Solange „Tastatur als Klavier“ an ist, lösen die Buchstabentasten keine Kürzel aus. Schalte es danach wieder aus.", "en": "While “Keyboard as piano” is on, the letter keys trigger no shortcuts. Switch it off afterwards."}, "highlight": "tab_midi", "goals": [2]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -120, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 200, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "filter", "x": 330, "y": 250, "a": 0.6, "b": 0.25, "c": 0.17, "level": 0.8, "mute": false, "bypass": false, "steps": null}, {"type": "arp", "x": 160, "y": -180, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}},
+    {"text": {"de": "Mindestens eine Bewegung ist aufgenommen", "en": "At least one motion is recorded"}, "check": {"goal": "motion", "min": 1}},
+    {"text": {"de": "Du hast den Reiter „MIDI“ geöffnet", "en": "You opened the “MIDI” tab"}, "check": {"goal": "event", "name": "tab_midi"}}
+  ],
+  "badge": {"de": "Bewegungs-Fänger", "en": "Motion catcher"}
+}

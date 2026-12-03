@@ -1,0 +1,249 @@
+{
+  "id": "xe-reso-ring",
+  "level": "expert",
+  "chapter": "ex-fxdeep",
+  "kind": "lesson",
+  "title": {
+    "de": "Reso und Ring: alle Einstellungen",
+    "en": "Reso and Ring: every setting"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Du kennst RESO und RING schon vom Grundprinzip. Jetzt gehst du durch jede Einstellung: bei RESO Grundton, Abklingen, Mix und das Auswahlfeld „Teiltöne“, bei RING Frequenz, Mix, Träger und das Auswahlfeld „Modulation“. Auf dem Tisch liegen schon eine Hat mit RESO und ein Arp mit RING.",
+    "en": "You already know the basic idea of RESO and RING. Now you go through every setting: for RESO pitch, decay, mix and the “Partials” choice, for RING frequency, mix, carrier and the “Modulation” choice. A Hat with a RESO and an Arp with a RING are already on the table."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Play“. Links läuft die Hat durch den RESO, rechts der Arp durch den RING.",
+        "en": "Start the beat with “Play”. On the left the Hat runs through the RESO, on the right the Arp runs through the RING."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "RESO, Rand = Grundton: Er wählt die Stufe der Tonleiter, auf die der Resonator gestimmt ist. Drehe ihn auf mindestens 70 %, die Hat klingt höher gestimmt.",
+        "en": "RESO, rim = Pitch: it picks the scale step the resonator is tuned to. Turn it to at least 70 %; the Hat sounds tuned higher."
+      },
+      "hint": {
+        "de": "Der RESO folgt Tonart und Skala des Tisches, deshalb klingt jede Stellung musikalisch passend.",
+        "en": "The RESO follows the key and scale of the table, so every position fits musically."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Außenring = Abklingen, dritter Regler im Inspector = Mix. Abklingen bestimmt, wie lange der Ton nachschwingt, Mix, wie viel Resonator du neben dem trockenen Signal hörst. Stelle Abklingen auf mindestens 70 % und Mix auf mindestens 80 %.",
+        "en": "Outer ring = Decay, third control in the inspector = Mix. Decay sets how long the tone rings on, Mix how much resonator you hear next to the dry signal. Set Decay to at least 70 % and Mix to at least 80 %."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Öffne im Inspector das Auswahlfeld „Teiltöne“. Es gibt sieben Stufen: Harmonisch, Ungerade, Glocke, Quinten, Dur, Moll und Trommelfell. Wähle „Glocke“ und höre, wie sich der Klang ändert.",
+        "en": "In the inspector open the “Partials” choice. It has seven options: Harmonic, Odd, Bell, Fifths, Major, Minor and Drum head. Pick “Bell” and listen to how the sound changes."
+      },
+      "hint": {
+        "de": "Das Auswahlfeld sitzt im Reiter Klang; falls du es dort nicht findest, schau im Reiter Mehr.",
+        "en": "The choice is in the Sound tab; if you do not find it there, look in the More tab."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Jetzt zum RING. Rand = Frequenz des Trägers, Außenring = Mix. Drehe die Frequenz auf mindestens 70 % und den Mix auf höchstens 40 %: Der Arp bleibt erkennbar, die metallischen Seitenbänder kommen nur dazu.",
+        "en": "Now the RING. Rim = frequency of the carrier, outer ring = Mix. Turn the frequency to at least 70 % and the mix to 40 % at most: the Arp stays recognisable, the metallic sidebands are only added."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Dritter Regler = Träger: Sinus, Dreieck, Rechteck, Säge (von links nach rechts). Stelle ihn ganz nach rechts auf Säge, ab 75 %. Danach öffnest du im Inspector das Auswahlfeld „Modulation“ mit Ring, Amplitude (AM) und Diode und wählst „Diode“.",
+        "en": "Third control = Carrier: sine, triangle, square, sawtooth (left to right). Set it all the way right to sawtooth, 75 % or more. Then open the “Modulation” choice in the inspector with Ring, Amplitude (AM) and Diode and pick “Diode”."
+      },
+      "hint": {
+        "de": "Ring ist die klassische Ringmodulation. Bei Amplitude (AM) bleibt das Originalsignal stärker erhalten, Diode ahmt einen Diodenring nach. Vergleiche die drei.",
+        "en": "Ring is classic ring modulation. With Amplitude (AM) the original signal stays stronger, Diode imitates a diode ring. Compare all three."
+      },
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.38,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "hat",
+        "x": -340,
+        "y": -170,
+        "a": 0.14,
+        "b": 0.15,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1010101010101010"
+      },
+      {
+        "type": "reso",
+        "x": -340,
+        "y": 30,
+        "a": 0.3,
+        "b": 0.5,
+        "c": 0.6,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "arp",
+        "x": 340,
+        "y": -170,
+        "a": 0.45,
+        "b": 0.5,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false
+      },
+      {
+        "type": "ring",
+        "x": 340,
+        "y": 30,
+        "a": 0.4,
+        "b": 0.7,
+        "c": 0.0,
+        "level": 0.8,
+        "mute": false
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "RESO: Grundton mindestens 70 %",
+        "en": "RESO: pitch at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "reso",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "RESO: Abklingen mindestens 70 % und Mix mindestens 80 %",
+        "en": "RESO: decay at least 70 % and mix at least 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "reso",
+            "which": "b",
+            "min": 0.7
+          },
+          {
+            "goal": "param",
+            "puck": "reso",
+            "which": "c",
+            "min": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "RESO: Teiltöne „Glocke“",
+        "en": "RESO: partials “Bell”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "reso",
+        "key": "mode",
+        "value": 2,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "RING: Frequenz mindestens 70 %, Mix höchstens 40 %",
+        "en": "RING: frequency at least 70 %, mix 40 % at most"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "ring",
+            "which": "a",
+            "min": 0.7
+          },
+          {
+            "goal": "param",
+            "puck": "ring",
+            "which": "b",
+            "max": 0.4
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "RING: Träger Säge (ab 75 %)",
+        "en": "RING: carrier sawtooth (75 % or more)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "ring",
+        "which": "c",
+        "min": 0.75
+      }
+    },
+    {
+      "text": {
+        "de": "RING: Modulation „Diode“",
+        "en": "RING: modulation “Diode”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "ring",
+        "key": "mode",
+        "value": 2,
+        "default": 0
+      }
+    }
+  ],
+  "badge": {
+    "de": "Metall nach Maß",
+    "en": "Metal made to measure"
+  }
+}

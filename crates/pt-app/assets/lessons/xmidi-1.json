@@ -1,0 +1,177 @@
+{
+ "id": "xmidi-1",
+ "level": "expert",
+ "chapter": "ex-midi",
+ "kind": "lesson",
+ "title": {
+  "de": "Kanäle, Tasten-Aktionen und MIDI-Export",
+  "en": "Channels, key actions and MIDI export"
+ },
+ "minutes": 8,
+ "intro": {
+  "de": "Diese Lektion ist optional: MIDI-Geräte hat nicht jeder. Alle Ziele lassen sich auch ohne Controller mit dem Computer-Klavier erreichen. Für Experten: Pucks auf MIDI-Kanäle legen, Aktionen auf Tasten legen, Noten an Geräte ausgeben und den Tisch als MIDI-Datei exportieren.",
+  "en": "This lesson is optional: not everybody has MIDI devices. All goals can also be reached without a controller, using the computer piano. For experts: put pucks on MIDI channels, put actions on keys, output notes to devices and export the table as a MIDI file."
+ },
+ "steps": [
+  {
+   "text": {
+    "de": "Klicke den BASS an und öffne im Inspector den Bereich „Eigenschaften“ (ab Experte). Der „MIDI-Kanal“ steht auf „alle“: Der Puck hört alles. Stelle einen Kanal 1 bis 16 ein, damit er nur diesen Kanal hört.",
+    "en": "Click the BASS and open the “Properties” section in the inspector (Expert). The “MIDI channel” is on “all”: the puck listens to everything. Set a channel from 1 to 16 so it only hears this channel."
+   },
+   "hint": {
+    "de": "Kanal 10 spielt wie General-MIDI-Schlagzeug auf den ersten passenden Puck oder den gewählten.",
+    "en": "Channel 10 plays like General MIDI drums on the first matching puck or the selected one."
+   },
+   "highlight": "props",
+   "goals": [
+    0
+   ]
+  },
+  {
+   "text": {
+    "de": "Gib dem ARP einen anderen Kanal. Jetzt kann ein Controller mit mehreren Kanälen beide Pucks getrennt spielen.",
+    "en": "Give the ARP a different channel. Now a controller with several channels can play both pucks separately."
+   },
+   "highlight": "arp",
+   "goals": [
+    1
+   ]
+  },
+  {
+   "text": {
+    "de": "Im Reiter „MIDI“ legst du unter „Tasten-Aktionen“ Noten oder CCs auf Aktionen: Start/Pause, Zum Anfang, Szene n, Nächste oder Vorige Szene, Stumm, Solo, Master oder Slave n stumm, Rückgängig, Wiederholen, Aufnahme, Tempo tippen, Tonart oder Begrenzer. Auch hier hilft „Lernen“.",
+    "en": "In the “MIDI” tab you put notes or CCs on actions under “Key actions”: start/pause, to start, scene n, next or previous scene, mute, solo, master or slave n mute, undo, redo, record, tap tempo, key or limiter. “Learn” helps here too."
+   },
+   "goals": [
+    2
+   ]
+  },
+  {
+   "text": {
+    "de": "Unter Einstellungen → MIDI schickt „Noten ausgeben“ die Muster der Pucks im Takt der Engine an einen MIDI-Ausgang (mit Swing, Groove, Wahrscheinlichkeit, Ratchets, GATE und Stumm), „MIDI-Takt senden“ die Uhr dazu.",
+    "en": "Under Settings → MIDI, “Output notes” sends the patterns of the pucks in the engine’s time to a MIDI output (with swing, groove, probability, ratchets, GATE and mute), “Send MIDI clock” adds the clock."
+   },
+   "goals": []
+  },
+  {
+   "text": {
+    "de": "Als Datei geht es über Datei → Exportieren → MIDI (Takte 1 bis 64, Schlagzeug auf Kanal 10). Öffne das Export-Fenster für MIDI und starte danach den Takt.",
+    "en": "As a file it goes through File → Export → MIDI (bars 1 to 64, drums on channel 10). Open the export window for MIDI and then start the beat."
+   },
+   "highlight": "play",
+   "goals": [
+    3,
+    4
+   ]
+  }
+ ],
+ "start": {
+  "v": 4,
+  "key": 9,
+  "scale": "minor",
+  "prog": "off",
+  "master": {
+   "a": 0.4,
+   "b": 0.8,
+   "c": 0
+  },
+  "pucks": [
+   {
+    "type": "kick",
+    "x": -380,
+    "y": 200,
+    "steps": "1000100010001000"
+   },
+   {
+    "type": "bass",
+    "x": -380,
+    "y": -200,
+    "steps": "1010101110101010",
+    "notes": [
+     0,
+     null,
+     0,
+     null,
+     3,
+     null,
+     0,
+     5,
+     3,
+     null,
+     0,
+     null,
+     7,
+     null,
+     5,
+     null
+    ]
+   },
+   {
+    "type": "arp",
+    "x": 380,
+    "y": -200
+   }
+  ]
+ },
+ "goals": [
+  {
+   "text": {
+    "de": "Der BASS hat einen MIDI-Kanal",
+    "en": "The BASS has a MIDI channel"
+   },
+   "check": {
+    "goal": "ex",
+    "puck": "bass",
+    "key": "ch",
+    "min": 1,
+    "max": 16
+   }
+  },
+  {
+   "text": {
+    "de": "Der ARP hat einen MIDI-Kanal",
+    "en": "The ARP has a MIDI channel"
+   },
+   "check": {
+    "goal": "ex",
+    "puck": "arp",
+    "key": "ch",
+    "min": 1,
+    "max": 16
+   }
+  },
+  {
+   "text": {
+    "de": "Der Reiter MIDI ist offen",
+    "en": "The MIDI tab is open"
+   },
+   "check": {
+    "goal": "event",
+    "name": "tab_midi"
+   }
+  },
+  {
+   "text": {
+    "de": "Das MIDI-Export-Fenster war offen",
+    "en": "The MIDI export window was open"
+   },
+   "check": {
+    "goal": "event",
+    "name": "export_midi"
+   }
+  },
+  {
+   "text": {
+    "de": "Der Takt läuft",
+    "en": "The beat is running"
+   },
+   "check": {
+    "goal": "playing"
+   }
+  }
+ ],
+ "badge": {
+  "de": "Kanalwechsler",
+  "en": "Channel switcher"
+ }
+}

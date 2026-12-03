@@ -1,0 +1,93 @@
+# Patchtable – only what is needed to compile it yourself, to package it and to understand it belongs in the repository.
+# Everything generated, local or secret stays out. Check before pushing: `git status` and `git ls-files`.
+
+# ── Build output (created while building) ──────────────────────────────────────────────────────────────────────────
+target/
+/target-*/
+dist/
+out/
+/release/
+*.log
+build.log
+*.tmp
+*.pdb
+perf.data*
+flamegraph.svg
+*.rs.bk
+
+# Built programs and packages (they live in the GitHub release, not in the source)
+*.exe
+*.msi
+*.dll
+*.dmg
+*.deb
+*.rpm
+*.AppImage
+*.flatpak
+*.pkg.tar.*
+*.tar.gz
+*.zip
+*.apk
+*.aab
+*.so
+*.dylib
+SHA256SUMS
+releases.json
+
+# ── Android (Gradle creates all of this itself) ────────────────────────────────────────────────────────────────────
+android/.gradle/
+android/.idea/
+android/.kotlin/
+android/build/
+android/captures/
+android/app/build/
+android/app/.cxx/
+android/app/src/main/jniLibs/
+android/local.properties
+android/keystore.properties
+*.iml
+
+# ── Python ─────────────────────────────────────────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+
+# ── Editors, operating systems, tools ──────────────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+.claude/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Secrets: never check in signing material or credentials ────────────────────────────────────────────────────────
+*.jks
+*.keystore
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+.env.*
+serverdaten*
+*.secret
+
+# ── Work in progress that is not needed for building (stays on your computer only) ────────────────────────────────
+# Accidentally created Android folder in the project root (build output, several hundred MB)
+/app/
+# Generated demo tables, sound examples (FLAC) and key figures from pt-audio/examples
+/demos/
+# Internal notes, audit reports and planning documents
+/STATUS.md
+/QA-BERICHT.md
+/RUST-PLAN.md
+/CLAUDE.md
+/docs/VORSCHLAEGE.md
+/docs/MIGRATION-HTML.md
+/docs/KLANGVARIANTEN.md
+/docs/screenshots/
+/docs/github-patches/
+/crates/pt-app/PARITAET.md
+/tools/qa_report.py
+/tools/qa_run.sh

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- GameActivity 4.x is based on AppCompatActivity and needs an AppCompat theme. -->
+    <style name="Theme.Patchtable" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/pt_background</item>
+        <item name="android:navigationBarColor">@color/pt_background</item>
+        <item name="android:statusBarColor">@color/pt_background</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+    <color name="pt_background">#FF0B0D14</color>
+</resources>

@@ -1,0 +1,210 @@
+{
+  "id": "asm-granular",
+  "level": "advanced",
+  "chapter": "adv-samples",
+  "kind": "lesson",
+  "title": {
+    "de": "Granular: eine Wolke aus Körnern",
+    "en": "Granular: a cloud of grains"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Der GRANULAR-Puck zerlegt ein Sample in winzige Körner und streut sie als Klangwolke aus. Er hat keinen Step-Ring, sondern spielt dauernd. Du lernst Position, Korngröße und Dichte, dazu Tonhöhe, Streuung, Kornfenster, Wandern und Richtung. Auf dem Tisch liegen eine Kick und ein Granular.",
+    "en": "The GRANULAR puck splits a sample into tiny grains and scatters them as a sound cloud. It has no step ring and plays continuously. You learn position, grain size and density, plus pitch, spread, grain window, scan and direction. A kick and a Granular are on the table."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit der Leertaste. Der Rand des GRANULAR-Pucks heißt Position: Er bestimmt, aus welcher Stelle des Samples die Körner kommen. Drehe die Position über 70 %.",
+        "en": "Start the beat with the space bar. The rim of the GRANULAR puck is called position: it decides from which spot of the sample the grains come. Turn the position above 70 %."
+      },
+      "hint": {
+        "de": "Im Inspector, Bereich „Sample“, kannst du ein eingebautes Sample anklicken, zum Beispiel „chime“. Eigene Dateien lassen sich auf den Puck ziehen.",
+        "en": "In the inspector, section “Sample”, you can click a built-in sample, for example “chime”. You can drop your own files onto the puck."
+      },
+      "highlight": "granular",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt Korngröße (15 bis 400 ms). Kurze Körner ergeben eine feine, körnige Textur, lange Körner lassen das Sample deutlicher durchscheinen. Stelle die Korngröße unter 20 %.",
+        "en": "The outer ring is called grain size (15 to 400 ms). Short grains make a fine, grainy texture, long grains let the sample shine through more clearly. Set the grain size below 20 %."
+      },
+      "hint": {
+        "de": "Drehe die Position beim Hören ein wenig: So findest du schöne Stellen im Sample.",
+        "en": "Turn the position a little while listening: that is how you find nice spots in the sample."
+      },
+      "highlight": "granular",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler im Inspector heißt Dichte: Er bestimmt, wie viele Körner pro Sekunde starten (2 bis 60). Wenige Körner sind einzelne Tupfer, viele verschmelzen zu einer Fläche. Stelle die Dichte über 80 %.",
+        "en": "The third control in the inspector is called density: it sets how many grains start per second (2 to 60). A few grains are single dabs, many melt into a surface. Set the density above 80 %."
+      },
+      "highlight": "granular",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Bereich „Granular“ des Inspectors stehen Tonhöhe (±24 Halbtöne) und Streuung (zufälliges Schwanken von Position, Tonhöhe und Stereobild). Probiere beide aus. Wähle dann ein anderes Kornfenster als das voreingestellte: Es ist die Hüllform jedes Korns.",
+        "en": "The “Granular” section of the inspector holds pitch (±24 semitones) and spread (random variation of position, pitch and stereo placement). Try both. Then pick a grain window other than the preset one: it is the envelope shape of each grain."
+      },
+      "hint": {
+        "de": "Zu den Kornfenstern gehören laut Doku unter anderem Blackman, Gauß schmal, Asymmetrisch und Rechteck.",
+        "en": "According to the docs the grain windows include Blackman, Narrow Gauss, Asymmetric and Rectangle."
+      },
+      "highlight": "granular",
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Zwei Feinwerte noch: Wandern lässt die Leseposition mit einer Geschwindigkeit durch das Sample laufen (0 = steht still). Stelle über 0,2 ein. Bei Richtung wählst du eine andere Abspielrichtung der Körner als die erste.",
+        "en": "Two more fine values: scan makes the read position move through the sample at a speed (0 = stands still). Set it above 0.2. With direction you pick a different playback direction of the grains than the first one."
+      },
+      "hint": {
+        "de": "Wandern kann auch negativ sein (bis −2): Dann läuft die Position rückwärts.",
+        "en": "Scan can also be negative (down to −2): then the position runs backwards."
+      },
+      "highlight": "granular",
+      "goals": [
+        5,
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "granular",
+        "x": 200,
+        "y": -150,
+        "a": 0.3,
+        "b": 0.45,
+        "c": 0.55,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Position liegt über 70 %",
+        "en": "The position is above 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "granular",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Die Körner sind kurz (Korngröße unter 20 %)",
+        "en": "The grains are short (grain size below 20 %)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "granular",
+        "which": "b",
+        "max": 0.2
+      }
+    },
+    {
+      "text": {
+        "de": "Die Dichte liegt über 80 %",
+        "en": "The density is above 80 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "granular",
+        "which": "c",
+        "min": 0.8
+      }
+    },
+    {
+      "text": {
+        "de": "Ein anderes Kornfenster ist gewählt",
+        "en": "A different grain window is chosen"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "granular",
+        "key": "gr_win",
+        "min": 1,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Wandern steht über 0,2",
+        "en": "Scan is above 0.2"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "granular",
+        "key": "gr_scan",
+        "min": 0.2,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Eine andere Richtung ist gewählt",
+        "en": "A different direction is chosen"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "granular",
+        "key": "gr_dir",
+        "min": 1,
+        "default": 0
+      }
+    }
+  ],
+  "badge": {
+    "de": "Klangwolke",
+    "en": "Sound cloud"
+  }
+}

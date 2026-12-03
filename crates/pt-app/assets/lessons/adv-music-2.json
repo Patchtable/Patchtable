@@ -1,0 +1,27 @@
+{
+  "id": "adv-music-2",
+  "level": "advanced",
+  "chapter": "advanced-music",
+  "kind": "lesson",
+  "title": {"de": "Noten malen", "en": "Painting notes"},
+  "minutes": 12,
+  "intro": {"de": "Der Noten-Editor gibt jedem Schritt eine eigene Tonhöhe. Dazu kommen Halten, Slide und Akzent: So bekommt eine Basslinie Charakter. Hier schreibst du an einem Bass, der noch auf jedem Ton auf dem Grundton spielt.", "en": "The note editor gives every step its own pitch. Hold, slide and accent come on top: that gives a bass line character. Here you work on a bass that still plays the root on every note."},
+  "steps": [
+    {"text": {"de": "Klicke den BASS an und klappe im Inspector „Tonhöhe pro Schritt“ auf. Du siehst eine Notenrolle: Spalten sind Schritte, Zeilen sind Skalenstufen. Die helle Zeile ist der Grundton.", "en": "Click the BASS and unfold “Pitch per step” in the inspector. You see a piano roll: columns are steps, rows are scale degrees. The bright row is the root."}, "hint": {"de": "Beim Klicken hörst du den Ton. Gleicher Ton nochmal schaltet den Schritt aus.", "en": "You hear the note as you click. The same note again turns the step off."}, "highlight": "notes"},
+    {"text": {"de": "Klicke in Spalte 3 eine Zeile mindestens drei Zeilen über dem Grundton an: Der Bass springt dort nach oben.", "en": "In column 3 click a row at least three rows above the root: the bass jumps up there."}, "goals": [0]},
+    {"text": {"de": "Spalte 7 soll unter den Grundton: Klicke dort eine Zeile unter der hellen Grundton-Zeile an (oder noch tiefer). Schalte den Schritt dabei ein.", "en": "Column 7 should go below the root: click a row below the bright root row (or lower). Turn the step on while you are at it."}, "hint": {"de": "Ein Klick in die Spalte setzt den Ton und schaltet den Schritt ein.", "en": "A click in the column sets the note and turns the step on."}, "goals": [1]},
+    {"text": {"de": "Unter der Notenrolle liegen die Zeilen „Halten“, „Slide“ und „Akzent“. Setze einen Akzent auf Schritt 1: Er klingt lauter und schärfer.", "en": "Below the piano roll are the rows “Hold”, “Slide” and “Accent”. Set an accent on step 1: it sounds louder and sharper."}, "hint": {"de": "Die Zeilen gehören zu den Schritten: Klick in die Zeile unter der Spalte.", "en": "The rows belong to the steps: click in the row under the column."}, "goals": [2]},
+    {"text": {"de": "Setze einen Slide auf Schritt 5: Der Ton gleitet vom vorigen in die neue Tonhöhe, ohne neuen Anschlag. Das ist der Acid-Klang.", "en": "Set a slide on step 5: the note glides from the previous pitch to the new one without a new attack. That is the acid sound."}, "hint": {"de": "Damit du den Slide hörst, sollte Schritt 5 einen anderen Ton haben als Schritt 3.", "en": "To hear the slide, step 5 should have a different pitch from step 3."}, "goals": [3]},
+    {"text": {"de": "Verlängere den Ton auf Schritt 9: Ein Klick in der Zeile „Halten“ wechselt die Haltedauer (1, 2, 3, 4, 6, 8 Schritte). Stelle mindestens 3 Schritte ein. Starte dann den Takt.", "en": "Lengthen the note on step 9: a click in the “Hold” row cycles the hold length (1, 2, 3, 4, 6, 8 steps). Set at least 3 steps. Then start the beat."}, "highlight": "play", "goals": [4, 5]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 200, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": "1010101010101010", "notes": [0, null, 0, null, 0, null, 0, null, 0, null, 0, null, 0, null, 0, null]}]},
+  "goals": [
+    {"text": {"de": "Schritt 3 liegt mindestens drei Stufen über dem Grundton", "en": "Step 3 is at least three degrees above the root"}, "check": {"goal": "note", "puck": "bass", "index": 3, "min": 3}},
+    {"text": {"de": "Schritt 7 liegt unter dem Grundton", "en": "Step 7 is below the root"}, "check": {"goal": "note", "puck": "bass", "index": 7, "max": -1}},
+    {"text": {"de": "Schritt 1 hat einen Akzent", "en": "Step 1 has an accent"}, "check": {"goal": "stepattr", "puck": "bass", "attr": "acc", "index": 1, "on": true}},
+    {"text": {"de": "Schritt 5 hat einen Slide", "en": "Step 5 has a slide"}, "check": {"goal": "stepattr", "puck": "bass", "attr": "slide", "index": 5, "on": true}},
+    {"text": {"de": "Schritt 9 wird mindestens 3 Schritte gehalten", "en": "Step 9 is held for at least 3 steps"}, "check": {"goal": "stepattr", "puck": "bass", "attr": "hold", "index": 9, "min": 3}},
+    {"text": {"de": "Der Takt läuft", "en": "The beat is running"}, "check": {"goal": "playing"}}
+  ],
+  "badge": {"de": "Notenmaler", "en": "Note painter"}
+}

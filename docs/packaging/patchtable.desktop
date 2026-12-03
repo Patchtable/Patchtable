@@ -1,0 +1,24 @@
+[Desktop Entry]
+# Patchtable: Menueintrag und Zuordnung fuer *.ptbl (und alte *.ptable)
+# Installation (Benutzer):
+#   install -Dm644 patchtable.desktop ~/.local/share/applications/patchtable.desktop
+#   update-desktop-database ~/.local/share/applications
+#   xdg-mime default patchtable.desktop application/x-patchtable
+# Exec: liegt "patchtable" nicht im PATH, hier den vollen Pfad eintragen.
+# Hinweis (Stand 22.11.2026): Die App wertet das uebergebene Argument (%U) beim Start noch nicht aus (siehe BUILD.md).
+Type=Application
+Version=1.0
+Name=Patchtable
+GenericName=Virtual music table
+GenericName[de]=Virtueller Musiktisch
+Comment=Place pucks on a table and make music
+Comment[de]=Pucks auf den Tisch legen und Musik machen
+Exec=patchtable %U
+TryExec=patchtable
+Icon=patchtable
+Terminal=false
+Categories=AudioVideo;Audio;Midi;Music;
+MimeType=application/x-patchtable;
+Keywords=music;synth;sequencer;reactable;midi;vst;
+# Fensterklasse (egui/eframe nimmt den Programmnamen "Patchtable"); bei Abweichung mit "xprop WM_CLASS" pruefen.
+StartupWMClass=Patchtable

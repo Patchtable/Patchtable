@@ -1,0 +1,304 @@
+{
+  "id": "afx-time",
+  "level": "advanced",
+  "chapter": "adv-fx",
+  "kind": "lesson",
+  "title": {
+    "de": "Zeit-Effekte: Echo, Stutter und Tremolo",
+    "en": "Time effects: echo, stutter and tremolo"
+  },
+  "minutes": 12,
+  "intro": {
+    "de": "Vier Effekte, die mit der Zeit spielen: Delay und Ping-Pong werfen Echos, Stutter wiederholt kleine Stücke, Tremolo lässt den Pegel schwingen. Du lernst ihre Regler und die neuen Echo-Modi und Schwingungsformen im Inspector kennen.",
+    "en": "Four effects that play with time: delay and ping-pong throw echoes, stutter repeats small pieces, tremolo makes the level swing. You get to know their controls and the new echo modes and wave shapes in the inspector."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Das DELAY links oben wiederholt den Arp: Rand a ist die Zeit, Außenring b das Feedback. Im Inspector, Reiter „Klang“, Abschnitt „Variante“, wählst du den „Echo-Modus“: „Stereo“, „Kreuz“ und „Breit“ sind die klassischen, neu sind „Tape-Echo“, „Dub“, „Ducked“ und „Punktiert“. Wähle „Dub“ und starte den Takt.",
+        "en": "The DELAY at the top left repeats the arp: the rim a is the time, the outer ring b the feedback. In the inspector, tab “Klang” (tone), section “Variante” (variant), you pick the “Echo-Modus” (echo mode): “Stereo”, “Kreuz” (cross) and “Breit” (wide) are the classic ones; new are “Tape echo”, “Dub”, “Ducked” and “Dotted”. Pick “Dub” and start the beat."
+      },
+      "hint": {
+        "de": "Tape-Echo leiert leicht und klingt dunkler. Dub beschneidet die Wiederholungen oben und unten. Ducked senkt das Echo ab, solange der Arp spielt. Punktiert legt links ¾ der Zeit, rechts die volle Zeit.",
+        "en": "Tape echo wobbles slightly and sounds darker. Dub trims the repeats at the top and the bottom. Ducked lowers the echo while the arp plays. Dotted puts ¾ of the time on the left, the full time on the right."
+      },
+      "highlight": "delay",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Reiter „Mehr“ des Delays gibt es zwei Feinregler. „Dämpfung (Höhen der Wiederholungen)“ macht die Wiederholungen dumpfer. „Echo-Anteil“ bestimmt, wie viel Echo zum Original kommt. Stelle die Dämpfung auf mindestens 80 % und den Echo-Anteil auf höchstens 40 %.",
+        "en": "In the tab “Mehr” (more) of the delay there are two fine controls. “Dämpfung” (damping of the highs of the repeats) makes the repeats duller. “Echo-Anteil” (echo amount) sets how much echo joins the original. Set the damping to at least 80 % and the echo amount to 40 % at most."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der PING-PONG unten links lässt den Bass zwischen links und rechts springen. Rand a ist die Zeit (sie rastet auf Notenwerte ein), Außenring b das Feedback, im Inspector ist c der Mix. Stelle das Feedback auf mindestens 70 % und den Mix auf mindestens 80 %.",
+        "en": "The PING-PONG at the bottom left bounces the bass between left and right. The rim a is the time (it snaps to note values), the outer ring b the feedback, and in the inspector c is the mix. Set the feedback to at least 70 % and the mix to at least 80 %."
+      },
+      "hint": {
+        "de": "Die Notenwerte reichen von 1/16 über 1/8, punktiert 1/8, 1/4, punktiert 1/4 bis 1/2.",
+        "en": "The note values run from 1/16 through 1/8, dotted 1/8, 1/4, dotted 1/4 up to 1/2."
+      },
+      "highlight": "pingpong",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der STUTTER unten rechts ist ein Beat-Repeat: Er wiederholt kurze Stücke der Kick. Rand a heißt „Schnipsel“, Außenring b „Häufigkeit“, im Inspector ist c die „Dauer“. Stelle die Häufigkeit auf mindestens 70 % und die Dauer auf mindestens 70 %.",
+        "en": "The STUTTER at the bottom right is a beat repeat: it repeats short pieces of the kick. The rim a is called “Snippet” (Schnipsel), the outer ring b “Frequency” (Häufigkeit), and in the inspector c is the “Duration” (Dauer). Set the frequency to at least 70 % and the duration to at least 70 %."
+      },
+      "hint": {
+        "de": "Probiere auch den Rand: Er bestimmt, wie groß das wiederholte Stück ist.",
+        "en": "Also try the rim: it sets how big the repeated piece is."
+      },
+      "highlight": "stutter",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Das TREMOLO oben rechts lässt den Pad im Pegel zittern. Rand a heißt „Rate“: Wie schnell. Außenring b heißt „Tiefe“: Wie stark. Im Inspector ist c der „Auto-Pan“: Der Klang wandert dabei zwischen links und rechts. Stelle die Rate auf mindestens 70 %, die Tiefe auf mindestens 90 % und den Auto-Pan auf mindestens 70 %.",
+        "en": "The TREMOLO at the top right makes the pad shake in level. The rim a is called “Rate”: how fast. The outer ring b is called “Depth”: how strong. In the inspector c is the “Auto-pan”: the sound travels between left and right. Set the rate to at least 70 %, the depth to at least 90 % and the auto-pan to at least 70 %."
+      },
+      "hint": {
+        "de": "Bei Auto-Pan 0 bleibt es ein reines Tremolo in der Mitte.",
+        "en": "At auto-pan 0 it stays a pure tremolo in the centre."
+      },
+      "highlight": "tremolo",
+      "goals": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Abschnitt „Variante“ steht die „Form“ der Schwingung. Vorgabe sind Sinus, Dreieck und Rechteck. Neu sind „Säge ab“, „Säge auf“, „Puls“ und „Zufall“ (ein neuer Zufallswert je Zyklus). Wähle eine der neuen Formen.",
+        "en": "The section “Variante” holds the “Form” (shape) of the swing. The classic shapes are sine, triangle and square. New are “Saw down”, “Saw up”, “Pulse” and “Random” (a new random value per cycle). Pick one of the new shapes."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "arp",
+        "x": -380,
+        "y": -200
+      },
+      {
+        "type": "delay",
+        "x": -190,
+        "y": -200
+      },
+      {
+        "type": "pad",
+        "x": 380,
+        "y": -200
+      },
+      {
+        "type": "tremolo",
+        "x": 190,
+        "y": -200
+      },
+      {
+        "type": "bass",
+        "x": -380,
+        "y": 200,
+        "steps": "1010101110101010",
+        "notes": [
+          0,
+          null,
+          0,
+          null,
+          3,
+          null,
+          0,
+          5,
+          3,
+          null,
+          0,
+          null,
+          7,
+          null,
+          5,
+          null
+        ]
+      },
+      {
+        "type": "pingpong",
+        "x": -190,
+        "y": 200
+      },
+      {
+        "type": "kick",
+        "x": 380,
+        "y": 200,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "stutter",
+        "x": 190,
+        "y": 200
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Delay: Echo-Modus „Dub“",
+        "en": "Delay: echo mode “Dub”"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "delay",
+        "key": "mode",
+        "min": 4,
+        "max": 4,
+        "default": 0
+      }
+    },
+    {
+      "text": {
+        "de": "Delay: Dämpfung ab 80 %, Echo-Anteil bis 40 %",
+        "en": "Delay: damping from 80 %, echo amount up to 40 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "ex",
+            "puck": "delay",
+            "key": "damp",
+            "min": 0.8,
+            "default": 0.45
+          },
+          {
+            "goal": "ex",
+            "puck": "delay",
+            "key": "mix",
+            "max": 0.4,
+            "default": 0.6
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Ping-Pong: Feedback ab 70 %, Mix ab 80 %",
+        "en": "Ping-pong: feedback from 70 %, mix from 80 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "pingpong",
+            "which": "b",
+            "min": 0.7
+          },
+          {
+            "goal": "param",
+            "puck": "pingpong",
+            "which": "c",
+            "min": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Stutter: Häufigkeit ab 70 %, Dauer ab 70 %",
+        "en": "Stutter: frequency from 70 %, duration from 70 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "stutter",
+            "which": "b",
+            "min": 0.7
+          },
+          {
+            "goal": "param",
+            "puck": "stutter",
+            "which": "c",
+            "min": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Tremolo: Rate ab 70 %, Tiefe ab 90 %",
+        "en": "Tremolo: rate from 70 %, depth from 90 %"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "param",
+            "puck": "tremolo",
+            "which": "a",
+            "min": 0.7
+          },
+          {
+            "goal": "param",
+            "puck": "tremolo",
+            "which": "b",
+            "min": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Tremolo: Auto-Pan ab 70 %",
+        "en": "Tremolo: auto-pan from 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "tremolo",
+        "which": "c",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Tremolo: eine der neuen Formen gewählt",
+        "en": "Tremolo: one of the new shapes chosen"
+      },
+      "check": {
+        "goal": "ex",
+        "puck": "tremolo",
+        "key": "shape",
+        "min": 3,
+        "default": 0
+      }
+    }
+  ],
+  "badge": {
+    "de": "Zeitmeister",
+    "en": "Time master"
+  }
+}

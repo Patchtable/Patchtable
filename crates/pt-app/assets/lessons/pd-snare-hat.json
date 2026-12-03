@@ -1,0 +1,197 @@
+{
+  "id": "pd-snare-hat",
+  "level": "beginner",
+  "chapter": "pucks-drums",
+  "kind": "lesson",
+  "title": {
+    "de": "Snare und Hat im Detail",
+    "en": "Snare and hat in detail"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Snare und Hat haben wie die Kick den Rand „Schläge“ und als dritten Regler eine Klangvariante. Nur der Außenring heißt anders: bei der Snare „Decay“, bei der Hat „Offen“. Du probierst jeden Regler einmal aus.",
+    "en": "Like the kick, snare and hat have the rim “Hits” and a sound variant as their third control. Only the outer ring is named differently: “Decay” on the snare, “Open” on the hat. You try every control once."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Die Kick läuft schon. Snare und Hat spielen noch sehr selten.",
+        "en": "Start the beat with “Start”. The kick is already running. Snare and hat still play very rarely."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Snare: Der Rand heißt „Schläge“ (wie viele Schritte spielen), der Außenring „Decay“ (wie lange sie nachklingt). Drehe den Rand auf mindestens 50 % und den Außenring auf mindestens 80 %.",
+        "en": "Snare: the rim is called “Hits” (how many steps play), the outer ring “Decay” (how long it rings on). Turn the rim to at least 50 % and the outer ring to at least 80 %."
+      },
+      "hint": {
+        "de": "Mit viel Decay verschwimmt die Snare zu einem langen Schlag. Zurückgedreht klingt sie kurz und trocken.",
+        "en": "With a lot of decay the snare blurs into a long hit. Turned back it sounds short and dry."
+      },
+      "highlight": "snare",
+      "goals": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Snare-Klang: Wähle die Snare an. Im Inspector (Reiter „Klang“) wählst du im Feld „Klangvariante“ ihren Klang. Probiere „808“ und „Rimshot“ und bleibe bei „Clap“, dem Handklatscher.",
+        "en": "Snare sound: select the snare. In the inspector (tab “Sound”) you pick its sound in the field “Sound variant”. Try “808” and “Rimshot” and stay with “Clap”, the hand clap."
+      },
+      "hint": {
+        "de": "Weitere Varianten: Analog, 909, Akustik, Gated, Lo-Fi, Trap-Snare, Brush, Cross-Stick, Reverse-Snare, Industrial und Piccolo.",
+        "en": "More variants: Analog, 909, Acoustic, Gated, Lo-Fi, Trap Snare, Brush, Cross-Stick, Reverse Snare, Industrial and Piccolo."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Hat: Der Rand heißt ebenfalls „Schläge“, der Außenring „Offen“. Wenig Offen klingt wie eine geschlossene Hi-Hat, viel Offen wie eine geöffnete, die nachzischt. Drehe beide auf mindestens 60 %.",
+        "en": "Hat: the rim is also called “Hits”, the outer ring “Open”. Little open sounds like a closed hi-hat, a lot of open like an opened one that hisses on. Turn both to at least 60 %."
+      },
+      "hint": {
+        "de": "Mit mehr Schlägen wird aus dem Tropfen ein Flimmern. Mit mehr Offen klingt jeder Schlag länger.",
+        "en": "With more hits single drops turn into a shimmer. With more open every hit rings longer."
+      },
+      "highlight": "hat",
+      "goals": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Hat-Klang: Wähle die Hat an und öffne das Feld „Klangvariante“. Probiere „Ride“ und „Trap-Tick“ und bleibe bei „Shaker“.",
+        "en": "Hat sound: select the hat and open the field “Sound variant”. Try “Ride” and “Trap Tick” and stay with “Shaker”."
+      },
+      "hint": {
+        "de": "Die Hat hat 13 Varianten, darunter 808, 909, Rausch-Hat, Lo-Fi, Pedal-Chick, Cabasa und Gate-Hat.",
+        "en": "The hat has 13 variants, including 808, 909, Noise Hat, Lo-Fi, Pedal Chick, Cabasa and Gate Hat."
+      },
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "snare",
+        "x": 230,
+        "y": 130
+      },
+      {
+        "type": "hat",
+        "x": 0,
+        "y": -240
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand der Snare („Schläge“) steht auf mindestens 50 %",
+        "en": "The rim of the Snare (“Hits”) is at 50 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "snare",
+        "which": "a",
+        "min": 0.5
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring der Snare („Decay“) steht auf mindestens 80 %",
+        "en": "The outer ring of the Snare (“Decay”) is at 80 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "snare",
+        "which": "b",
+        "min": 0.8
+      }
+    },
+    {
+      "text": {
+        "de": "Die Snare spielt die Klangvariante „Clap“",
+        "en": "The Snare plays the sound variant “Clap”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "snare",
+        "index": 3
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand der Hat („Schläge“) steht auf mindestens 60 %",
+        "en": "The rim of the Hat (“Hits”) is at 60 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "hat",
+        "which": "a",
+        "min": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring der Hat („Offen“) steht auf mindestens 60 %",
+        "en": "The outer ring of the Hat (“Open”) is at 60 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "hat",
+        "which": "b",
+        "min": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "Die Hat spielt die Klangvariante „Shaker“",
+        "en": "The Hat plays the sound variant “Shaker”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "hat",
+        "index": 4
+      }
+    }
+  ],
+  "badge": {
+    "de": "Snare und Hat",
+    "en": "Snare and hat"
+  }
+}

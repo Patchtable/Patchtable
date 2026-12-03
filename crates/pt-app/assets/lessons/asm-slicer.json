@@ -1,0 +1,172 @@
+{
+  "id": "asm-slicer",
+  "level": "advanced",
+  "chapter": "adv-samples",
+  "kind": "lesson",
+  "title": {
+    "de": "Slicer: ein Sample in Teile schneiden",
+    "en": "Slicer: cut a sample into parts"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Der SLICE-Puck schneidet ein Sample in gleich lange Teile und spielt sie Schritt für Schritt. Du stellst die Zahl der Teile, die Tonhöhe und die Länge ein und legst fest, welcher Teil bei welchem Schritt erklingt. Auf dem Tisch liegen ein Bass und ein Slicer.",
+    "en": "The SLICE puck cuts a sample into equally long parts and plays them step by step. You set the number of parts, the pitch and the length, and decide which part sounds on which step. A bass and a slicer are on the table."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit der Leertaste. Der SLICE-Puck spielt sein Sample (zuerst „kit“) in Teilen. Sein Rand heißt Teile (2 bis 16). Stelle ihn über 85 %: Das sind rund 14 Teile.",
+        "en": "Start the beat with the space bar. The SLICE puck plays its sample (first “kit”) in parts. Its rim is called parts (2 to 16). Set it above 85 %: that makes about 14 parts."
+      },
+      "hint": {
+        "de": "Im Inspector zeigt die Wellenform die Teilungsmarken. Ein Klick auf einen Teil spielt ihn; ein Doppelklick setzt oder entfernt eine Marke.",
+        "en": "In the inspector the waveform shows the slice markers. A click on a part plays it; a double-click adds or removes a marker."
+      },
+      "highlight": "slicer",
+      "goals": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt Tonhöhe: Er verschiebt alle Teile um bis zu ±12 Halbtöne, die Mitte (50 %) lässt sie unverändert. Drehe ihn über 75 %: Die Teile klingen höher.",
+        "en": "The outer ring is called pitch: it shifts all parts by up to ±12 semitones, the middle (50 %) leaves them unchanged. Turn it above 75 %: the parts sound higher."
+      },
+      "hint": {
+        "de": "Unter 50 % klingen die Teile tiefer.",
+        "en": "Below 50 % the parts sound lower."
+      },
+      "highlight": "slicer",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler im Inspector heißt Länge: Er bestimmt, wie viel von jedem Teil erklingt (8 bis 100 %). Stelle ihn unter 30 %, dann spielt nur der Anfang jedes Teils.",
+        "en": "The third control in the inspector is called length: it decides how much of each part sounds (8 to 100 %). Set it below 30 % and only the start of each part plays."
+      },
+      "hint": {
+        "de": "Bei 100 % läuft jedes Teil bis zum Ende, bei kleinen Werten entstehen kurze Schnipsel.",
+        "en": "At 100 % every part runs to its end, small values make short snippets."
+      },
+      "highlight": "slicer",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Welcher Teil bei welchem Schritt spielt, legst du im Bereich „Noten“ fest: Der Wert je Schritt ist die Nummer des Teils. Setze Schritt 5 auf einen der hinteren Teile (ab Teil 5). Ohne Wert laufen die Teile der Reihe nach.",
+        "en": "Which part plays on which step is set in the “Notes” section: the value per step is the number of the part. Set step 5 to one of the later parts (from part 5). Without a value the parts run in order."
+      },
+      "hint": {
+        "de": "Klicke in der Spalte von Schritt 5 eine Zeile weit oben an. Das schaltet den Schritt gleich mit ein. Per MIDI spielt die Taste ab C2 Teil 0, 1, 2 …",
+        "en": "Click a row high up in the column of step 5. That also switches the step on. With MIDI the key from C2 plays part 0, 1, 2 …"
+      },
+      "highlight": "slicer",
+      "goals": [
+        4
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "bass",
+        "x": -230,
+        "y": 130,
+        "a": 0.4,
+        "b": 0.45,
+        "c": 0.125,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      },
+      {
+        "type": "slicer",
+        "x": 200,
+        "y": -150,
+        "a": 0.4286,
+        "b": 0.5,
+        "c": 0.9,
+        "level": 0.8,
+        "mute": false,
+        "steps": null
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "SLICE hat viele Teile (über 85 %)",
+        "en": "SLICE has many parts (above 85 %)"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "slicer",
+        "which": "a",
+        "min": 0.85
+      }
+    },
+    {
+      "text": {
+        "de": "Die Tonhöhe liegt über 75 %",
+        "en": "The pitch is above 75 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "slicer",
+        "which": "b",
+        "min": 0.75
+      }
+    },
+    {
+      "text": {
+        "de": "Die Länge der Teile liegt unter 30 %",
+        "en": "The length of the parts is below 30 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "slicer",
+        "which": "c",
+        "max": 0.3
+      }
+    },
+    {
+      "text": {
+        "de": "Schritt 5 spielt einen hinteren Teil",
+        "en": "Step 5 plays a later part"
+      },
+      "check": {
+        "goal": "note",
+        "puck": "slicer",
+        "index": 5,
+        "min": 3
+      }
+    }
+  ],
+  "badge": {
+    "de": "Beat-Schneider",
+    "en": "Beat slicer"
+  }
+}

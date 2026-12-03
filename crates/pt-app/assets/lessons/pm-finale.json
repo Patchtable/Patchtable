@@ -1,0 +1,246 @@
+{
+  "id": "pm-finale",
+  "level": "beginner",
+  "chapter": "pucks-melody",
+  "kind": "finale",
+  "title": {
+    "de": "Deine Melodie",
+    "en": "Your melody"
+  },
+  "minutes": 10,
+  "intro": {
+    "de": "Zum Abschluss baust du auf dem leeren Tisch eine kleine Melodie-Gruppe aus Bass, Arp und Pad und stellst die Regler aus dem ganzen Kapitel ein. Danach folgen drei Fragen.",
+    "en": "To finish, you build a small melody group of bass, arp and pad on the empty table and set the controls from the whole chapter. Then come three questions."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Lege einen Bass, einen Arp und ein Pad auf den leeren Tisch.",
+        "en": "Place a Bass, an Arp and a Pad on the empty table."
+      },
+      "hint": {
+        "de": "Alle drei findest du im Reiter „Klangquellen“ der Leiste unten.",
+        "en": "You find all three in the “Sound sources” tab of the bar at the bottom."
+      },
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle oben in der Leiste die Tonart „D“ und die Skala „Dorisch“.",
+        "en": "In the top bar choose the key “D” and the scale “Dorian”."
+      },
+      "highlight": "key",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Gib dem Bass im Feld „Klangvariante“ (Inspector, Reiter „Klang“) einen anderen Klang als „Sägezahn + Sub“ und drehe seinen Außenring („Cutoff“) auf höchstens 30 %.",
+        "en": "Give the bass a different sound than “Saw + sub” in the field “Sound variant” (inspector, tab “Tone”) and turn its outer ring (“Cutoff”) to 30 % or less."
+      },
+      "highlight": "bass",
+      "goals": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Drehe den Außenring des Arps („Dichte“) auf mindestens 70 % und den Außenring des Pads („Helligkeit“) auf mindestens 60 %.",
+        "en": "Turn the outer ring of the arp (“Density”) to at least 70 % and the outer ring of the pad (“Brightness”) to at least 60 %."
+      },
+      "goals": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": {
+        "de": "Starte den Takt und hör dir deine Melodie an.",
+        "en": "Start the beat and listen to your melody."
+      },
+      "highlight": "play",
+      "goals": [
+        6
+      ]
+    }
+  ],
+  "start": "empty",
+  "goals": [
+    {
+      "text": {
+        "de": "Bass, Arp und Pad liegen auf dem Tisch",
+        "en": "Bass, Arp and Pad are on the table"
+      },
+      "check": {
+        "goal": "all",
+        "of": [
+          {
+            "goal": "puck",
+            "type": "bass",
+            "min": 1
+          },
+          {
+            "goal": "puck",
+            "type": "arp",
+            "min": 1
+          },
+          {
+            "goal": "puck",
+            "type": "pad",
+            "min": 1
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Tonart D, Skala Dorisch",
+        "en": "Key D, scale Dorian"
+      },
+      "check": {
+        "goal": "key",
+        "root": "D",
+        "scale": "dorian"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Bass spielt eine andere Klangvariante als „Sägezahn + Sub“",
+        "en": "The Bass plays a different sound variant than “Saw + sub”"
+      },
+      "check": {
+        "goal": "any",
+        "of": [
+          {
+            "goal": "variant",
+            "puck": "bass",
+            "min": 2
+          },
+          {
+            "goal": "variant",
+            "puck": "bass",
+            "max": 0
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Basses („Cutoff“) steht auf höchstens 30 %",
+        "en": "The outer ring of the Bass (“Cutoff”) is at 30 % or less"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "bass",
+        "which": "b",
+        "max": 0.3
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Arps („Dichte“) steht auf mindestens 70 %",
+        "en": "The outer ring of the Arp (“Density”) is at 70 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "arp",
+        "which": "b",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring des Pads („Helligkeit“) steht auf mindestens 60 %",
+        "en": "The outer ring of the Pad (“Brightness”) is at 60 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "pad",
+        "which": "b",
+        "min": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "de": "Was bestimmt der Außenring des Basses („Cutoff“)?",
+        "en": "What does the outer ring of the bass (“Cutoff”) set?"
+      },
+      "options": [
+        {
+          "de": "Wie viele Noten er spielt",
+          "en": "How many notes it plays"
+        },
+        {
+          "de": "Wie hell oder dumpf der Bass klingt",
+          "en": "How bright or dull the bass sounds"
+        },
+        {
+          "de": "Die Tonart des Tisches",
+          "en": "The key of the table"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "q": {
+        "de": "Mit welchem Regler wählst du beim Chord die Akkordart?",
+        "en": "Which control selects the chord type on the chord?"
+      },
+      "options": [
+        {
+          "de": "Mit dem Rand („Grundton“)",
+          "en": "With the rim (“Root”)"
+        },
+        {
+          "de": "Mit dem dritten Regler („Rhythmus“)",
+          "en": "With the third control (“Rhythm”)"
+        },
+        {
+          "de": "Mit dem Außenring („Akkord“)",
+          "en": "With the outer ring (“Chord”)"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "q": {
+        "de": "Was bestimmt die „Dichte“ beim Arp?",
+        "en": "What does “Density” set on the arp?"
+      },
+      "options": [
+        {
+          "de": "Wie viele Schritte des Rings der Arp spielt",
+          "en": "How many steps of the ring the arp plays"
+        },
+        {
+          "de": "Wie hoch der Arp spielt",
+          "en": "How high the arp plays"
+        },
+        {
+          "de": "Wie hell der Arp klingt",
+          "en": "How bright the arp sounds"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "badge": {
+    "de": "Melodie-Meister",
+    "en": "Melody master"
+  }
+}

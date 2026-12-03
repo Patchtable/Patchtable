@@ -1,0 +1,40 @@
+# GitHub Actions workflow: builds Patchtable for macOS (Apple silicon and Intel) in the cloud, without a Mac of your own.
+# Usage: copy the file to `.github/workflows/build-macos.yml` in the GitHub repository, upload the project there (git push),
+# press "Actions → Build macOS → Run workflow" on GitHub; afterwards download patchtable-macos under "Artifacts".
+# The program is only ad-hoc signed (runs on your own Mac after right-click → Open); to pass it on you need an
+# Apple Developer certificate and notarisation (see docs/BUILD-ALLE-PLATTFORMEN.md).
+name: Build macOS
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust installieren (beide Mac-Architekturen)
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustup target add x86_64-apple-darwin aarch64-apple-darwin
+          rustc -V
+      - name: Typprüfung des macOS-Zweigs von pt-vst
+        run: cargo check -p pt-vst
+      - name: Bauen (Intel und Apple Silicon)
+        run: |
+          cargo build --release -p pt-app --target x86_64-apple-darwin
+          cargo build --release -p pt-app --target aarch64-apple-darwin
+      - name: Universal-Programm und App-Paket
+        run: |
+          mkdir -p dist/Patchtable.app/Contents/MacOS dist/Patchtable.app/Contents/Resources
+          lipo -create -output dist/Patchtable.app/Contents/MacOS/patchtable \
+            target/x86_64-apple-darwin/release/patchtable target/aarch64-apple-darwin/release/patchtable
+          cp docs/packaging/Info.plist.example dist/Patchtable.app/Contents/Info.plist
+          if [ -f Patchtable.icns ]; then cp Patchtable.icns dist/Patchtable.app/Contents/Resources/; fi
+          codesign --force --deep --sign - dist/Patchtable.app
+          cd dist && ditto -c -k --keepParent Patchtable.app patchtable-macos-universal.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: patchtable-macos
+          path: dist/patchtable-macos-universal.zip

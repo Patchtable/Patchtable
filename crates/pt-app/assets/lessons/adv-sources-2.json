@@ -1,0 +1,191 @@
+{
+ "id": "adv-sources-2",
+ "level": "advanced",
+ "chapter": "advanced-sources",
+ "kind": "lesson",
+ "title": {
+  "de": "Saiten, Glocken und Wolken",
+  "en": "Strings, bells and clouds"
+ },
+ "minutes": 10,
+ "intro": {
+  "de": "Vier weitere Quellen: WAVE blendet zwischen Wellenformen, PLUCK zupft eine Saite, MODAL schlägt Marimba, Glocke oder Glas an und GRANULAR streut winzige Körner eines Samples zu einer Klangwolke.",
+  "en": "Four more sources: WAVE blends between waveforms, PLUCK plucks a string, MODAL strikes a marimba, bell or glass and GRANULAR scatters tiny grains of a sample into a cloud of sound."
+ },
+ "steps": [
+  {
+   "text": {
+    "de": "Lege einen WAVE-Puck auf den Tisch. Der Außenring (Morph) blendet stufenlos zwischen vier Wellenformen. Der dritte Regler im Inspector wählt die Tabelle (Klassik, Orgel, Vokal, Glas, Digital). Stelle die Tabelle ganz nach rechts auf „Digital“.",
+    "en": "Place a WAVE puck on the table. The outer ring (morph) blends smoothly between four waveforms. The third slider in the inspector picks the table (Classic, Organ, Vowel, Glass, Digital). Set the table all the way to the right, “Digital”."
+   },
+   "hint": {
+    "de": "Klicke den Puck an; der dritte Regler steht im Inspector unter den beiden anderen. Beim Ziehen erscheint der Name der Tabelle.",
+    "en": "Click the puck; the third slider sits below the other two in the inspector. The name of the table shows while you drag."
+   },
+   "highlight": "wave",
+   "goals": [
+    0
+   ]
+  },
+  {
+   "text": {
+    "de": "Lege einen PLUCK-Puck dazu: eine gezupfte Saite. Der Außenring bestimmt, wie lange sie nachklingt. Stelle das Abklingen über 75 %.",
+    "en": "Add a PLUCK puck: a plucked string. The outer ring sets how long it rings. Set the decay above 75 %."
+   },
+   "hint": {
+    "de": "Pluck und Modal haben Noten pro Schritt: Du kannst ihre Melodie im Inspector zeichnen (mehr dazu im Kapitel „Musik und Noten“).",
+    "en": "Pluck and Modal have notes per step: you can draw their melody in the inspector (more in the chapter “Music and notes”)."
+   },
+   "highlight": "pluck",
+   "goals": [
+    1
+   ]
+  },
+  {
+   "text": {
+    "de": "Lege einen MODAL-Puck dazu. Sein dritter Regler (Material) wählt unter den ursprünglichen Klangvarianten: Marimba, Vibraphon, Glocke, Glas, Röhre, Steeldrum, Gong und Xylophon. Wähle die Glocke.",
+    "en": "Add a MODAL puck. Its third slider (material) picks among the original sound variants: marimba, vibraphone, bell, glass, tube, steel drum, gong and xylophone. Choose the bell."
+   },
+   "hint": {
+    "de": "Die acht Varianten teilen den Regler in acht gleiche Stücke: Marimba ganz links, die Glocke ist die dritte (etwa 25 bis 37 %). Im Inspector, Reiter „Klang“, wählst du sie auch direkt in der Liste.",
+    "en": "The eight variants split the slider into eight equal parts: marimba at the far left, the bell is the third (about 25 to 37 %). In the inspector, tab “Klang” (tone), you can also pick it directly from the list."
+   },
+   "highlight": "modal",
+   "goals": [
+    2
+   ]
+  },
+  {
+   "text": {
+    "de": "Lege einen GRANULAR-Puck dazu. Er spielt ein eingebautes Sample als Wolke aus winzigen Körnern, durchgehend und ohne Step-Ring. Mache die Körner kurz: Korngröße (Außenring) unter 25 %.",
+    "en": "Add a GRANULAR puck. It plays a built-in sample as a cloud of tiny grains, continuously and without a step ring. Make the grains short: grain size (outer ring) below 25 %."
+   },
+   "hint": {
+    "de": "Der Rand wählt die Stelle im Sample. Eigene Audiodateien lassen sich in der vollen App auf einen Granular-Puck ziehen.",
+    "en": "The rim picks the position in the sample. In the full app you can drag your own audio files onto a Granular puck."
+   },
+   "highlight": "granular",
+   "goals": [
+    3
+   ]
+  },
+  {
+   "text": {
+    "de": "Starte den Takt. Schalte die Quellen mit M abwechselnd stumm und höre, wie verschieden die vier klingen.",
+    "en": "Start the beat. Mute the sources in turn with M and hear how different the four sound."
+   },
+   "highlight": "play",
+   "goals": [
+    4,
+    5
+   ]
+  }
+ ],
+ "start": {
+  "v": 4,
+  "key": 0,
+  "scale": "minPent",
+  "prog": "off",
+  "master": {
+   "a": 0.4,
+   "b": 0.8,
+   "c": 0
+  },
+  "pucks": [
+   {
+    "type": "kick",
+    "x": -220,
+    "y": 140,
+    "a": 0.2,
+    "b": 0.4,
+    "c": 0.5,
+    "level": 0.8,
+    "mute": false,
+    "steps": null
+   },
+   {
+    "type": "hat",
+    "x": -120,
+    "y": -190,
+    "a": 0.14,
+    "b": 0.15,
+    "c": 0.5,
+    "level": 0.8,
+    "mute": false,
+    "steps": null
+   }
+  ]
+ },
+ "goals": [
+  {
+   "text": {
+    "de": "WAVE nutzt die Tabelle „Digital“",
+    "en": "WAVE uses the “Digital” table"
+   },
+   "check": {
+    "goal": "param",
+    "puck": "wave",
+    "which": "c",
+    "min": 0.8
+   }
+  },
+  {
+   "text": {
+    "de": "PLUCK klingt lange nach (über 75 %)",
+    "en": "PLUCK rings long (above 75 %)"
+   },
+   "check": {
+    "goal": "param",
+    "puck": "pluck",
+    "which": "b",
+    "min": 0.75
+   }
+  },
+  {
+   "text": {
+    "de": "MODAL klingt wie eine Glocke",
+    "en": "MODAL sounds like a bell"
+   },
+   "check": {
+    "goal": "variant",
+    "puck": "modal",
+    "index": 2
+   }
+  },
+  {
+   "text": {
+    "de": "GRANULAR hat kurze Körner (unter 25 %)",
+    "en": "GRANULAR has short grains (below 25 %)"
+   },
+   "check": {
+    "goal": "param",
+    "puck": "granular",
+    "which": "b",
+    "max": 0.25
+   }
+  },
+  {
+   "text": {
+    "de": "Der Takt läuft",
+    "en": "The beat is running"
+   },
+   "check": {
+    "goal": "playing"
+   }
+  },
+  {
+   "text": {
+    "de": "Du hörst etwas",
+    "en": "You hear something"
+   },
+   "check": {
+    "goal": "heard",
+    "min_db": -25
+   }
+  }
+ ],
+ "badge": {
+  "de": "Saitenzauber",
+  "en": "String magic"
+ }
+}

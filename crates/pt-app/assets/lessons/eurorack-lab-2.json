@@ -1,0 +1,90 @@
+{
+  "id": "eurorack-lab-2",
+  "level": "expert",
+  "chapter": "eurorack-lab",
+  "kind": "lesson",
+  "title": {"de":"LPG und Formant: Töne öffnen sich, Klänge sprechen","en":"LPG and Formant: tones open up, sounds speak"},
+  "minutes": 10,
+  "intro": {"de":"Das LPG (Low-Pass-Gate) öffnet bei jedem Anschlag Lautstärke und Filter zugleich und schließt beide wieder – so klingen gezupfte Töne lebendig. FORMANT legt einen Vokalfilter über einen Klang. Beides probierst du am Pluck und am Pad.","en":"The LPG (low-pass gate) opens volume and filter together on every hit and closes both again – that is how plucked tones come alive. FORMANT puts a vowel filter over a sound. You try both on the Pluck and the Pad."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Lege ein LPG (Reiter „Klang & Mix“) neben den Pluck links oben.","en":"Place an LPG (“Tone & mix” tab) next to the Pluck at the top left."},
+      "highlight": "lpg",
+      "goals": [1]
+    },
+    {
+      "text": {"de":"Stelle den Zerfall (Außenring) kurz: höchstens 35 %. Den Charakter (dritter Regler im Inspector) setzt du auf „beides“, etwa 40 bis 60 %: dann öffnen sich Lautstärke und Filter gemeinsam.","en":"Set the decay (outer ring) short: 35 % at most. Set the character (third control in the inspector) to “both”, about 40 to 60 %: then volume and filter open together."},
+      "hint": {"de":"Die drei Charaktere sind „nur Lautstärke“, „beides“ und „nur Filter“, von links nach rechts.","en":"The three characters are “volume only”, “both” and “filter only”, from left to right."},
+      "goals": [2,3]
+    },
+    {
+      "text": {"de":"Lege FORMANT neben das Pad rechts oben.","en":"Place FORMANT next to the Pad at the top right."},
+      "highlight": "formant",
+      "goals": [4]
+    },
+    {
+      "text": {"de":"Wähle den Vokal „O“ (Rand, etwa 75 %). Das Pad beginnt zu sprechen. Drehe danach die Schärfe (Außenring) auf mindestens 60 %.","en":"Pick the vowel “O” (rim, about 75 %). The Pad starts to speak. Then turn the sharpness (outer ring) to at least 60 %."},
+      "hint": {"de":"Beim Drehen zeigt der Puck A, E, I, O oder U. Das Drehen ist stufenlos: zwischen den Vokalen mischt der Filter.","en":"While you turn, the puck shows A, E, I, O or U. Turning is continuous: between the vowels the filter blends."},
+      "goals": [5,6]
+    },
+    {
+      "text": {"de":"Höre zu, wie der Pluck jetzt kurz „aufblüht“ und das Pad „oooh“ sagt.","en":"Listen as the Pluck now briefly “blooms” and the Pad sings “oooh”."},
+      "goals": [7]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 2,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.34545454545454546,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-330,"y":190,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"pluck","x":-330,"y":-170,"a":0.3,"b":0.5,"c":0.6,"level":0.8,"mute":false,"steps":"1001001010010010","notes":[0,null,null,2,null,null,4,null,5,null,null,4,null,null,2,null]},
+      {"type":"pad","x":330,"y":-170,"a":0.4,"b":0.4,"c":0.5,"level":0.8,"mute":false}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Der Pluck läuft durch ein LPG","en":"The Pluck runs through an LPG"},
+      "check": {"goal":"cable","from":"pluck","to":"lpg"}
+    },
+    {
+      "text": {"de":"LPG: Zerfall höchstens 35 %","en":"LPG: decay 35 % at most"},
+      "check": {"goal":"param","puck":"lpg","which":"b","max":0.35}
+    },
+    {
+      "text": {"de":"LPG: Charakter steht auf „beides“ (34 bis 66 %)","en":"LPG: character is “both” (34 to 66 %)"},
+      "check": {"goal":"param","puck":"lpg","which":"c","min":0.34,"max":0.66}
+    },
+    {
+      "text": {"de":"Das Pad läuft durch einen FORMANT","en":"The Pad runs through a FORMANT"},
+      "check": {"goal":"cable","from":"pad","to":"formant"}
+    },
+    {
+      "text": {"de":"FORMANT: Vokal „O“ (70 bis 80 %)","en":"FORMANT: vowel “O” (70 to 80 %)"},
+      "check": {"goal":"param","puck":"formant","which":"a","min":0.7,"max":0.8}
+    },
+    {
+      "text": {"de":"FORMANT: Schärfe mindestens 60 %","en":"FORMANT: sharpness at least 60 %"},
+      "check": {"goal":"param","puck":"formant","which":"b","min":0.6}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Sprechende Pads","en":"Talking pads"}
+}

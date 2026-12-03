@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sicherheitslücke melden / Report a vulnerability
+    url: https://github.com/Patchtable/Patchtable/security/advisories/new
+    about: Bitte nicht öffentlich melden. Private Meldung über GitHub. / Please do not report publicly; use GitHub's private report.
+  - name: Handbuch / Manual
+    url: https://github.com/Patchtable/Patchtable/blob/main/docs/HILFE-DE.md
+    about: Antworten auf häufige Fragen stehen im Handbuch (Kapitel „Probleme und Lösungen“). / Answers to common questions are in the manual.

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Patchtable: MIME-Typ fuer Tische (.ptbl, frueher .ptable).
+  Installation (Benutzer):
+    install -Dm644 patchtable-mime.xml ~/.local/share/mime/packages/patchtable.xml
+    update-mime-database ~/.local/share/mime
+  Kennung der Datei: erste vier Bytes "PTBL" (pt-core, format.rs).
+-->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-patchtable">
+    <comment>Patchtable table</comment>
+    <comment xml:lang="de">Patchtable-Tisch</comment>
+    <acronym>PTBL</acronym>
+    <glob pattern="*.ptbl"/>
+    <glob pattern="*.ptable"/>
+    <magic priority="60">
+      <match type="string" value="PTBL" offset="0"/>
+    </magic>
+  </mime-type>
+</mime-info>

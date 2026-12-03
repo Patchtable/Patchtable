@@ -1,0 +1,32 @@
+{
+  "id": "adv-mod-finale",
+  "level": "advanced",
+  "chapter": "advanced-modulation",
+  "kind": "finale",
+  "title": {"de": "Mischpult und Limiter", "en": "Mixing desk and limiter"},
+  "minutes": 12,
+  "intro": {"de": "Zum Abschluss mischst du einen kleinen Tisch: zwei Untermischungen, ein Modulator am Filter und ein Blick in den Mixer samt Limiter. Danach drei Fragen.", "en": "To finish, you mix a small table: two submixes, a modulator on the filter and a look at the mixer with its limiter. Then come three questions."},
+  "steps": [
+    {"text": {"de": "Lege zwei SLAVES auf den Tisch (Reiter „Klang & Mix“, dritte Gruppe).", "en": "Place two SLAVES on the table (tab “Tone & mix”, third group)."}, "highlight": "bus", "goals": [0]},
+    {"text": {"de": "Schicke die Drums in den einen Slave und den Arp in den anderen. Lege die Slaves dicht an die Quellen oder ziehe Kabel im Kabel-Modus (K).", "en": "Send the drums to one slave and the arp to the other. Place the slaves close to the sources or drag cables in cable mode (K)."}, "hint": {"de": "Es genügt, wenn die Kick in einen Slave läuft und der Arp in einen Slave.", "en": "It is enough if the kick feeds a slave and the arp feeds a slave."}, "goals": [1, 2]},
+    {"text": {"de": "Bewege den Filter am Bass mit einem Modulator: LFO, ENV oder RANDOM, dicht neben dem Filter.", "en": "Move the filter on the bass with a modulator: LFO, ENV or RANDOM, close to the filter."}, "highlight": "tab_mod", "goals": [3]},
+    {"text": {"de": "Öffne den Reiter „Mixer“. Jede Quelle und jeder Slave hat dort einen Kanalzug mit Pegel, M, S und Pegelanzeige. Ziehe den Pegel der Hat unter die Mitte.", "en": "Open the “Mixer” tab. Every source and slave has a channel strip there with level, M, S and a meter. Pull the level of the hat below the middle."}, "hint": {"de": "Der Pegel-Regler reicht von 0 bis 120 %; die Standardlage liegt bei 80 %.", "en": "The level slider runs from 0 to 120 %; the default is 80 %."}, "highlight": "tab_mixer", "goals": [4, 5]},
+    {"text": {"de": "Rechts im Mixer sitzt der Master mit Spitzenpegel und Lautheit. Schalte dort den Limiter ein: Er hält den Ausgang bei 0 dBFS und fasst leise Signale nicht an. Starte den Takt.", "en": "On the right of the mixer sits the master with peak level and loudness. Switch the limiter on there: it holds the output at 0 dBFS and leaves quiet signals alone. Start the beat."}, "highlight": "play", "goals": [6]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -250, "y": 130, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "snare", "x": -300, "y": -40, "a": 0.14, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -140, "y": -200, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "bass", "x": 200, "y": 150, "a": 0.4, "b": 0.45, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "filter", "x": 330, "y": 250, "a": 0.6, "b": 0.25, "c": 0.17, "level": 0.8, "mute": false, "bypass": false, "steps": null}, {"type": "arp", "x": 160, "y": -180, "a": 0.3, "b": 0.55, "c": 0.125, "level": 0.8, "mute": false, "steps": null}, {"type": "pad", "x": -120, "y": 320, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Zwei Slaves liegen auf dem Tisch", "en": "Two slaves are on the table"}, "check": {"goal": "slave", "min": 2}},
+    {"text": {"de": "Die Kick läuft in einen Slave", "en": "The kick runs into a slave"}, "check": {"goal": "cable", "from": "kick", "to": "slave"}},
+    {"text": {"de": "Der Arp läuft in einen Slave", "en": "The arp runs into a slave"}, "check": {"goal": "cable", "from": "arp", "to": "slave"}},
+    {"text": {"de": "Ein LFO, ENV oder RANDOM moduliert den Filter", "en": "An LFO, ENV or RANDOM modulates the filter"}, "check": {"goal": "mod", "from": ["lfo", "env", "random"], "to": "filter"}},
+    {"text": {"de": "Du hast den Reiter „Mixer“ geöffnet", "en": "You opened the “Mixer” tab"}, "check": {"goal": "event", "name": "tab_mixer"}},
+    {"text": {"de": "Der Pegel der Hat liegt unter der Mitte", "en": "The hat level is below the middle"}, "check": {"goal": "param", "puck": "hat", "which": "level", "max": 0.5}},
+    {"text": {"de": "Es klingt", "en": "It sounds"}, "check": {"goal": "heard", "min_db": -25}}
+  ],
+  "quiz": [
+    {"q": {"de": "Was startet ein ENV-Puck?", "en": "What does an ENV puck start?"}, "options": [{"de": "Bei jedem Schlag der Quellen im Ziel eine Hüllkurve", "en": "An envelope on every hit of the sources in its target"}, {"de": "Die Wiedergabe des Tisches", "en": "Playback of the table"}, {"de": "Den Wechsel zur nächsten Szene", "en": "The change to the next scene"}], "correct": 0},
+    {"q": {"de": "Wie viele Slaves gibt es höchstens, und mit welchen Tasten schaltest du sie stumm?", "en": "How many slaves can there be at most, and which keys mute them?"}, "options": [{"de": "Vier, Tasten 1 bis 4", "en": "Four, keys 1 to 4"}, {"de": "Acht, Tasten 2 bis 9", "en": "Eight, keys 2 to 9"}, {"de": "Beliebig viele, Taste M", "en": "Any number, key M"}], "correct": 1},
+    {"q": {"de": "Was macht der Limiter am Master?", "en": "What does the limiter on the master do?"}, "options": [{"de": "Er macht alle Quellen gleich laut", "en": "It makes all sources equally loud"}, {"de": "Er schaltet alle Kabel ab", "en": "It disconnects all cables"}, {"de": "Er hält laute Signale bei 0 dBFS und fasst leise nicht an", "en": "It holds loud signals at 0 dBFS and leaves quiet ones alone"}], "correct": 2}
+  ],
+  "badge": {"de": "Mischpult-Profi", "en": "Mixing pro"}
+}

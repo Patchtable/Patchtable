@@ -1,0 +1,200 @@
+{
+  "id": "pd-kick",
+  "level": "beginner",
+  "chapter": "pucks-drums",
+  "kind": "lesson",
+  "title": {
+    "de": "Die Kick im Detail",
+    "en": "The kick in detail"
+  },
+  "minutes": 8,
+  "intro": {
+    "de": "Die Kick ist der Pulsschlag deines Beats. Hier lernst du jeden ihrer Regler kennen: den Rand, den Außenring und die Klangvariante, dazu den Pegel. Zum Schluss zeichnest du ein Muster von Hand.",
+    "en": "The kick is the pulse of your beat. Here you get to know every one of its controls: the rim, the outer ring and the sound variant, plus the level. At the end you draw a pattern by hand."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Starte den Takt mit „Start“. Snare und Hat spielen schon. Die Kick spielt noch ruhig, mit nur vier Schlägen pro Takt.",
+        "en": "Start the beat with “Start”. Snare and hat are already playing. The kick is still calm, with only four hits per bar."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand der Kick heißt „Schläge“: Er legt fest, wie viele der 16 Schritte gespielt werden. Drehe ihn auf mindestens 70 % und hör, wie die Kick zu stampfen beginnt.",
+        "en": "The rim of the kick is called “Hits”: it sets how many of the 16 steps are played. Turn it to at least 70 % and listen as the kick starts to stomp."
+      },
+      "hint": {
+        "de": "Die Anzeige nennt dir die Zahl der Schläge. Zurückgedreht wird die Kick wieder ruhig.",
+        "en": "The display tells you the number of hits. Turn it back and the kick calms down again."
+      },
+      "highlight": "kick",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Tiefe/Decay“. Er bestimmt, wie tief die Kick klingt und wie lange sie nachklingt (Decay = Ausklingzeit). Drehe ihn auf mindestens 80 %.",
+        "en": "The outer ring is called “Depth/Decay”. It sets how deep the kick sounds and how long it rings on (decay = fade-out time). Turn it to at least 80 %."
+      },
+      "hint": {
+        "de": "Probiere beide Richtungen aus: Ganz zurückgedreht klingt die Kick knapp, weit aufgedreht lang.",
+        "en": "Try both directions: turned right down the kick is short, turned far up it is long."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der dritte Regler c ist die „Klangvariante“. Wähle die Kick an. Im Inspector (rechts, Reiter „Klang“) steht das Auswahlfeld „Klangvariante“. Höre dir „909“ und „Hardkick“ an und bleibe bei „Techno-Punch“.",
+        "en": "The third control c is the “Sound variant”. Select the kick. In the inspector (right, tab “Sound”) you find the selection field “Sound variant”. Listen to “909” and “Hardkick” and stay with “Techno-Punch”."
+      },
+      "hint": {
+        "de": "Es gibt 14 Varianten, zum Beispiel 808-Sub, Akustik, Sub-Boom, Lo-Fi, Gabber, Trap-808 und Dub-Kick. Bei einigen neueren erscheint darunter ein Zusatzregler für ihren Charakter, etwa „Verzerrung“ bei Gabber oder „Länge“ bei Dub-Kick.",
+        "en": "There are 14 variants, for example 808-Sub, Acoustic, Sub-Boom, Lo-Fi, Gabber, Trap-808 and Dub-Kick. For some newer ones an extra control appears below for their character, such as “Distortion” for Gabber or “Length” for Dub-Kick."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Im Inspector steht darunter der „Pegel“: die Lautstärke nur dieses Pucks. Stelle ihn auf höchstens 60 %, damit die Kick Platz für Snare und Hat lässt.",
+        "en": "Below that the inspector shows the “Level”: the volume of this one puck only. Set it to 60 % or less so the kick leaves room for snare and hat."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Jetzt dein eigenes Muster: Schalte im Ring der Kick (oder im Inspector, Reiter „Rhythmus“) genau die Schritte 1, 4, 7 und 11 ein, alle anderen aus. Der Beat wirkt jetzt versetzt statt gleichmäßig.",
+        "en": "Now your own pattern: in the kick’s ring (or in the inspector, tab “Rhythm”) switch on exactly steps 1, 4, 7 and 11 and all others off. The beat now feels shifted instead of even."
+      },
+      "hint": {
+        "de": "„Leeren“ löscht alle Schritte auf einmal, „Automatisch“ holt das Muster vom Rand „Schläge“ zurück. Sobald du am Rand drehst, ersetzt es dein Handmuster.",
+        "en": "“Clear” removes all steps at once, “Automatic” brings back the pattern from the “Hits” rim. As soon as you turn the rim it replaces your hand-made pattern."
+      },
+      "highlight": "kick",
+      "goals": [
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "level": 0.8
+      },
+      {
+        "type": "snare",
+        "x": 230,
+        "y": 130,
+        "steps": "0000100000001000"
+      },
+      {
+        "type": "hat",
+        "x": 0,
+        "y": -240,
+        "steps": "0010001000100010"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand der Kick („Schläge“) steht auf mindestens 70 %",
+        "en": "The rim of the Kick (“Hits”) is at 70 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "kick",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Der Außenring der Kick („Tiefe/Decay“) steht auf mindestens 80 %",
+        "en": "The outer ring of the Kick (“Depth/Decay”) is at 80 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "kick",
+        "which": "b",
+        "min": 0.8
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick spielt die Klangvariante „Techno-Punch“",
+        "en": "The Kick plays the sound variant “Techno-Punch”"
+      },
+      "check": {
+        "goal": "variant",
+        "puck": "kick",
+        "index": 2
+      }
+    },
+    {
+      "text": {
+        "de": "Der Pegel der Kick liegt bei höchstens 60 %",
+        "en": "The level of the Kick is at 60 % or less"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "kick",
+        "which": "level",
+        "max": 0.6
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kick spielt genau auf 1, 4, 7 und 11",
+        "en": "The Kick plays exactly on 1, 4, 7 and 11"
+      },
+      "check": {
+        "goal": "pattern",
+        "puck": "kick",
+        "steps": [
+          1,
+          4,
+          7,
+          11
+        ],
+        "exact": true
+      }
+    }
+  ],
+  "badge": {
+    "de": "Kick-Kenner",
+    "en": "Kick expert"
+  }
+}

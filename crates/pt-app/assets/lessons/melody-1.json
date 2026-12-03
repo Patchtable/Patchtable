@@ -1,0 +1,159 @@
+{
+  "id": "melody-1",
+  "level": "beginner",
+  "chapter": "melody-sound",
+  "kind": "lesson",
+  "title": {
+    "de": "Bass und Arp in der Tonart",
+    "en": "Bass and arp in key"
+  },
+  "minutes": 8,
+  "intro": {
+    "de": "Bass und Arp spielen Töne. Welche, bestimmen die Tonart und die Skala oben in der Leiste: Alles Melodische auf dem Tisch richtet sich danach, damit nichts schief klingt. Der Bass ist die tiefe Stimme, der Arp ein Arpeggio, also gebrochene Akkordtöne nacheinander.",
+    "en": "Bass and arp play notes. Which ones is decided by the key and scale in the top bar: everything melodic on the table follows them, so nothing sounds off. The bass is the low voice, the arp is an arpeggio, chord notes played one after another."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Auf dem Tisch läuft schon ein Rhythmus. Starte ihn mit „Start“.",
+        "en": "A rhythm is already on the table. Start it with “Start”."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen Bass auf den Tisch.",
+        "en": "Place a Bass on the table."
+      },
+      "highlight": "bass",
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Lege einen Arp dazu, ein Stück vom Bass entfernt.",
+        "en": "Add an Arp, a little way from the Bass."
+      },
+      "hint": {
+        "de": "Bass und Arp stehen beide im Reiter „Klangquellen“, in der zweiten Gruppe.",
+        "en": "Bass and arp are both in the “Sound sources” tab, in the second group."
+      },
+      "highlight": "arp",
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Wähle oben in der Leiste die Tonart „D“ und die Skala „Natürlich Moll“. Beide Pucks stimmen sich sofort um.",
+        "en": "In the top bar choose the key “D” and the scale “Natural minor”. Both pucks retune at once."
+      },
+      "highlight": "key",
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des Arps wählt den Grundton, also wie hoch er spielt. Drehe ihn auf mindestens 50 %.",
+        "en": "The rim of the arp picks the root note, that is how high it plays. Turn it to at least 50 %."
+      },
+      "hint": {
+        "de": "Statt zu ziehen kannst du das Mausrad über dem Puck drehen: Eine Raste ändert den Wert um 2 %, mit Umschalt feiner.",
+        "en": "Instead of dragging you can turn the mouse wheel over the puck: one notch changes the value by 2 %, finer with Shift."
+      },
+      "goals": [
+        4
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": -230,
+        "y": 130,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "hat",
+        "x": 230,
+        "y": 130,
+        "steps": "0010001000100010"
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Ein Bass liegt auf dem Tisch",
+        "en": "A Bass is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "bass",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Ein Arp liegt auf dem Tisch",
+        "en": "An Arp is on the table"
+      },
+      "check": {
+        "goal": "puck",
+        "type": "arp",
+        "min": 1
+      }
+    },
+    {
+      "text": {
+        "de": "Tonart D, Skala Natürlich Moll",
+        "en": "Key D, scale Natural minor"
+      },
+      "check": {
+        "goal": "key",
+        "root": "D",
+        "scale": "minor"
+      }
+    },
+    {
+      "text": {
+        "de": "Der Rand des Arps steht auf mindestens 50 %",
+        "en": "The rim of the Arp is at 50 % or more"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "arp",
+        "which": "a",
+        "min": 0.5
+      }
+    }
+  ],
+  "badge": {
+    "de": "Im Ton",
+    "en": "In tune"
+  }
+}

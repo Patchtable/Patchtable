@@ -1,0 +1,92 @@
+{
+  "id": "eurorack-lab-3",
+  "level": "expert",
+  "chapter": "eurorack-lab",
+  "kind": "lesson",
+  "title": {"de":"Tape, Shift und Shimmer: Zeit und Raum","en":"Tape, Shift and Shimmer: time and space"},
+  "minutes": 12,
+  "intro": {"de":"TAPE ist ein tempo-synchrones Band-Echo, das mit dem Alter dunkler und wackliger wird. SHIFT verschiebt alle Frequenzen um feste Hertz, SHIMMER mischt eine Oktave in die Rückführung des Halls. Du baust die Kette Pluck → SHIFT → TAPE → SHIMMER → Master. Der Tisch steht im Kabel-Modus: Jedes Kabel ziehst du selbst.","en":"TAPE is a tempo-synced tape echo that gets darker and wobblier with age. SHIFT moves all frequencies by fixed hertz, SHIMMER mixes an octave into the reverb feedback. You build the chain Pluck → SHIFT → TAPE → SHIMMER → Master. The table is in cable mode: you draw every cable yourself."},
+  "steps": [
+    {
+      "text": {"de":"Starte den Takt mit „Play“.","en":"Start the beat with “Play”."},
+      "goals": [0]
+    },
+    {
+      "text": {"de":"Lege SHIFT (Reiter „Klang & Mix“), TAPE und SHIMMER (Reiter „Raum & Zeit“) auf den Tisch, mit etwas Abstand zueinander.","en":"Place SHIFT (“Tone & mix” tab), TAPE and SHIMMER (“Space & time” tab) on the table, with some space between them."},
+      "highlight": "tab_space"
+    },
+    {
+      "text": {"de":"Ziehe die Kabel: Pluck → SHIFT → TAPE → SHIMMER → Master (die Mitte des Tisches). Unter jedem Puck sitzt eine Buchse; du ziehst sie auf das nächste Glied der Kette.","en":"Draw the cables: Pluck → SHIFT → TAPE → SHIMMER → Master (the middle of the table). Under every puck there is a socket; drag it onto the next link of the chain."},
+      "hint": {"de":"Eine Raute am Ziel zeigt, dass das Kabel fest sitzt. Rechtsklick auf die Buchse löst es wieder.","en":"A diamond at the target shows the cable is fixed. Right-clicking the socket removes it."},
+      "highlight": "cables",
+      "goals": [1]
+    },
+    {
+      "text": {"de":"SHIFT: Drehe den Rand (Verschiebung) auf mindestens 80 %. Die Mitte ist „aus“, nach rechts hebt es alle Töne um feste Hertz an (bei 80 % etwa +160 Hz), das klingt glockig und leicht schräg.","en":"SHIFT: turn the rim (Shift) to at least 80 %. The middle is “off”; to the right it raises all tones by fixed hertz (about +160 Hz at 80 %), which sounds bell-like and slightly off."},
+      "goals": [2]
+    },
+    {
+      "text": {"de":"TAPE: Stelle das Alter (dritter Regler) auf mindestens 60 % und das Feedback (Außenring) auf mindestens 55 %. Die Wiederholungen werden dunkel und wackelig.","en":"TAPE: set the age (third control) to at least 60 % and the feedback (outer ring) to at least 55 %. The repeats get dark and wobbly."},
+      "goals": [3,4]
+    },
+    {
+      "text": {"de":"SHIMMER: Schimmer (Außenring) auf mindestens 60 %, Intervall (dritter Regler) ganz nach rechts auf −12: eine Oktave tiefer, wie ein dunkler Schleier.","en":"SHIMMER: shimmer (outer ring) to at least 60 %, interval (third control) all the way right to −12: an octave down, like a dark veil."},
+      "goals": [5,6]
+    },
+    {
+      "text": {"de":"Höre dir die Kette an. Schalte zum Vergleich einzelne Effekte mit „Bypass“ aus.","en":"Listen to the chain. For comparison switch single effects off with “Bypass”."},
+      "goals": [7]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "cables": "manual",
+    "key": 2,
+    "scale": "minor",
+    "prog": "off",
+    "master": {
+      "a": 0.2727272727272727,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-320,"y":200,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"pluck","x":-330,"y":-150,"a":0.3,"b":0.5,"c":0.6,"level":0.8,"mute":false,"steps":"1001001010010010","notes":[0,null,null,2,null,null,4,null,5,null,null,4,null,null,2,null]}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Eigene Kabel: Pluck → SHIFT → TAPE → SHIMMER → Master","en":"Your own cables: Pluck → SHIFT → TAPE → SHIMMER → Master"},
+      "check": {"goal":"chain","types":["pluck","fshift","tape","shimmer","master"],"manual":true}
+    },
+    {
+      "text": {"de":"SHIFT: Verschiebung mindestens 80 %","en":"SHIFT: shift at least 80 %"},
+      "check": {"goal":"param","puck":"fshift","which":"a","min":0.8}
+    },
+    {
+      "text": {"de":"TAPE: Alter mindestens 60 %","en":"TAPE: age at least 60 %"},
+      "check": {"goal":"param","puck":"tape","which":"c","min":0.6}
+    },
+    {
+      "text": {"de":"TAPE: Feedback mindestens 55 %","en":"TAPE: feedback at least 55 %"},
+      "check": {"goal":"param","puck":"tape","which":"b","min":0.55}
+    },
+    {
+      "text": {"de":"SHIMMER: Intervall −12 (ganz rechts, ab 75 %)","en":"SHIMMER: interval −12 (all the way right, 75 % or more)"},
+      "check": {"goal":"param","puck":"shimmer","which":"c","min":0.75}
+    },
+    {
+      "text": {"de":"SHIMMER: Schimmer mindestens 60 %","en":"SHIMMER: shimmer at least 60 %"},
+      "check": {"goal":"param","puck":"shimmer","which":"b","min":0.6}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "badge": {"de":"Band, Schieber, Schimmer","en":"Tape, shifter, shimmer"}
+}

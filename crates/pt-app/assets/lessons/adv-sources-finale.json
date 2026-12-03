@@ -1,0 +1,32 @@
+{
+  "id": "adv-sources-finale",
+  "level": "advanced",
+  "chapter": "advanced-sources",
+  "kind": "finale",
+  "title": {"de": "Dein Klangbaukasten", "en": "Your sound toolkit"},
+  "minutes": 12,
+  "intro": {"de": "Zum Abschluss baust du aus den Bausteinen des Kapitels einen kleinen Klangbaukasten nach eigenem Geschmack: neue Quellen, Bewegung im Klang und Dynamik. Danach folgen drei Fragen.", "en": "To finish, build a small sound toolkit to your own taste from the chapter’s building blocks: new sources, movement in the sound and dynamics. Then come three questions."},
+  "steps": [
+    {"text": {"de": "Lege mindestens zwei Pucks aus Noise, Fat und FM auf den Tisch.", "en": "Place at least two pucks from Noise, Fat and FM on the table."}, "hint": {"de": "Du darfst auch zwei gleiche nehmen, etwa zwei Fats mit verschiedenem Grundton.", "en": "You may also take two of the same, for example two Fats with different root notes."}, "goals": [0]},
+    {"text": {"de": "Ergänze mindestens eine Quelle aus Wave, Pluck, Modal oder Granular.", "en": "Add at least one source from Wave, Pluck, Modal or Granular."}, "goals": [1]},
+    {"text": {"de": "Schicke eine deiner neuen Quellen durch einen Bewegungseffekt: Chorus, Flanger, Phaser oder Tremolo (Reiter „Raum & Zeit“, dritte Gruppe). Lege ihn dicht neben die Quelle.", "en": "Send one of your new sources through a movement effect: Chorus, Flanger, Phaser or Tremolo (tab “Space & time”, third group). Place it close to the source."}, "hint": {"de": "Flanger ist ein Chorus mit sehr kurzer Verzögerung (Düsenklang), Phaser lässt Kerben wandern, Tremolo wippt in der Lautstärke.", "en": "Flanger is a chorus with a very short delay (jet sound), Phaser sweeps notches through the sound, Tremolo wobbles the volume."}, "goals": [2]},
+    {"text": {"de": "Lege einen weiteren Effekt dazu: Ping-Pong, Pitch, Crush oder Stutter.", "en": "Add another effect: Ping-Pong, Pitch, Crush or Stutter."}, "goals": [3]},
+    {"text": {"de": "Sorge für Dynamik: Lege einen Sidechain oder einen Comp auf den Tisch.", "en": "Take care of dynamics: place a Sidechain or a Comp on the table."}, "goals": [4]},
+    {"text": {"de": "Starte den Takt und höre dir deinen Klangbaukasten an.", "en": "Start the beat and listen to your sound toolkit."}, "highlight": "play", "goals": [5]}
+  ],
+  "start": {"v": 4, "key": 0, "scale": "minPent", "prog": "off", "master": {"a": 0.4, "b": 0.8, "c": 0}, "pucks": [{"type": "kick", "x": -220, "y": 140, "a": 0.2, "b": 0.4, "c": 0.5, "level": 0.8, "mute": false, "steps": null}, {"type": "hat", "x": -120, "y": -190, "a": 0.14, "b": 0.15, "c": 0.5, "level": 0.8, "mute": false, "steps": null}]},
+  "goals": [
+    {"text": {"de": "Mindestens zwei Pucks aus Noise, Fat und FM", "en": "At least two pucks from Noise, Fat and FM"}, "check": {"goal": "puck", "type": ["noise", "fat", "fm"], "min": 2}},
+    {"text": {"de": "Eine Quelle aus Wave, Pluck, Modal oder Granular", "en": "A source from Wave, Pluck, Modal or Granular"}, "check": {"goal": "puck", "type": ["wave", "pluck", "modal", "granular"], "min": 1}},
+    {"text": {"de": "Eine neue Quelle läuft durch Chorus, Flanger, Phaser oder Tremolo", "en": "A new source runs through Chorus, Flanger, Phaser or Tremolo"}, "check": {"goal": "cable", "from": ["noise", "fat", "fm", "wave", "pluck", "modal"], "to": ["chorus", "flanger", "phaser", "tremolo"]}},
+    {"text": {"de": "Ein Effekt aus Ping-Pong, Pitch, Crush oder Stutter", "en": "An effect from Ping-Pong, Pitch, Crush or Stutter"}, "check": {"goal": "puck", "type": ["pingpong", "pitch", "crush", "stutter"], "min": 1}},
+    {"text": {"de": "Ein Sidechain oder ein Comp liegt auf dem Tisch", "en": "A Sidechain or a Comp is on the table"}, "check": {"goal": "puck", "type": ["sidechain", "comp"], "min": 1}},
+    {"text": {"de": "Es klingt", "en": "It sounds"}, "check": {"goal": "heard", "min_db": -25}}
+  ],
+  "quiz": [
+    {"q": {"de": "Was bestimmt der Index beim FM-Puck?", "en": "What does the index of the FM puck set?"}, "options": [{"de": "Wie scharf und metallisch der Klang ist", "en": "How sharp and metallic the sound is"}, {"de": "Wie laut der Puck ist", "en": "How loud the puck is"}, {"de": "Das Tempo des Tisches", "en": "The tempo of the table"}], "correct": 0},
+    {"q": {"de": "Was macht ein Sidechain-Puck?", "en": "What does a Sidechain puck do?"}, "options": [{"de": "Er verdoppelt den Klang und verstimmt ihn leicht", "en": "It doubles the sound and detunes it slightly"}, {"de": "Er lässt alles, was hineinläuft, im Takt der Kick atmen", "en": "It makes everything flowing into it breathe with the kick"}, {"de": "Er friert den letzten Schnipsel ein und wiederholt ihn", "en": "It freezes the last snippet and repeats it"}], "correct": 1},
+    {"q": {"de": "Was tut der GRANULAR-Puck?", "en": "What does the GRANULAR puck do?"}, "options": [{"de": "Er zupft eine Saite", "en": "It plucks a string"}, {"de": "Er verschiebt die Tonhöhe in Echtzeit", "en": "It shifts pitch in real time"}, {"de": "Er zerlegt ein Sample in winzige Körner und streut sie als Klangwolke aus", "en": "It splits a sample into tiny grains and scatters them as a sound cloud"}], "correct": 2}
+  ],
+  "badge": {"de": "Klangbaukasten", "en": "Sound toolkit"}
+}

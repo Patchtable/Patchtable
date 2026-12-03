@@ -1,0 +1,114 @@
+{
+  "id": "rhythm-time-finale",
+  "level": "expert",
+  "chapter": "rhythm-time",
+  "kind": "finale",
+  "title": {"de":"Dein Song","en":"Your song"},
+  "minutes": 14,
+  "intro": {"de":"Zum Abschluss machst du aus einem Loop einen kleinen Song: Du speicherst drei Szenen, ketten sie im Song-Modus („Szene n für k Takte“) und startest den Song. Danach folgen drei Fragen.","en":"To finish, you turn a loop into a small song: you store three scenes, chain them in song mode (“scene n for k bars”) and start the song. Then come three questions."},
+  "steps": [
+    {
+      "text": {"de":"Lege einen fünften Puck dazu, zum Beispiel ein Pad oder einen WAVE, und stelle das Tempo auf 112 bis 128 BPM (Rand des Masters).","en":"Add a fifth puck, for example a Pad or a WAVE, and set the tempo to 112 to 128 BPM (rim of the Master)."},
+      "goals": [0,1]
+    },
+    {
+      "text": {"de":"Starte den Takt. Baue Szene 1: der Tisch, wie er jetzt klingt. Speichere sie im Reiter „Szenen“ auf Platz 1 (Umschalt+1).","en":"Start the beat. Build scene 1: the table as it sounds now. Store it in the “Scenes” tab on slot 1 (Shift+1)."},
+      "highlight": "tab_scenes",
+      "goals": [2,3]
+    },
+    {
+      "text": {"de":"Szene 2: Schalte etwas stumm und drehe an Reglern, zum Beispiel Bass und Hat weg, Pad dazu. Speichere sie auf Platz 2. Szene 3 baust du genauso als Steigerung.","en":"Scene 2: mute something and turn some controls, for example Bass and Hat out, Pad in. Store it on slot 2. Build scene 3 the same way as a build-up."},
+      "hint": {"de":"Szenen speichern Reglerstände, Stumm und Muster. Unter „Überblenden“ und „Kurve“ legst du fest, wie weich der Wechsel gleitet.","en":"Scenes store control positions, mute and patterns. Under “Fade” and “Curve” you set how softly the switch glides."},
+      "goals": [4]
+    },
+    {
+      "text": {"de":"Öffne „Song …“ und lege mindestens drei Einträge an, etwa „Szene 1 für 4 Takte, dann 2, dann 3“. Wähle „Wiederholen“, wenn er kreisen soll.","en":"Open “Song …” and add at least three entries, e.g. “scene 1 for 4 bars, then 2, then 3”. Choose “Repeat” if it should loop."},
+      "goals": [5]
+    },
+    {
+      "text": {"de":"Starte den Song mit ▶ neben dem Knopf. Jeder Wechsel kommt exakt am Taktanfang.","en":"Start the song with ▶ next to the button. Every change comes exactly on a bar start."},
+      "goals": [6,7]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 9,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.2727272727272727,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {"type":"kick","x":-340,"y":200,"a":0.2,"b":0.4,"c":0.5,"level":0.8,"mute":false,"steps":"1000100010001000"},
+      {"type":"hat","x":340,"y":-130,"a":0.14,"b":0.15,"c":0.5,"level":0.8,"mute":false,"steps":"0010001000100010"},
+      {"type":"bass","x":-340,"y":-140,"a":0.4,"b":0.45,"c":0.125,"level":0.8,"mute":false,"steps":"1010101110101010","notes":[0,null,0,null,3,null,0,5,3,null,0,null,7,null,5,null]},
+      {"type":"arp","x":340,"y":190,"a":0.45,"b":0.5,"c":0.125,"level":0.8,"mute":false}
+    ]
+  },
+  "goals": [
+    {
+      "text": {"de":"Der Tisch hat mindestens fünf Pucks","en":"The table has at least five pucks"},
+      "check": {"goal":"count_pucks","min":5}
+    },
+    {
+      "text": {"de":"Das Tempo liegt zwischen 112 und 128 BPM","en":"The tempo is between 112 and 128 BPM"},
+      "check": {"goal":"bpm","min":112,"max":128}
+    },
+    {
+      "text": {"de":"Der Takt läuft","en":"The beat is running"},
+      "check": {"goal":"playing"}
+    },
+    {
+      "text": {"de":"Mindestens drei Szenen sind gespeichert","en":"At least three scenes are stored"},
+      "check": {"goal":"scene_saved","min":3}
+    },
+    {
+      "text": {"de":"Du hast den Reiter „Szenen“ benutzt","en":"You have used the “Scenes” tab"},
+      "check": {"goal":"event","name":"tab_scenes"}
+    },
+    {
+      "text": {"de":"Der Song hat mindestens drei Einträge","en":"The song has at least three entries"},
+      "check": {"goal":"song","min":3}
+    },
+    {
+      "text": {"de":"Der Song wurde gestartet","en":"The song has been started"},
+      "check": {"goal":"event","name":"song_play"}
+    },
+    {
+      "text": {"de":"Du hörst etwas","en":"You hear something"},
+      "check": {"goal":"heard"}
+    }
+  ],
+  "quiz": [
+    {
+      "q": {"de":"Ein Schritt hat eine Chance von 50 %. Was bedeutet das?","en":"A step has a chance of 50 %. What does that mean?"},
+      "options": [
+        {"de":"Er spielt nur halb so laut","en":"It plays at half volume"},
+        {"de":"Er spielt bei etwa jeder zweiten Wiederholung; der Zufall ist festgelegt und im Export gleich","en":"It plays on about every second repeat; the dice are fixed and the same in the export"},
+        {"de":"Er spielt immer, aber um 50 % verschoben","en":"It always plays, but shifted by 50 %"}
+      ],
+      "correct": 1
+    },
+    {
+      "q": {"de":"Die Kick hat 16 Schritte, die Hat 15. Wann treffen beide wieder zusammen?","en":"The Kick has 16 steps, the Hat 15. When do they line up again?"},
+      "options": [
+        {"de":"Nach 31 Schritten","en":"After 31 steps"},
+        {"de":"Nach 240 Schritten, also 15 Takten","en":"After 240 steps, i.e. 15 bars"},
+        {"de":"Nie","en":"Never"}
+      ],
+      "correct": 1
+    },
+    {
+      "q": {"de":"Was macht RANDOM mit dem Ziel „Tonhöhe (in der Tonart)“?","en":"What does RANDOM do with the target “Pitch (in key)”?"},
+      "options": [
+        {"de":"Er würfelt ganze Tonleiterstufen, sodass jeder Ton in der Tonart bleibt","en":"It rolls whole scale steps, so every note stays in the key"},
+        {"de":"Er verstimmt die Töne stufenlos","en":"It detunes the notes continuously"},
+        {"de":"Er ändert das Tempo","en":"It changes the tempo"}
+      ],
+      "correct": 0
+    }
+  ],
+  "badge": {"de":"Songbauer","en":"Song builder"}
+}

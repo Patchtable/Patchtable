@@ -1,0 +1,201 @@
+{
+  "id": "pf-delay-reverb",
+  "level": "beginner",
+  "chapter": "pucks-fx",
+  "kind": "lesson",
+  "title": {
+    "de": "Delay und Reverb",
+    "en": "Delay and reverb"
+  },
+  "minutes": 9,
+  "intro": {
+    "de": "Das DELAY wiederholt, was du spielst: ein Echo im Takt. Der REVERB legt einen Raum um den Klang. Hängen beide hintereinander, geht erst das Echo durch den Hall. Du lernst Zeit, Feedback, Anteil und Dämpfung kennen.",
+    "en": "The DELAY repeats what you play: an echo in time. The REVERB puts a room around the sound. If both are chained, the echo goes through the reverb first. You learn time, feedback, amount and damping."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Der Bass läuft schon durch ein Delay. Starte den Takt und höre das Echo.",
+        "en": "The bass already runs through a delay. Start the beat and listen to the echo."
+      },
+      "highlight": "play",
+      "goals": [
+        0
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des Delays heißt „Zeit“. Er rastet auf Notenwerte ein: 1/16, 1/8, 1/8 punktiert, 1/4, 1/4 punktiert und 1/2. Drehe ihn auf über 90 %, den längsten Abstand (1/2).",
+        "en": "The rim of the delay is called “Time”. It snaps to note values: 1/16, 1/8, dotted 1/8, 1/4, dotted 1/4 and 1/2. Turn it above 90 %, the longest spacing (1/2)."
+      },
+      "hint": {
+        "de": "Weil die Zeit an Notenwerten hängt, bleibt das Echo im Takt, auch wenn du das Tempo änderst.",
+        "en": "Because the time follows note values, the echo stays in time even if you change the tempo."
+      },
+      "goals": [
+        2
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Feedback“: Er bestimmt, wie oft sich das Echo selbst wiederholt. Drehe ihn auf mindestens 70 %, dann klingen mehr Wiederholungen nach.",
+        "en": "The outer ring is called “Feedback”: it sets how often the echo repeats itself. Turn it to at least 70 % and more repeats ring out."
+      },
+      "goals": [
+        3
+      ]
+    },
+    {
+      "text": {
+        "de": "Schiebe den REVERB in die Mitte des Tisches, zwischen Delay und Master, aber noch in Reichweite des Delays. So entsteht die Kette Bass, Delay, Reverb, Master.",
+        "en": "Move the REVERB towards the middle of the table, between delay and master, but still within the delay’s range. This makes the chain bass, delay, reverb, master."
+      },
+      "hint": {
+        "de": "Wähle das Delay an, dann siehst du seinen Kreis. Die Reihenfolge zählt: Liegt der Hall hinter dem Delay, bekommt das Echo Hall. Liegt er davor, wird der Hall selbst zum Echo.",
+        "en": "Select the delay to see its circle. Order matters: if the reverb sits after the delay, the echo gets reverb. If it sits before, the reverb itself becomes echoed."
+      },
+      "goals": [
+        1
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Rand des Reverbs heißt „Anteil“: wie viel Hall dem Klang beigemischt wird. Drehe ihn auf mindestens 70 %.",
+        "en": "The rim of the reverb is called “Amount”: how much reverb is mixed into the sound. Turn it to at least 70 %."
+      },
+      "goals": [
+        4
+      ]
+    },
+    {
+      "text": {
+        "de": "Der Außenring heißt „Dämpfung“: Er nimmt dem Hall Höhen weg, der Hall wird weicher und dunkler. Drehe ihn auf mindestens 70 % und vergleiche mit einer niedrigen Einstellung.",
+        "en": "The outer ring is called “Damping”: it takes the highs out of the reverb, so it gets softer and darker. Turn it to at least 70 % and compare with a low setting."
+      },
+      "goals": [
+        5
+      ]
+    }
+  ],
+  "start": {
+    "v": 4,
+    "key": 0,
+    "scale": "minPent",
+    "prog": "off",
+    "master": {
+      "a": 0.4,
+      "b": 0.8,
+      "c": 0
+    },
+    "pucks": [
+      {
+        "type": "kick",
+        "x": 0,
+        "y": 330,
+        "a": 0.2,
+        "b": 0.4,
+        "c": 0.5,
+        "level": 0.8,
+        "mute": false,
+        "steps": "1000100010001000"
+      },
+      {
+        "type": "bass",
+        "x": -330,
+        "y": 140
+      },
+      {
+        "type": "delay",
+        "x": -200,
+        "y": 140,
+        "a": 0.5,
+        "b": 0.45
+      },
+      {
+        "type": "reverb",
+        "x": 330,
+        "y": -200,
+        "a": 0.5,
+        "b": 0.4
+      }
+    ]
+  },
+  "goals": [
+    {
+      "text": {
+        "de": "Der Takt läuft",
+        "en": "The beat is running"
+      },
+      "check": {
+        "goal": "playing"
+      }
+    },
+    {
+      "text": {
+        "de": "Die Kette Bass, Delay, Reverb, Master steht",
+        "en": "The chain bass, delay, reverb, master is in place"
+      },
+      "check": {
+        "goal": "chain",
+        "types": [
+          "bass",
+          "delay",
+          "reverb",
+          "master"
+        ]
+      }
+    },
+    {
+      "text": {
+        "de": "Die Zeit des Delays steht über 90 %",
+        "en": "The delay time is above 90 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "delay",
+        "which": "a",
+        "min": 0.9
+      }
+    },
+    {
+      "text": {
+        "de": "Das Feedback des Delays steht auf mindestens 70 %",
+        "en": "The delay feedback is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "delay",
+        "which": "b",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Der Anteil des Reverbs steht auf mindestens 70 %",
+        "en": "The reverb amount is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "reverb",
+        "which": "a",
+        "min": 0.7
+      }
+    },
+    {
+      "text": {
+        "de": "Die Dämpfung des Reverbs steht auf mindestens 70 %",
+        "en": "The reverb damping is at least 70 %"
+      },
+      "check": {
+        "goal": "param",
+        "puck": "reverb",
+        "which": "b",
+        "min": 0.7
+      }
+    }
+  ],
+  "badge": {
+    "de": "Echo und Raum",
+    "en": "Echo and room"
+  }
+}

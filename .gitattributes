@@ -1,0 +1,6 @@
+# Skripte und Paketvorlagen müssen unter Linux mit LF-Zeilenenden laufen, auch wenn sie auf Windows ausgecheckt wurden
+*.sh text eol=lf
+PKGBUILD text eol=lf
+*.yml text eol=lf
+*.icns binary
+*.ico binary

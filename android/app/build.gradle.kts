@@ -98,7 +98,7 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.core:core:1.15.0")
     // GameActivity 4.x matches android-activity 0.6 (Cargo.lock). Prefab stays OFF: the native side brings android-activity along itself.
-    implementation("androidx.games:games-activity:4.4.0")
+    implementation("androidx.games:games-activity:4.4.2")
 }
 
 // ---------------------------------------------------------------------------------------------------------------------

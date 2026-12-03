@@ -48,7 +48,7 @@ windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Graphic
 # "links" and "clipboard": without this feature egui's open_url does nothing (links in the menu "Help → Website", "Download" …)
 eframe = { version = "0.37", default-features = false, features = ["x11", "wayland", "accesskit", "links", "clipboard"] }
 rfd = "0.18"
-midir = "0.10"
+midir = "0.11"
 
 # Android tablets: GameActivity (on-screen keyboard via GameTextInput, unlike NativeActivity).
 # The entry function `android_main` lives in the crate `pt-android` (cdylib); the whole app logic is here.

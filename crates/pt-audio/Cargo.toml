@@ -19,7 +19,7 @@ arc-swap = "1"
 
 # midir has no Android driver; there `midi_backend` replaces it (see docs/ANDROID.md)
 [target.'cfg(not(target_os = "android"))'.dependencies]
-midir = "0.10"
+midir = "0.11"
 
 # Multi-core operation: worker threads of the pool get high priority on Windows / MMCSS "Pro Audio"
 [target.'cfg(windows)'.dependencies]

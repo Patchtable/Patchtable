@@ -98,7 +98,7 @@ The hardware figures are recommendations, not measured limits. Samples and VST3 
   </tr>
   <tr>
     <td width="50%"><img alt="Welcome window" src="docs/images/willkommen.png"><br><sub><b>Welcome:</b> choose language and view level, load a template or start the tour</sub></td>
-    <td width="50%"><img alt="Settings, Network page" src="docs/images/einstellungen.png"><br><sub><b>Settings:</b> audio, MIDI, paths, appearance, network, saving</sub></td>
+    <td width="50%"><img alt="Settings, Audio page" src="docs/images/einstellungen.png"><br><sub><b>Settings:</b> audio, MIDI, paths, appearance, network, saving</sub></td>
   </tr>
 </table>
 

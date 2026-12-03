@@ -290,7 +290,8 @@ Bugs, ideas and pull requests are welcome: [CONTRIBUTING.md](CONTRIBUTING.md) de
 - [CHANGELOG.md](CHANGELOG.md) – changes
 
 ## AI DISCLAIMER
-This tool and it's website is vibe-coded with Claude Sonnet 5.5 and Claude Opus 5.5!
+Patchtable was developed with substantial assistance from AI coding tools(Claude Sonnet 5.5 and Claude Opus 5.5). We want to be completely transparent about that.
+The concept, architecture, technical direction and development decisions are our own. We used AI as a coding assistant throughout implementation.
 
 ## License
 

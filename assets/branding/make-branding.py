@@ -59,10 +59,10 @@ def banner(dark):
     size = 104
     p1, x1 = text_path(REG, 'Patch', size, 56, 168, -0.03)
     p2, x2 = text_path(SEMI, 'table', size, x1, 168, -0.03)
-    t1, _ = text_path(REG, 'Der virtuelle Musiktisch', 30, 60, 222)
-    t2, _ = text_path(REG, 'Pucks legen, drehen, verbinden – der Klang entsteht aus ihrer Nachbarschaft.', 19, 60, 268)
+    t1, _ = text_path(REG, 'The virtual music table', 30, 60, 222)
+    t2, _ = text_path(REG, 'Place, turn and connect pucks – the sound comes from their neighbourhood.', 19, 60, 268)
     pk = pucks().replace('__PUCKFILL__', puckfill).replace('__RING__', ring)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Patchtable – der virtuelle Musiktisch">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Patchtable – the virtual music table">
   <defs>
     <radialGradient id="g" cx="78%" cy="50%" r="80%"><stop offset="0" stop-color="{bg0}"/><stop offset="1" stop-color="{bg1}"/></radialGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="{line}" stroke-width="1"/></pattern>
@@ -86,4 +86,4 @@ if __name__ == '__main__':
     open(os.path.join(HERE, 'logo.svg'), 'w', encoding='utf-8').write(s)
     for dark, name in ((True, 'banner-dark.svg'), (False, 'banner-light.svg')):
         open(os.path.join(HERE, name), 'w', encoding='utf-8').write(banner(dark))
-    print('geschrieben: logo.svg, banner-dark.svg, banner-light.svg')
+    print('written: logo.svg, banner-dark.svg, banner-light.svg')

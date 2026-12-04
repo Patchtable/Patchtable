@@ -10,7 +10,7 @@
 [![Latest version](https://img.shields.io/github/v/release/Patchtable/Patchtable?label=Version&color=4d7cff&labelColor=141926)](https://github.com/Patchtable/Patchtable/releases/latest)
 [![License GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-4d7cff?labelColor=141926)](LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/Patchtable/Patchtable/ci.yml?branch=main&label=CI&labelColor=141926)](https://github.com/Patchtable/Patchtable/actions/workflows/ci.yml)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux%20%C2%B7%20Android-4d7cff?labelColor=141926)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux%20%C2%B7%20Android-4d7cff?labelColor=141926&label=Platforms)
 ![Rust 1.95+](https://img.shields.io/badge/Rust-1.95%2B-4d7cff?labelColor=141926&logo=rust&logoColor=white)
 ![Beta](https://img.shields.io/badge/Status-Beta-ffb84d?labelColor=141926)
 

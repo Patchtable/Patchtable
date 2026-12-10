@@ -23,7 +23,7 @@ anyhow.workspace = true
 log.workspace = true
 base64.workspace = true
 crc32fast.workspace = true
-eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts", "persistence"] }
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "persistence"] }
 egui = { version = "0.37", default-features = false }
 dirs = "7"
 image = { version = "0.25", default-features = false, features = ["png"] }

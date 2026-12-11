@@ -86,6 +86,8 @@ pub struct App {
     pub settings_dirty: bool,
     pub blend: Option<Blend>,
     pub song_playing: bool,
+    /// the running WAV recording was started with "Record song" (ends together with the song)
+    pub song_rec: bool,
     pub last_song_bar: i64,
     pub tour_step: usize,
     pub lesson_tick: f64,
@@ -182,7 +184,7 @@ impl App {
             clipboard: None, ach: Default::default(), paste_count: 0, bank: Bank::load(), insp: InspState::default(), side: Default::default(), dlg: Default::default(), lib,
             progress: Progress::load(), runner: Runner::default(), t0: Instant::now(), now: 0.0, dt: 0.016, fps: 0.0, fps_frames: 0, fps_t: 0.0, frames: 0, pos: Position::default(), meters: Meters::default(),
             sim_t: 0.0, recording_wav: false, tap_times: vec![], fullscreen: false, preview: None, shot_for: None, last_shot: -100.0, last_latest_rev: 0,
-            last_point: 0.0, last_point_rev: 0, last_settings_save: 0.0, settings_dirty: false, blend: None, song_playing: false, last_song_bar: -1, tour_step: 0,
+            last_point: 0.0, last_point_rev: 0, last_settings_save: 0.0, settings_dirty: false, blend: None, song_playing: false, song_rec: false, last_song_bar: -1, tour_step: 0,
             lesson_tick: 0.0, last_title: String::new(), tips: Tips::default(), quit_ok: false, restart_after_exit: None, piano_down: Default::default(), last_pos_step: -1, light, crash_recovered: false, apply_pending_appearance: false, shot_slot: Default::default(),
             hub: None, note_rec: None, chord_label: None, link: EngineLink::default(), instance: None, overload: Default::default(), error_log: vec![], rec_scene: None, editors: Default::default(), cable_kb: None, a11y: Default::default(), a11y_key: (u64::MAX, vec![], false, 0), live: String::new(),
             level_hint: None, level_told: Default::default(), last_change: (0, 0.0), tpl_previews: Default::default(), updates: Default::default(),
@@ -728,7 +730,12 @@ impl App {
         }
     }
     fn toggle_record(&mut self) {
-        if self.recording_wav { self.engine.stop_recording(); self.recording_wav = false; self.ok(tr("Aufnahme beendet")); return; }
+        if self.recording_wav { self.engine.stop_recording(); self.recording_wav = false; self.song_rec = false; self.ok(tr("Aufnahme beendet")); return; }
+        self.start_wav_recording();
+        if !self.engine.playing { self.engine.set_playing(true); }
+    }
+    /// starts the WAV recording (without touching playback)
+    fn start_wav_recording(&mut self) {
         let dir = self.settings.paths.exports_dir();
         let _ = std::fs::create_dir_all(&dir);
         let ts = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_secs()).unwrap_or(0);
@@ -738,7 +745,30 @@ impl App {
         self.rec_scene = if self.settings.saving.scene_in_recording { Some((self.doc.scene.clone(), self.now)) } else { None };
         self.ev("rec_wav");
         if !self.engine.running() { self.warn(tr("Ohne Audio-Gerät wird nichts aufgenommen.")); } else { self.info(format!("{}: {}", tr("Aufnahme läuft"), p.display())); }
-        if !self.engine.playing { self.engine.set_playing(true); }
+    }
+    /// "Record song": plays the song from the start and records it as WAV; without a loop the recording ends together with the song
+    pub fn record_song(&mut self) {
+        if self.song_rec { self.stop_song_rec(); return; }
+        if self.doc.scene.scenes.song.steps.is_empty() { return; }
+        // start from a clean state: pause, go to the start, record, then play
+        self.engine.set_playing(false);
+        self.engine.rewind();
+        self.sim_t = 0.0;
+        self.last_song_bar = -1;
+        if !self.recording_wav { self.start_wav_recording(); }
+        self.song_rec = true;
+        self.song_playing = true;
+        self.engine.set_playing(true);
+        self.ev("song_play");
+    }
+    /// stops a song recording started with `record_song` together with the song playback
+    pub fn stop_song_rec(&mut self) {
+        if !self.song_rec { return; }
+        self.song_rec = false;
+        self.song_playing = false;
+        self.last_song_bar = -1;
+        if self.engine.playing { self.engine.set_playing(false); }
+        if self.recording_wav { self.engine.stop_recording(); self.recording_wav = false; self.ok(tr("Aufnahme beendet")); }
     }
 
     // ------------------------------------------------------------------ Szenen
@@ -802,6 +832,7 @@ impl App {
         self.engine.set_playing(false);
         self.engine.rewind();
         self.sim_t = 0.0;
+        self.song_rec = false;
         if self.recording_wav { self.engine.stop_recording(); self.recording_wav = false; }
         if self.note_rec.is_some() { self.stop_note_rec(); }
         if self.side.recording() { self.side.motion_toggle(&mut self.doc, self.now); }

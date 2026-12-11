@@ -9,6 +9,9 @@ updates:
       interval: weekly
     open-pull-requests-limit: 5
     groups:
+      # eframe and egui must always move together (eframe 0.38 with egui 0.37 does not compile)
+      egui:
+        patterns: ["eframe", "egui"]
       # Kleine Versionssprünge gesammelt, damit nicht jede Woche zwanzig PRs entstehen
       minor-and-patch:
         update-types: ["minor", "patch"]
@@ -21,3 +24,8 @@ updates:
     directory: "/android"
     schedule:
       interval: weekly
+    ignore:
+      # A new major version of the Android Gradle plugin also needs a newer Gradle wrapper (AGP 9.5 needs Gradle >= 9.6)
+      # and DSL migration. CI does not run Gradle, so such a PR would pass but break the local APK build. Upgrade by hand.
+      - dependency-name: "com.android.application"
+        update-types: ["version-update:semver-major"]

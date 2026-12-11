@@ -186,13 +186,13 @@ Requirements for ARM64 and Android: ARM64 build tools in the Visual Studio insta
 Result, for example:
 
 ```
-dist\0.1.1\patchtable-0.1.1-windows-x86_64.exe  …windows-x86_64.zip  …windows-aarch64.exe  …windows-aarch64.zip
-dist\0.1.1\patchtable-0.1.1-linux-x86_64.tar.gz  .deb  .rpm  .pkg.tar.zst  .bin  .AppImage  .flatpak
-dist\0.1.1\patchtable-0.1.1-linux-aarch64.tar.gz  .deb  .rpm  .bin  .AppImage
-dist\0.1.1\patchtable-0.1.1-macos-universal.dmg  …macos-universal.zip
-dist\0.1.1\patchtable-0.1.1-android-universal.apk
-dist\0.1.1\play-store\patchtable-0.1.1-android.aab      (only for uploading to the Play Console)
-dist\0.1.1\SHA256SUMS
+dist\0.1.2\patchtable-0.1.2-windows-x86_64.exe  …windows-x86_64.zip  …windows-aarch64.exe  …windows-aarch64.zip
+dist\0.1.2\patchtable-0.1.2-linux-x86_64.tar.gz  .deb  .rpm  .pkg.tar.zst  .bin  .AppImage  .flatpak
+dist\0.1.2\patchtable-0.1.2-linux-aarch64.tar.gz  .deb  .rpm  .bin  .AppImage
+dist\0.1.2\patchtable-0.1.2-macos-universal.dmg  …macos-universal.zip
+dist\0.1.2\patchtable-0.1.2-android-universal.apk
+dist\0.1.2\play-store\patchtable-0.1.2-android.aab      (only for uploading to the Play Console)
+dist\0.1.2\SHA256SUMS
 ```
 
 The folder has exactly the file names of the release scheme: it can be turned into the signed `releases.json` with `node tools\release.js --downloads dist\<version> --sign-key …` (website project) and attached to the GitHub release with `gh release create` (RELEASE.md). The script changes nothing outside `target\`, `android\app\build` and `dist\`. It no longer uses WSL (section 4 remains as an alternative without VMs).

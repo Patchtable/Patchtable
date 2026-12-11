@@ -233,7 +233,7 @@ fn style_for(cfg: &Cfg) -> Style {
     v.window_fill = p.panel;
     v.extreme_bg_color = p.well;
     v.faint_bg_color = alpha(p.line, 0.35);
-    v.code_bg_color = p.well;
+    v.code.bg_color = p.well;
     v.window_corner_radius = CornerRadius::same(20);
     v.menu_corner_radius = CornerRadius::same(16);
     v.window_stroke = Stroke::new(1.0, p.line_strong);

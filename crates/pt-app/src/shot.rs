@@ -3,7 +3,7 @@ use egui::{ColorImage, Rect};
 
 /// Crop a rectangle (in points) from a full-screen screenshot, downscale to at most `max_w` pixels wide, encode as PNG.
 pub fn crop_png(img: &ColorImage, rect: Rect, ppp: f32, max_w: u32) -> Option<Vec<u8>> {
-    let [w, h] = img.size;
+    let [w, h] = img.size();
     if w == 0 || h == 0 { return None; }
     let x0 = ((rect.min.x * ppp).round().max(0.0) as usize).min(w.saturating_sub(1));
     let y0 = ((rect.min.y * ppp).round().max(0.0) as usize).min(h.saturating_sub(1));
@@ -13,7 +13,7 @@ pub fn crop_png(img: &ColorImage, rect: Rect, ppp: f32, max_w: u32) -> Option<Ve
     let mut buf = image::RgbaImage::new(cw as u32, ch as u32);
     for y in 0..ch {
         for x in 0..cw {
-            let c = img.pixels[(y0 + y) * w + (x0 + x)];
+            let c = img.pixels()[(y0 + y) * w + (x0 + x)];
             buf.put_pixel(x as u32, y as u32, image::Rgba([c.r(), c.g(), c.b(), 255]));
         }
     }

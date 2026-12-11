@@ -50,8 +50,8 @@ android {
         minSdk = 26        // Android 8.0: AAudio (niedrige Latenz), Adaptive Icons
         targetSdk = 36     // Since 2026-08-31 Google Play requires at least Android 16 (API 36) for new apps and updates
         // Release build (CI): -PversionName=<version> -PversionCode=<sequential number>; without them, the values for local test builds are used
-        versionCode = (findProperty("versionCode") as String?)?.toIntOrNull() ?: 2
-        versionName = (findProperty("versionName") as String?) ?: "0.1.1"
+        versionCode = (findProperty("versionCode") as String?)?.toIntOrNull() ?: 3
+        versionName = (findProperty("versionName") as String?) ?: "0.1.2"
         ndk {
             abiFilters += configuredAbiFilters
         }
@@ -94,7 +94,7 @@ android {
 }
 
 dependencies {
-    implementation(platform("org.jetbrains.kotlin:kotlin-bom:1.8.22"))
+    implementation(platform("org.jetbrains.kotlin:kotlin-bom:2.5.0"))
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.core:core:1.15.0")
     // GameActivity 4.x matches android-activity 0.6 (Cargo.lock). Prefab stays OFF: the native side brings android-activity along itself.

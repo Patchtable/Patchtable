@@ -1,6 +1,6 @@
 # Installing Patchtable
 
-This guide covers **Patchtable 0.1.1 (Beta)** on Windows, macOS, Linux and Android. Deutsch: [INSTALL.de.md](INSTALL.de.md).
+This guide covers **Patchtable 0.1.2 (Beta)** on Windows, macOS, Linux and Android. Deutsch: [INSTALL.de.md](INSTALL.de.md).
 
 The ready-made builds are on the **[GitHub releases page](https://github.com/Patchtable/Patchtable/releases/latest)** and on the download page of [patchtable.net](https://patchtable.net). To build from source, see [BUILD.md](../BUILD.md).
 
@@ -29,7 +29,7 @@ Further notes: no minimum CPU model has been measured; the figures above are rec
 
 ## Which file do I need?
 
-All files are named `patchtable-<version>-<system>-<architecture>.<extension>`, for example `patchtable-0.1.1-windows-x86_64.exe`.
+All files are named `patchtable-<version>-<system>-<architecture>.<extension>`, for example `patchtable-0.1.2-windows-x86_64.exe`.
 
 | System | File | Note |
 |---|---|---|
@@ -41,7 +41,7 @@ All files are named `patchtable-<version>-<system>-<architecture>.<extension>`, 
 
 ## Windows
 
-1. Download `patchtable-0.1.1-windows-x86_64.exe` (or the `.zip`) from the download page.
+1. Download `patchtable-0.1.2-windows-x86_64.exe` (or the `.zip`) from the download page.
 2. Put the file in a folder where it can stay, for example `C:\Program Files\Patchtable` or `C:\Users\<name>\Patchtable`. For the `.zip`: right-click → *Extract All …*.
 3. Start `patchtable.exe` with a double-click. Optional: right-click → *Pin to Start*, or put a shortcut on the desktop.
 4. **SmartScreen:** On first start Windows may say “Windows protected your PC”, because the file is new and rarely downloaded. Click *More info* → *Run anyway*. If you want to check first, compare the checksum (see below).
@@ -50,7 +50,7 @@ All files are named `patchtable-<version>-<system>-<architecture>.<extension>`, 
 
 ## macOS
 
-1. Download `patchtable-0.1.1-macos-universal.dmg`.
+1. Download `patchtable-0.1.2-macos-universal.dmg`.
 2. Open the `.dmg` and drag **Patchtable** into the *Applications* folder.
 3. **First start:** The app is not notarized by Apple, so macOS blocks the first launch (“cannot be opened”). To allow it:
    - **macOS 14 and older:** right-click (or Ctrl-click) *Patchtable* → *Open* → click *Open* again in the dialog. Once is enough.
@@ -90,7 +90,7 @@ curl -fsSL https://raw.githubusercontent.com/Patchtable/Patchtable/main/install.
 |---|---|
 | `--system` | system-wide with your distribution's package (`.deb` on Debian/Ubuntu/Mint, `.rpm` on Fedora/openSUSE, the package on Arch/Manjaro); asks for `sudo`. Without a matching package: the archive into `/usr/local`. |
 | `--deb`, `--rpm`, `--pacman`, `--tar`, `--appimage`, `--bin` | use exactly this format. `--appimage` and `--bin` put the file into `~/.local/bin`. |
-| `--version 0.1.1` | a specific version instead of the latest |
+| `--version 0.1.2` | a specific version instead of the latest |
 | `--install-deps` | install missing system libraries through the package manager |
 | `--uninstall` | remove Patchtable again (with `--system` also the system package) |
 | `--dry-run` | only show what would happen |
@@ -104,14 +104,14 @@ Then: find Patchtable in the application menu or type `patchtable` in a terminal
 
 | Distribution | File | Install |
 |---|---|---|
-| Debian, Ubuntu, Linux Mint, Pop!_OS … | `patchtable-0.1.1-linux-x86_64.deb` | `sudo apt install ./patchtable-0.1.1-linux-x86_64.deb` |
-| Fedora, RHEL, Rocky, Alma, Nobara | `patchtable-0.1.1-linux-x86_64.rpm` | `sudo dnf install ./patchtable-0.1.1-linux-x86_64.rpm` |
-| openSUSE | `patchtable-0.1.1-linux-x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./patchtable-0.1.1-linux-x86_64.rpm` |
-| Arch, Manjaro, EndeavourOS, CachyOS | `patchtable-0.1.1-linux-x86_64.pkg.tar.zst` | `sudo pacman -U patchtable-0.1.1-linux-x86_64.pkg.tar.zst` |
-| any other distribution | `patchtable-0.1.1-linux-x86_64.tar.gz` | `tar xzf patchtable-0.1.1-linux-x86_64.tar.gz && cd patchtable-0.1.1-linux-x86_64 && ./install.sh` |
-| no installation | `patchtable-0.1.1-linux-x86_64.AppImage` | `chmod +x patchtable-0.1.1-linux-x86_64.AppImage && ./patchtable-0.1.1-linux-x86_64.AppImage` |
-| Flatpak (also ChromeOS) | `patchtable-0.1.1-linux-x86_64.flatpak` | `flatpak install --user ./patchtable-0.1.1-linux-x86_64.flatpak`, run with `flatpak run net.patchtable.Patchtable` |
-| just the program | `patchtable-0.1.1-linux-x86_64.bin` | `chmod +x patchtable-0.1.1-linux-x86_64.bin && ./patchtable-0.1.1-linux-x86_64.bin` |
+| Debian, Ubuntu, Linux Mint, Pop!_OS … | `patchtable-0.1.2-linux-x86_64.deb` | `sudo apt install ./patchtable-0.1.2-linux-x86_64.deb` |
+| Fedora, RHEL, Rocky, Alma, Nobara | `patchtable-0.1.2-linux-x86_64.rpm` | `sudo dnf install ./patchtable-0.1.2-linux-x86_64.rpm` |
+| openSUSE | `patchtable-0.1.2-linux-x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./patchtable-0.1.2-linux-x86_64.rpm` |
+| Arch, Manjaro, EndeavourOS, CachyOS | `patchtable-0.1.2-linux-x86_64.pkg.tar.zst` | `sudo pacman -U patchtable-0.1.2-linux-x86_64.pkg.tar.zst` |
+| any other distribution | `patchtable-0.1.2-linux-x86_64.tar.gz` | `tar xzf patchtable-0.1.2-linux-x86_64.tar.gz && cd patchtable-0.1.2-linux-x86_64 && ./install.sh` |
+| no installation | `patchtable-0.1.2-linux-x86_64.AppImage` | `chmod +x patchtable-0.1.2-linux-x86_64.AppImage && ./patchtable-0.1.2-linux-x86_64.AppImage` |
+| Flatpak (also ChromeOS) | `patchtable-0.1.2-linux-x86_64.flatpak` | `flatpak install --user ./patchtable-0.1.2-linux-x86_64.flatpak`, run with `flatpak run net.patchtable.Patchtable` |
+| just the program | `patchtable-0.1.2-linux-x86_64.bin` | `chmod +x patchtable-0.1.2-linux-x86_64.bin && ./patchtable-0.1.2-linux-x86_64.bin` |
 
 On ARM machines (Raspberry Pi 4/5 with a 64-bit system, ARM laptops) the file name says `aarch64` instead of `x86_64`; the Arch package exists for x86_64 only.
 
@@ -123,12 +123,12 @@ On a regular desktop everything is already there. Only the C library and ALSA (`
 
 ## Android
 
-1. Download `patchtable-0.1.1-android-universal.apk` to the tablet (or download it on a computer and copy it over).
+1. Download `patchtable-0.1.2-android-universal.apk` to the tablet (or download it on a computer and copy it over).
 2. Open the file in a file manager or from the browser's downloads. Android asks for permission to **install apps from this source** (depending on the version: *Settings → Apps → Special app access → Install unknown apps*). Allow it for the browser or file manager you are using.
 3. Tap *Install*. If “Google Play Protect” warns about an unknown app, that is normal for apps from outside the Play Store; choose *Install anyway*.
 4. Start *Patchtable* from the app list.
 
-Via USB with `adb` (Developer options → USB debugging): `adb install -r patchtable-0.1.1-android-universal.apk`.
+Via USB with `adb` (Developer options → USB debugging): `adb install -r patchtable-0.1.2-android-universal.apk`.
 
 The interface is meant for tablets (shortest screen side 600 dp or more); the same APK runs on Chromebooks. Folders and specifics on Android: [ANDROID.md](ANDROID.md). The Android version has no VST3 plugins.
 
@@ -137,7 +137,7 @@ The interface is meant for tablets (shortest screen side 600 dp or more); the sa
 Every release includes a `SHA256SUMS` file. To check a download:
 
 - **Linux, macOS:** `sha256sum -c SHA256SUMS --ignore-missing` (macOS: `shasum -a 256 -c SHA256SUMS --ignore-missing`), in the folder with the file.
-- **Windows (PowerShell):** `Get-FileHash .\patchtable-0.1.1-windows-x86_64.exe -Algorithm SHA256`; the value must match the line in `SHA256SUMS`.
+- **Windows (PowerShell):** `Get-FileHash .\patchtable-0.1.2-windows-x86_64.exe -Algorithm SHA256`; the value must match the line in `SHA256SUMS`.
 
 The packages are not signed by a certificate authority; the checksum shows that the file is complete and unmodified. The Linux script `install.sh` checks it automatically.
 

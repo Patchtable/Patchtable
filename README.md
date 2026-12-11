@@ -36,7 +36,7 @@ Patchtable is a virtual music table inspired by the Reactable. You place **pucks
 - **Free software** under GPL-3.0-or-later.
 
 > [!NOTE]
-> **Beta.** Patchtable 0.1.1 is a beta version for trying things out. There may be bugs, crashes and changes, including to the file format. Keep important tables as files as well, and report problems via *Help → Report a problem …* or as an [issue](https://github.com/Patchtable/Patchtable/issues/new/choose).
+> **Beta.** Patchtable 0.1.2 is a beta version for trying things out. There may be bugs, crashes and changes, including to the file format. Keep important tables as files as well, and report problems via *Help → Report a problem …* or as an [issue](https://github.com/Patchtable/Patchtable/issues/new/choose).
 
 The program's interface is available in German and English. The user manual exists in both languages: [English](docs/HILFE-EN.md) · [Deutsch](docs/HILFE-DE.md).
 
@@ -75,7 +75,7 @@ With options, for example system-wide using your distribution's package (`.deb`,
 curl -fsSL https://raw.githubusercontent.com/Patchtable/Patchtable/main/install.sh | sh -s -- --system
 ```
 
-More options: `--version 0.1.1`, `--appimage`, `--bin`, `--install-deps`, `--uninstall`, `--dry-run` (see `sh install.sh --help`). If you want to read the script first, download it and start it with `sh install.sh`.
+More options: `--version 0.1.2`, `--appimage`, `--bin`, `--install-deps`, `--uninstall`, `--dry-run` (see `sh install.sh --help`). If you want to read the script first, download it and start it with `sh install.sh`.
 
 ## System requirements
 
@@ -217,7 +217,7 @@ Packages (`.deb`, `.rpm`, AppImage, Flatpak, macOS app, Android bundle), univers
 
 ```
 Patchtable/
-  Cargo.toml            Workspace (version 0.1.1, license GPL-3.0-or-later)
+  Cargo.toml            Workspace (version 0.1.2, license GPL-3.0-or-later)
   README.md  BUILD.md  CHANGELOG.md  CONTRIBUTING.md  SECURITY.md  LICENSE
   install.sh            Linux installer (wget/curl one-liner)
   assets/               puck-catalog.json (catalogue of puck types), icon.svg, branding/ (logo, banner)

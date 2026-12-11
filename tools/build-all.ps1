@@ -57,12 +57,24 @@ function Step($name, [scriptblock]$body) {
     else { $Results[$name] = @("ok", "$note"); Write-Host "== $name fertig" -ForegroundColor Green }
   } catch { $Results[$name] = @("FEHLER", "$_"); Write-Host "== $name FEHLGESCHLAGEN: $_" -ForegroundColor Red }
 }
+# Cargo's real output folder (honours CARGO_TARGET_DIR and build.target-dir); fallback: <repo>\target
+function Get-TargetDir {
+  try {
+    $meta = & cargo metadata --format-version 1 --no-deps 2>$null | Out-String | ConvertFrom-Json
+    if ($meta.target_directory) { return [string]$meta.target_directory }
+  } catch { }
+  if ($env:CARGO_TARGET_DIR) { return [IO.Path]::GetFullPath((Join-Path $Root $env:CARGO_TARGET_DIR)) }
+  return (Join-Path $Root "target")
+}
 # machine type from the PE header: 8664 = x64, AA64 = ARM64 (so that no wrong exe ends up under the wrong name)
 function Get-PeMachine($path) {
-  $fs = [IO.File]::OpenRead($path)
+  # .NET resolves relative paths against the process directory, not the PowerShell location: always pass a full path
+  $fs = [IO.File]::OpenRead((Resolve-Path -LiteralPath $path).Path)
   try { $b = New-Object byte[] 4096; [void]$fs.Read($b, 0, 4096); $pe = [BitConverter]::ToInt32($b, 0x3C); return ('{0:X4}' -f [BitConverter]::ToUInt16($b, $pe + 4)) } finally { $fs.Dispose() }
 }
 function Pack-Windows($arch, $exe, $want) {
+  if (-not (Test-Path -LiteralPath $exe)) { throw "Programmdatei nicht gefunden: $exe (cargo build lief durch, legt sie aber woanders ab?)" }
+  $exe = (Resolve-Path -LiteralPath $exe).Path
   $m = Get-PeMachine $exe
   if ($m -ne $want) { throw "$exe hat den Maschinentyp $m (erwartet $want)" }
   $name = "patchtable-$Version-windows-$arch"
@@ -83,7 +95,7 @@ if ($Test -and (Wanted "windows-x86_64")) { Write-Host "== cargo test --workspac
 
 Step "windows-x86_64" {
   Run "cargo" @("build", "--release", "-p", "pt-app", "--locked")
-  Pack-Windows "x86_64" "target\release\patchtable.exe" "8664"
+  Pack-Windows "x86_64" (Join-Path (Get-TargetDir) "release\patchtable.exe") "8664"
 }
 
 Step "windows-aarch64" {
@@ -113,7 +125,7 @@ Step "windows-aarch64" {
   } finally {
     $env:PATH = $oldPath; $env:CC_aarch64_pc_windows_msvc = $oldCc
   }
-  Pack-Windows "aarch64" "target\aarch64-pc-windows-msvc\release\patchtable.exe" "AA64"
+  Pack-Windows "aarch64" (Join-Path (Get-TargetDir) "aarch64-pc-windows-msvc\release\patchtable.exe") "AA64"
 }
 
 Step "android" {

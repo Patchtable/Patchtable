@@ -434,9 +434,15 @@ impl App {
                     self.last_song_bar = -1;
                     if self.song_playing { self.queue.push(Action::Rewind); if !self.engine.playing { self.queue.push(Action::TogglePlay); } self.ev("song_play"); }
                     // "Stop song" also stops playback (not only the progress through the steps)
+                    else if self.song_rec { self.stop_song_rec(); self.ev("song_stop"); }
                     else if self.engine.playing { self.queue.push(Action::TogglePlay); self.ev("song_stop"); }
                 }
                 dim(ui, &format!("{} {}", self.doc.scene.scenes.song.total_bars(), tr("Takte")));
+            });
+            ui.horizontal(|ui| {
+                let can = !self.doc.scene.scenes.song.steps.is_empty() && (!self.song_playing || self.song_rec);
+                let label = if self.song_rec { tr("Song-Aufnahme stoppen") } else { tr("Song aufnehmen") };
+                if ui.add_enabled(can, egui::Button::new(label)).on_hover_text(tr("Spielt den Song von vorn und nimmt ihn als WAV auf. Ohne Schleife endet die Aufnahme mit dem Song.")).clicked() { self.record_song(); }
             });
         }
     }

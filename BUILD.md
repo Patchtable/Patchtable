@@ -80,7 +80,7 @@ cargo build --release -p pt-app   # builds the single program file patchtable
 6. **Creating the release files by hand** (`<arch>` = `x86_64` or `aarch64`), PowerShell in the project folder:
 
    ```
-   $v = "0.1.1"; $arch = "x86_64"; $name = "patchtable-$v-windows-$arch"
+   $v = "0.1.2"; $arch = "x86_64"; $name = "patchtable-$v-windows-$arch"
    New-Item -ItemType Directory -Force out | Out-Null
    Copy-Item target\release\patchtable.exe "out\$name.exe"
    New-Item -ItemType Directory -Force "out\stage\$name" | Out-Null
@@ -149,7 +149,7 @@ Ready-made packages for all common distributions and what Patchtable needs at ru
 All scripts are in `tools/ci/`, take the finished program file (`cargo build --release -p pt-app`) and write to `<output folder>`; they detect the machine's architecture (`uname -m`: `x86_64` or `aarch64`) and put it into the file name. Always call them from the project folder:
 
 ```
-V=0.1.1
+V=0.1.2
 tools/ci/package-linux.sh          $V target/release/patchtable out     # tar.gz with install.sh (any distribution)
 tools/ci/package-linux-deb.sh      $V target/release/patchtable out     # .deb          (needs dpkg-deb)
 tools/ci/package-linux-rpm.sh      $V target/release/patchtable out     # .rpm          (needs rpmbuild)
@@ -204,10 +204,10 @@ AppImage and Flatpak never replace themselves; the app offers the matching file 
 5. **App bundle, ZIP and DMG with one script** (after the two builds from step 4, without manual `lipo` work):
 
    ```
-   MACOS_MIN_VERSION=10.13 tools/ci/package-macos.sh 0.1.1 out
+   MACOS_MIN_VERSION=10.13 tools/ci/package-macos.sh 0.1.2 out
    ```
 
-   Result: `out/patchtable-0.1.1-macos-universal.dmg` and `.zip` (universal `Patchtable.app`, Info.plist from `docs/packaging/Info.plist.example` with the version and `LSMinimumSystemVersion` set, icon from `assets/icon.svg`). The script only signs with the environment variables `MACOS_CERT_P12_BASE64`, `MACOS_CERT_PASSWORD`, `MACOS_SIGN_IDENTITY` (Developer ID) and only notarises with `MACOS_NOTARY_APPLE_ID`, `MACOS_NOTARY_PASSWORD`, `MACOS_NOTARY_TEAM_ID`; without them it is signed ad hoc. For your own Mac the manual way is enough:
+   Result: `out/patchtable-0.1.2-macos-universal.dmg` and `.zip` (universal `Patchtable.app`, Info.plist from `docs/packaging/Info.plist.example` with the version and `LSMinimumSystemVersion` set, icon from `assets/icon.svg`). The script only signs with the environment variables `MACOS_CERT_P12_BASE64`, `MACOS_CERT_PASSWORD`, `MACOS_SIGN_IDENTITY` (Developer ID) and only notarises with `MACOS_NOTARY_APPLE_ID`, `MACOS_NOTARY_PASSWORD`, `MACOS_NOTARY_TEAM_ID`; without them it is signed ad hoc. For your own Mac the manual way is enough:
 6. **App bundle (`Patchtable.app`) by hand** from the building blocks (Info.plist template: `docs/packaging/Info.plist.example`):
 
    ```
@@ -230,13 +230,13 @@ Detailed guide with troubleshooting: [docs/ANDROID.md](docs/ANDROID.md). Short v
 
    ```
    android/scripts/build.sh debug                                               # APK for trying out (arm64-v8a and x86_64)
-   android/scripts/build.sh release -PrustAbis=arm64-v8a,armeabi-v7a,x86_64,x86 -PversionName=0.1.1 -PversionCode=1   # one APK for all devices
-   android/scripts/build.sh bundle  -PrustAbis=arm64-v8a,armeabi-v7a,x86_64,x86 -PversionName=0.1.1 -PversionCode=1   # .aab for the Play Store
+   android/scripts/build.sh release -PrustAbis=arm64-v8a,armeabi-v7a,x86_64,x86 -PversionName=0.1.2 -PversionCode=1   # one APK for all devices
+   android/scripts/build.sh bundle  -PrustAbis=arm64-v8a,armeabi-v7a,x86_64,x86 -PversionName=0.1.2 -PversionCode=1   # .aab for the Play Store
    ```
 
    Results: `android/app/build/outputs/apk/release/app-release.apk` or `…/bundle/release/app-release.aab`. For the release, rename the APK to `patchtable-<V>-android-universal.apk`.
 3. **Signing:** release and bundle need your own key (`android/keystore.properties`, instructions in ANDROID.md); without it the release build aborts (`-PallowDebugSigning=true` allows the debug key for trying out only).
-4. **Versions:** `-PversionName` (e.g. `0.1.1`) and `-PversionCode` (an integer that must rise with every Play upload). Without them the defaults in `android/app/build.gradle.kts` apply.
+4. **Versions:** `-PversionName` (e.g. `0.1.2`) and `-PversionCode` (an integer that must rise with every Play upload). Without them the defaults in `android/app/build.gradle.kts` apply.
 5. **Platform:** `minSdk` 26 (Android 8.0), `compileSdk`/`targetSdk` 36 (Play Store requirement). Chromebooks: the same APK; a touchscreen is not required in the manifest.
 
 ## Publishing a release
@@ -271,7 +271,7 @@ magick -background none -density 384 assets/icon.svg -resize 1024x1024 icon_1024
 1. *Without code in the project:* after building, with [rcedit](https://github.com/electron/rcedit):
 
    ```
-   rcedit target\release\patchtable.exe --set-icon patchtable.ico --set-version-string ProductName "Patchtable" --set-version-string FileDescription "Patchtable" --set-file-version 0.1.1 --set-product-version 0.1.1
+   rcedit target\release\patchtable.exe --set-icon patchtable.ico --set-version-string ProductName "Patchtable" --set-version-string FileDescription "Patchtable" --set-file-version 0.1.2 --set-product-version 0.1.2
    ```
 2. *Fixed in the build (proposal for the crate `pt-app`, up to its maintainers):* `build.rs` with `embed-resource` and the template `docs/packaging/patchtable.rc.example` (copy it to `crates/pt-app/patchtable.rc` and put `patchtable.ico` next to it):
 

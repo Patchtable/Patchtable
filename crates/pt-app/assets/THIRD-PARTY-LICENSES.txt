@@ -31,7 +31,7 @@ Kotlin-Standardbibliothek (kotlin-bom 1.8.22)
   Copyright (c) JetBrains s.r.o. and Kotlin Programming Language contributors; Lizenz: Apache License 2.0
 Der Text der Apache License 2.0 steht unten (er ist für alle diese Komponenten derselbe).
 
-Rust-Crates (502)
+Rust-Crates (505)
 --------------------
 accesskit 0.25.2 — MIT OR Apache-2.0
 accesskit_atspi_common 0.21.1 — MIT OR Apache-2.0
@@ -50,7 +50,7 @@ android-activity 0.6.1 — MIT OR Apache-2.0
 android-properties 0.2.2 — MIT
 android_log-sys 0.3.2 — MIT OR Apache-2.0
 android_logger 0.14.1 — MIT OR Apache-2.0
-anyhow 1.0.104 — MIT OR Apache-2.0
+anyhow 1.0.105 — MIT OR Apache-2.0
 arboard 3.7.0 — MIT OR Apache-2.0
 arc-swap 1.9.5 — MIT OR Apache-2.0
 arrayvec 0.7.8 — MIT OR Apache-2.0
@@ -114,7 +114,7 @@ coremidi 0.9.2 — MIT
 coremidi-sys 3.2.1 — MIT
 cpal 0.15.3 — Apache-2.0
 cpufeatures 0.2.17 — MIT OR Apache-2.0
-crc32fast 1.5.5 — MIT OR Apache-2.0
+crc32fast 1.5.6 — MIT OR Apache-2.0
 crossbeam-channel 0.5.17 — MIT OR Apache-2.0
 crossbeam-utils 0.8.23 — MIT OR Apache-2.0
 crunchy 0.2.4 — MIT
@@ -131,14 +131,14 @@ dlib 0.5.3 — MIT
 document-features 0.2.12 — MIT OR Apache-2.0
 downcast-rs 1.2.1 — MIT/Apache-2.0
 dpi 0.1.2 — Apache-2.0 AND MIT
-ecolor 0.37.0 — MIT OR Apache-2.0
-eframe 0.37.0 — MIT OR Apache-2.0
-egui 0.37.0 — MIT OR Apache-2.0
-egui-wgpu 0.37.0 — MIT OR Apache-2.0
-egui-winit 0.37.0 — MIT OR Apache-2.0
-egui_glow 0.37.0 — MIT OR Apache-2.0
+ecolor 0.38.0 — MIT OR Apache-2.0
+eframe 0.38.0 — MIT OR Apache-2.0
+egui 0.38.0 — MIT OR Apache-2.0
+egui-wgpu 0.38.0 — MIT OR Apache-2.0
+egui-winit 0.38.0 — MIT OR Apache-2.0
+egui_glow 0.38.0 — MIT OR Apache-2.0
 either 1.19.0 — MIT OR Apache-2.0
-emath 0.37.0 — MIT OR Apache-2.0
+emath 0.38.0 — MIT OR Apache-2.0
 embed-resource 3.0.12 — MIT
 encoding_rs 0.8.44 — (Apache-2.0 OR MIT) AND BSD-3-Clause
 endi 1.1.1 — MIT
@@ -146,8 +146,8 @@ enumflags2 0.7.12 — MIT OR Apache-2.0
 enumflags2_derive 0.7.12 — MIT OR Apache-2.0
 enumn 0.1.14 — MIT OR Apache-2.0
 env_filter 0.1.4 — MIT OR Apache-2.0
-epaint 0.37.0 — MIT OR Apache-2.0
-epaint_default_fonts 0.37.0 — (MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0
+epaint 0.38.0 — MIT OR Apache-2.0
+epaint_default_fonts 0.38.0 — (MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0
 equivalent 1.0.3 — Apache-2.0 OR MIT
 errno 0.3.15 — MIT OR Apache-2.0
 error-code 3.4.0 — BSL-1.0
@@ -158,7 +158,8 @@ extended 0.1.0 — MIT
 fastrand 2.5.0 — Apache-2.0 OR MIT
 fax 0.2.7 — MIT
 fdeflate 0.3.7 — MIT OR Apache-2.0
-fearless_simd 0.4.1 — Apache-2.0 OR MIT
+fearless_simd 1.3.0 — Apache-2.0 OR MIT
+fearless_simd_macros 0.1.0 — Apache-2.0 OR MIT
 find-msvc-tools 0.1.15 — MIT OR Apache-2.0
 fixedbitset 0.5.9 — MIT OR Apache-2.0
 flate2 1.1.11 — MIT OR Apache-2.0
@@ -181,7 +182,7 @@ getrandom 0.2.17 — MIT OR Apache-2.0
 getrandom 0.3.4 — MIT OR Apache-2.0
 getrandom 0.4.3 — MIT OR Apache-2.0
 gl_generator 0.14.0 — Apache-2.0
-glifo 0.3.0 — Apache-2.0 OR MIT
+glifo 0.5.0 — Apache-2.0 OR MIT
 glob 0.3.4 — MIT OR Apache-2.0
 glow 0.17.0 — MIT OR Apache-2.0 OR Zlib
 glutin 0.32.3 — Apache-2.0
@@ -191,7 +192,7 @@ glutin_glx_sys 0.6.1 — Apache-2.0
 glutin_wgl_sys 0.6.1 — Apache-2.0
 guillotiere 0.7.0 — MIT/Apache-2.0
 half 2.7.1 — MIT OR Apache-2.0
-harfrust 0.12.0 — MIT
+harfrust 0.15.0 — MIT
 hashbrown 0.15.5 — MIT OR Apache-2.0
 hashbrown 0.17.1 — MIT OR Apache-2.0
 hermit-abi 0.5.3 — MIT OR Apache-2.0
@@ -322,7 +323,7 @@ quote 1.0.47 — MIT OR Apache-2.0
 r-efi 5.3.0 — MIT OR Apache-2.0 OR LGPL-2.1-or-later
 r-efi 6.0.0 — MIT OR Apache-2.0 OR LGPL-2.1-or-later
 raw-window-handle 0.6.2 — MIT OR Apache-2.0 OR Zlib
-read-fonts 0.41.0 — MIT OR Apache-2.0
+read-fonts 0.46.0 — MIT OR Apache-2.0
 redox_syscall 0.4.1 — MIT
 redox_syscall 0.5.18 — MIT
 redox_syscall 0.9.5 — MIT
@@ -349,10 +350,10 @@ scopeguard 1.2.0 — MIT OR Apache-2.0
 self_cell 1.3.0 — Apache-2.0 OR GPL-2.0-only
 semver 1.0.28 — MIT OR Apache-2.0
 send_wrapper 0.6.0 — MIT/Apache-2.0
-serde 1.0.229 — MIT OR Apache-2.0
-serde_core 1.0.229 — MIT OR Apache-2.0
-serde_derive 1.0.229 — MIT OR Apache-2.0
-serde_json 1.0.154 — MIT OR Apache-2.0
+serde 1.0.230 — MIT OR Apache-2.0
+serde_core 1.0.230 — MIT OR Apache-2.0
+serde_derive 1.0.230 — MIT OR Apache-2.0
+serde_json 1.0.157 — MIT OR Apache-2.0
 serde_repr 0.1.21 — MIT OR Apache-2.0
 serde_spanned 1.1.3 — MIT OR Apache-2.0
 sha2 0.10.9 — MIT OR Apache-2.0
@@ -363,7 +364,7 @@ simd-adler32 0.3.10 — MIT
 simd_cesu8 1.2.0 — Apache-2.0 OR MIT
 simdutf8 0.1.5 — MIT OR Apache-2.0
 siphasher 1.0.4 — MIT OR Apache-2.0
-skrifa 0.44.0 — MIT OR Apache-2.0
+skrifa 0.49.0 — MIT OR Apache-2.0
 slab 0.4.12 — MIT
 slotmap 1.1.1 — Zlib
 smallvec 1.16.6 — MIT OR Apache-2.0
@@ -421,8 +422,8 @@ url 2.5.9 — MIT OR Apache-2.0
 utf8_iter 1.1.0 — Apache-2.0 OR MIT
 utf_types 1.0.0 — Apache-2.0 OR MIT
 uuid 1.29.3 — Apache-2.0 OR MIT
-vello_common 0.2.0 — Apache-2.0 OR MIT
-vello_cpu 0.2.0 — Apache-2.0 OR MIT
+vello_common 0.4.0 — Apache-2.0 OR MIT
+vello_cpu 0.4.0 — Apache-2.0 OR MIT
 version_check 0.9.5 — MIT/Apache-2.0
 vst3 0.3.0 — MIT OR Apache-2.0
 vswhom 0.1.0 — MIT
@@ -506,7 +507,9 @@ wl-clipboard-rs 0.9.5 — MIT OR Apache-2.0
 writeable 0.6.4 — Unicode-3.0
 x11-dl 2.21.0 — MIT
 x11rb 0.13.2 — MIT OR Apache-2.0
+x11rb 0.14.0 — MIT OR Apache-2.0
 x11rb-protocol 0.13.2 — MIT OR Apache-2.0
+x11rb-protocol 0.14.0 — MIT OR Apache-2.0
 xcursor 0.3.11 — MIT
 xkbcommon-dl 0.4.2 — MIT
 xkeysym 0.2.1 — MIT OR Apache-2.0 OR Zlib
@@ -540,7 +543,7 @@ Lizenztexte / Licence texts
 ===========================
 
 ------------------------------------------------------------------------------
-[1] Gilt für / applies to: ahash 0.8.12, arc-swap 1.9.5, arrayvec 0.7.8, as-raw-xcb-connection 1.0.1, async-channel 2.5.0, async-executor 1.14.1, async-io 2.6.0, async-lock 3.5.0, async-process 2.5.0, async-recursion 1.2.0, async-signal 0.2.14, async-task 4.7.1, atomic-waker 1.1.2, atspi 0.29.0, atspi-common 0.13.0, atspi-proxies 0.13.0, autocfg 1.5.1, base64 0.22.1, bit-set 0.10.0, bit-vec 0.9.1, bitflags 1.3.2, bitflags 2.13.2, block-buffer 0.10.4, blocking 1.7.0, bumpalo 3.20.4, bytemuck 1.25.2, bytemuck_derive 1.12.1, cc 1.11.3, cexpr 0.6.0, cfg-if 1.0.5, cgl 0.3.2, clang-sys 1.9.1, codespan-reporting 0.13.1, concurrent-queue 2.5.0, core-foundation 0.10.1, core-foundation 0.9.4, core-foundation-sys 0.8.7, core-graphics 0.23.2, core-graphics-types 0.1.3, core_detect 1.0.0, coreaudio-rs 0.11.3, cpal 0.15.3, cpufeatures 0.2.17, crossbeam-channel 0.5.17, crossbeam-utils 0.8.23, crypto-common 0.1.7, digest 0.10.7, displaydoc 0.2.7, document-features 0.2.12, downcast-rs 1.2.1, either 1.19.0, encoding_rs 0.8.44, equivalent 1.0.3, errno 0.3.15, euclid 0.22.14, event-listener 5.4.2, event-listener-strategy 0.5.4, fastrand 2.5.0, find-msvc-tools 0.1.15, fixedbitset 0.5.9, flate2 1.1.11, form_urlencoded 1.2.3, futures-lite 2.6.1, gethostname 1.1.0, glob 0.3.4, glow 0.17.0, hashbrown 0.15.5, hashbrown 0.17.1, hermit-abi 0.5.3, idna 1.1.0, idna_adapter 1.2.2, indexmap 2.14.2, itertools 0.13.0, itertools 0.15.0, jni 0.21.1, jobserver 0.1.35, js-sys 0.3.107, kurbo 0.13.1, lazy_static 1.5.1, linux-raw-sys 0.12.1, linux-raw-sys 0.4.15, lock_api 0.4.14, log 0.4.35, minimal-lexical 0.2.1, multiversion_no_op 1.0.0, nohash-hasher 0.2.0, num-derive 0.4.2, num-traits 0.2.19, once_cell 1.21.4, ordered-stream 0.2.0, parking 2.2.1, parking_lot 0.12.5, parking_lot_core 0.9.12, peniko 0.6.1, percent-encoding 2.3.2, petgraph 0.8.3, piper 0.2.5, pkg-config 0.3.34, plain 0.2.3, png 0.18.1, polling 3.11.0, pollster 1.0.3, polycool 0.4.0, regex 1.13.2, regex-automata 0.4.19, regex-syntax 0.8.12, renderdoc-sys 1.1.0, ron 0.12.3, rustc-hash 1.1.0, rustc_version 0.4.1, rustix 0.38.44, rustix 1.1.6, rustls 0.23.46, scoped-tls 1.0.1, scopeguard 1.2.0, self_cell 1.3.0, send_wrapper 0.6.0, sha2 0.10.9, signal-hook-registry 1.4.8, simd_cesu8 1.2.0, siphasher 1.0.4, smallvec 1.16.6, smol_str 0.2.2, stable_deref_trait 1.2.1, static_assertions 1.1.0, tempfile 3.27.0, unicode-properties 0.1.5, unicode-segmentation 1.13.3, unicode-width 0.2.3, ureq 2.12.1, url 2.5.9, utf8_iter 1.1.0, utf_types 1.0.0, uuid 1.29.3, version_check 0.9.5, wasi 0.11.1+wasi-snapshot-preview1, wasip2 1.0.4+wasi-0.2.12, wasm-bindgen 0.2.130, wasm-bindgen-futures 0.4.80, wasm-bindgen-macro 0.2.130, wasm-bindgen-macro-support 0.2.130, wasm-bindgen-shared 0.2.130, web-sys 0.3.107, weezl 0.1.12, wit-bindgen 0.57.1, wl-clipboard-rs 0.9.5, x11rb 0.13.2, x11rb-protocol 0.13.2, zeroize 1.9.2, zune-core 0.5.3, zune-jpeg 0.5.15
+[1] Gilt für / applies to: ahash 0.8.12, arc-swap 1.9.5, arrayvec 0.7.8, as-raw-xcb-connection 1.0.1, async-channel 2.5.0, async-executor 1.14.1, async-io 2.6.0, async-lock 3.5.0, async-process 2.5.0, async-recursion 1.2.0, async-signal 0.2.14, async-task 4.7.1, atomic-waker 1.1.2, atspi 0.29.0, atspi-common 0.13.0, atspi-proxies 0.13.0, autocfg 1.5.1, base64 0.22.1, bit-set 0.10.0, bit-vec 0.9.1, bitflags 1.3.2, bitflags 2.13.2, block-buffer 0.10.4, blocking 1.7.0, bumpalo 3.20.4, bytemuck 1.25.2, bytemuck_derive 1.12.1, cc 1.11.3, cexpr 0.6.0, cfg-if 1.0.5, cgl 0.3.2, clang-sys 1.9.1, codespan-reporting 0.13.1, concurrent-queue 2.5.0, core-foundation 0.10.1, core-foundation 0.9.4, core-foundation-sys 0.8.7, core-graphics 0.23.2, core-graphics-types 0.1.3, core_detect 1.0.0, coreaudio-rs 0.11.3, cpal 0.15.3, cpufeatures 0.2.17, crossbeam-channel 0.5.17, crossbeam-utils 0.8.23, crypto-common 0.1.7, digest 0.10.7, displaydoc 0.2.7, document-features 0.2.12, downcast-rs 1.2.1, either 1.19.0, encoding_rs 0.8.44, equivalent 1.0.3, errno 0.3.15, euclid 0.22.14, event-listener 5.4.2, event-listener-strategy 0.5.4, fastrand 2.5.0, find-msvc-tools 0.1.15, fixedbitset 0.5.9, flate2 1.1.11, form_urlencoded 1.2.3, futures-lite 2.6.1, gethostname 1.1.0, glob 0.3.4, glow 0.17.0, hashbrown 0.15.5, hashbrown 0.17.1, hermit-abi 0.5.3, idna 1.1.0, idna_adapter 1.2.2, indexmap 2.14.2, itertools 0.13.0, itertools 0.15.0, jni 0.21.1, jobserver 0.1.35, js-sys 0.3.107, kurbo 0.13.1, lazy_static 1.5.1, linux-raw-sys 0.12.1, linux-raw-sys 0.4.15, lock_api 0.4.14, log 0.4.35, minimal-lexical 0.2.1, multiversion_no_op 1.0.0, nohash-hasher 0.2.0, num-derive 0.4.2, num-traits 0.2.19, once_cell 1.21.4, ordered-stream 0.2.0, parking 2.2.1, parking_lot 0.12.5, parking_lot_core 0.9.12, peniko 0.6.1, percent-encoding 2.3.2, petgraph 0.8.3, piper 0.2.5, pkg-config 0.3.34, plain 0.2.3, png 0.18.1, polling 3.11.0, pollster 1.0.3, polycool 0.4.0, regex 1.13.2, regex-automata 0.4.19, regex-syntax 0.8.12, renderdoc-sys 1.1.0, ron 0.12.3, rustc-hash 1.1.0, rustc_version 0.4.1, rustix 0.38.44, rustix 1.1.6, rustls 0.23.46, scoped-tls 1.0.1, scopeguard 1.2.0, self_cell 1.3.0, send_wrapper 0.6.0, sha2 0.10.9, signal-hook-registry 1.4.8, simd_cesu8 1.2.0, siphasher 1.0.4, smallvec 1.16.6, smol_str 0.2.2, stable_deref_trait 1.2.1, static_assertions 1.1.0, tempfile 3.27.0, unicode-properties 0.1.5, unicode-segmentation 1.13.3, unicode-width 0.2.3, ureq 2.12.1, url 2.5.9, utf8_iter 1.1.0, utf_types 1.0.0, uuid 1.29.3, version_check 0.9.5, wasi 0.11.1+wasi-snapshot-preview1, wasip2 1.0.4+wasi-0.2.12, wasm-bindgen 0.2.130, wasm-bindgen-futures 0.4.80, wasm-bindgen-macro 0.2.130, wasm-bindgen-macro-support 0.2.130, wasm-bindgen-shared 0.2.130, web-sys 0.3.107, weezl 0.1.12, wit-bindgen 0.57.1, wl-clipboard-rs 0.9.5, x11rb 0.13.2, x11rb 0.14.0, x11rb-protocol 0.13.2, x11rb-protocol 0.14.0, zeroize 1.9.2, zune-core 0.5.3, zune-jpeg 0.5.15
 ------------------------------------------------------------------------------
                               Apache License
                         Version 2.0, January 2004
@@ -745,7 +748,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[2] Gilt für / applies to: adler2 2.0.1, anyhow 1.0.104, async-channel 2.5.0, async-executor 1.14.1, async-io 2.6.0, async-lock 3.5.0, async-process 2.5.0, async-recursion 1.2.0, async-signal 0.2.14, async-task 4.7.1, async-trait 0.1.92, atomic-waker 1.1.2, blocking 1.7.0, concurrent-queue 2.5.0, displaydoc 0.2.7, endi 1.1.1, enumn 0.1.14, event-listener 5.4.2, event-listener-strategy 0.5.4, fastrand 2.5.0, futures-lite 2.6.1, glow 0.17.0, hermit-abi 0.5.3, itoa 1.0.19, lazy_static 1.5.1, linux-raw-sys 0.12.1, linux-raw-sys 0.4.15, minimal-lexical 0.2.1, num_enum 0.7.6, num_enum_derive 0.7.6, once_cell 1.21.4, ordered-stream 0.2.0, parking 2.2.1, pin-project 1.2.0, pin-project-internal 1.2.0, pin-project-lite 0.2.19, piper 0.2.5, polling 3.11.0, portable-atomic 1.15.0, portable-atomic-util 0.2.8, proc-macro-crate 3.5.0, proc-macro2 1.0.107, quote 1.0.47, rustc-hash 1.1.0, rustc-hash 2.1.3, rustix 0.38.44, rustix 1.1.6, rustversion 1.0.23, semver 1.0.28, send_wrapper 0.6.0, serde 1.0.229, serde_core 1.0.229, serde_derive 1.0.229, serde_json 1.0.154, serde_repr 0.1.21, simd_cesu8 1.2.0, siphasher 1.0.4, smol_str 0.2.2, syn 2.0.119, syn 3.0.10, thiserror 1.0.69, thiserror 2.0.21, thiserror-impl 1.0.69, thiserror-impl 2.0.21, typeid 1.0.3, unicode-ident 1.0.27, vst3 0.3.0, wasi 0.11.1+wasi-snapshot-preview1, wasip2 1.0.4+wasi-0.2.12, winnow 1.0.5, wit-bindgen 0.57.1, x11-dl 2.21.0, zbus-lockstep 0.5.2, zbus-lockstep-macros 0.5.2, zmij 1.0.23, zvariant_utils 4.2.0
+[2] Gilt für / applies to: adler2 2.0.1, anyhow 1.0.105, async-channel 2.5.0, async-executor 1.14.1, async-io 2.6.0, async-lock 3.5.0, async-process 2.5.0, async-recursion 1.2.0, async-signal 0.2.14, async-task 4.7.1, async-trait 0.1.92, atomic-waker 1.1.2, blocking 1.7.0, concurrent-queue 2.5.0, displaydoc 0.2.7, endi 1.1.1, enumn 0.1.14, event-listener 5.4.2, event-listener-strategy 0.5.4, fastrand 2.5.0, futures-lite 2.6.1, glow 0.17.0, hermit-abi 0.5.3, itoa 1.0.19, lazy_static 1.5.1, linux-raw-sys 0.12.1, linux-raw-sys 0.4.15, minimal-lexical 0.2.1, num_enum 0.7.6, num_enum_derive 0.7.6, once_cell 1.21.4, ordered-stream 0.2.0, parking 2.2.1, pin-project 1.2.0, pin-project-internal 1.2.0, pin-project-lite 0.2.19, piper 0.2.5, polling 3.11.0, portable-atomic 1.15.0, portable-atomic-util 0.2.8, proc-macro-crate 3.5.0, proc-macro2 1.0.107, quote 1.0.47, rustc-hash 1.1.0, rustc-hash 2.1.3, rustix 0.38.44, rustix 1.1.6, rustversion 1.0.23, semver 1.0.28, send_wrapper 0.6.0, serde 1.0.230, serde_core 1.0.230, serde_derive 1.0.230, serde_json 1.0.157, serde_repr 0.1.21, simd_cesu8 1.2.0, siphasher 1.0.4, smol_str 0.2.2, syn 2.0.119, syn 3.0.10, thiserror 1.0.69, thiserror 2.0.21, thiserror-impl 1.0.69, thiserror-impl 2.0.21, typeid 1.0.3, unicode-ident 1.0.27, vst3 0.3.0, wasi 0.11.1+wasi-snapshot-preview1, wasip2 1.0.4+wasi-0.2.12, winnow 1.0.5, wit-bindgen 0.57.1, x11-dl 2.21.0, zbus-lockstep 0.5.2, zbus-lockstep-macros 0.5.2, zmij 1.0.23, zvariant_utils 4.2.0
 ------------------------------------------------------------------------------
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -772,7 +775,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[3] Gilt für / applies to: alsa 0.9.1, android-activity 0.6.1, anyhow 1.0.104, arboard 3.7.0, async-trait 0.1.92, color 0.3.3, enumn 0.1.14, fdeflate 0.3.7, fearless_simd 0.4.1, glifo 0.3.0, half 2.7.1, image 0.25.10, itoa 1.0.19, libc 0.2.191, linebender_resource_handle 0.1.1, litrs 1.0.1, mach2 0.4.3, miniz_oxide 0.8.9, miniz_oxide 0.9.1, naga 30.0.2, naga-types 30.0.2, num_enum 0.7.6, num_enum_derive 0.7.6, pin-project 1.2.0, pin-project-internal 1.2.0, pin-project-lite 0.2.19, portable-atomic 1.15.0, portable-atomic-util 0.2.8, proc-macro2 1.0.107, quote 1.0.47, raw-window-handle 0.6.2, rustc-hash 2.1.3, rustversion 1.0.23, semver 1.0.28, serde 1.0.229, serde_core 1.0.229, serde_derive 1.0.229, serde_json 1.0.154, serde_repr 0.1.21, simdutf8 0.1.5, syn 2.0.119, syn 3.0.10, thiserror 1.0.69, thiserror 2.0.21, thiserror-impl 1.0.69, thiserror-impl 2.0.21, typeid 1.0.3, unicode-ident 1.0.27, vello_common 0.2.0, vello_cpu 0.2.0, vst3 0.3.0, wgpu 30.0.2, wgpu-core 30.0.2, wgpu-core-deps-windows-linux-android 30.0.2, wgpu-hal 30.0.2, wgpu-naga-bridge 30.0.2, wgpu-types 30.0.2
+[3] Gilt für / applies to: alsa 0.9.1, android-activity 0.6.1, anyhow 1.0.105, arboard 3.7.0, async-trait 0.1.92, color 0.3.3, enumn 0.1.14, fdeflate 0.3.7, fearless_simd 1.3.0, fearless_simd_macros 0.1.0, glifo 0.5.0, half 2.7.1, image 0.25.10, itoa 1.0.19, libc 0.2.191, linebender_resource_handle 0.1.1, litrs 1.0.1, mach2 0.4.3, miniz_oxide 0.8.9, miniz_oxide 0.9.1, naga 30.0.2, naga-types 30.0.2, num_enum 0.7.6, num_enum_derive 0.7.6, pin-project 1.2.0, pin-project-internal 1.2.0, pin-project-lite 0.2.19, portable-atomic 1.15.0, portable-atomic-util 0.2.8, proc-macro2 1.0.107, quote 1.0.47, raw-window-handle 0.6.2, rustc-hash 2.1.3, rustversion 1.0.23, semver 1.0.28, serde 1.0.230, serde_core 1.0.230, serde_derive 1.0.230, serde_json 1.0.157, serde_repr 0.1.21, simdutf8 0.1.5, syn 2.0.119, syn 3.0.10, thiserror 1.0.69, thiserror 2.0.21, thiserror-impl 1.0.69, thiserror-impl 2.0.21, typeid 1.0.3, unicode-ident 1.0.27, vello_common 0.4.0, vello_cpu 0.4.0, vst3 0.3.0, wgpu 30.0.2, wgpu-core 30.0.2, wgpu-core-deps-windows-linux-android 30.0.2, wgpu-hal 30.0.2, wgpu-naga-bridge 30.0.2, wgpu-types 30.0.2
 ------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -1638,7 +1641,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 
 ------------------------------------------------------------------------------
-[9] Gilt für / applies to: crc32fast 1.5.5, dpi 0.1.2, env_filter 0.1.4, foreign-types 0.5.0, foreign-types-macros 0.2.4, foreign-types-shared 0.3.1, hex 0.4.3, jni-sys 0.3.1, jni-sys 0.4.1, quick-error 2.0.1, unicode-general-category 1.1.0, winit 0.30.13
+[9] Gilt für / applies to: crc32fast 1.5.6, dpi 0.1.2, env_filter 0.1.4, foreign-types 0.5.0, foreign-types-macros 0.2.4, foreign-types-shared 0.3.1, hex 0.4.3, jni-sys 0.3.1, jni-sys 0.4.1, quick-error 2.0.1, unicode-general-category 1.1.0, winit 0.30.13
 ------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -2401,7 +2404,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[17] Gilt für / applies to: eframe 0.37.0, egui 0.37.0, egui-winit 0.37.0, egui_glow 0.37.0, emath 0.37.0, epaint 0.37.0, epaint_default_fonts 0.37.0
+[17] Gilt für / applies to: eframe 0.38.0, egui 0.38.0, egui-winit 0.38.0, egui_glow 0.38.0, emath 0.38.0, epaint 0.38.0, epaint_default_fonts 0.38.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -3035,7 +3038,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[28] Gilt für / applies to: fearless_simd 0.4.1, kurbo 0.13.1, peniko 0.6.1, polycool 0.4.0
+[28] Gilt für / applies to: fearless_simd 1.3.0, kurbo 0.13.1, peniko 0.6.1, polycool 0.4.0
 ------------------------------------------------------------------------------
 Copyright (c) 2018 Raph Levien
 
@@ -3389,7 +3392,36 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[35] Gilt für / applies to: encoding_rs 0.8.44, multiversion_no_op 1.0.0, utf8_iter 1.1.0, utf_types 1.0.0
+[35] Gilt für / applies to: x11rb 0.13.2, x11rb 0.14.0, x11rb-protocol 0.13.2, x11rb-protocol 0.14.0
+------------------------------------------------------------------------------
+Copyright 2019 x11rb Contributers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+------------------------------------------------------------------------------
+[36] Gilt für / applies to: encoding_rs 0.8.44, multiversion_no_op 1.0.0, utf8_iter 1.1.0, utf_types 1.0.0
 ------------------------------------------------------------------------------
 Copyright Mozilla Foundation
 
@@ -3418,7 +3450,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[36] Gilt für / applies to: idna 1.1.0, percent-encoding 2.3.2, url 2.5.9
+[37] Gilt für / applies to: idna 1.1.0, percent-encoding 2.3.2, url 2.5.9
 ------------------------------------------------------------------------------
 Copyright (c) 2013-2025 The rust-url developers
 
@@ -3447,7 +3479,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[37] Gilt für / applies to: atspi 0.29.0, atspi-common 0.13.0, atspi-proxies 0.13.0
+[38] Gilt für / applies to: atspi 0.29.0, atspi-common 0.13.0, atspi-proxies 0.13.0
 ------------------------------------------------------------------------------
 Copyright (c) 2022 Tait Hoyem <tait@tait.tech>
 
@@ -3470,7 +3502,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[38] Gilt für / applies to: redox_syscall 0.4.1, redox_syscall 0.5.18, redox_syscall 0.9.5
+[39] Gilt für / applies to: redox_syscall 0.4.1, redox_syscall 0.5.18, redox_syscall 0.9.5
 ------------------------------------------------------------------------------
 Copyright (c) 2017 Redox OS Developers
 
@@ -3496,7 +3528,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[39] Gilt für / applies to: tracing 0.1.44, tracing-attributes 0.1.31, tracing-core 0.1.36
+[40] Gilt für / applies to: tracing 0.1.44, tracing-attributes 0.1.31, tracing-core 0.1.36
 ------------------------------------------------------------------------------
 Copyright (c) 2019 Tokio Contributors
 
@@ -3525,7 +3557,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[40] Gilt für / applies to: unicode-properties 0.1.5, unicode-segmentation 1.13.3, unicode-width 0.2.3
+[41] Gilt für / applies to: unicode-properties 0.1.5, unicode-segmentation 1.13.3, unicode-width 0.2.3
 ------------------------------------------------------------------------------
 Copyright (c) 2015 The Rust Project Developers
 
@@ -3554,7 +3586,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[41] Gilt für / applies to: font-types 0.12.7, read-fonts 0.41.0, skrifa 0.44.0
+[42] Gilt für / applies to: font-types 0.12.7, read-fonts 0.46.0, skrifa 0.49.0
 ------------------------------------------------------------------------------
 Apache License
 
@@ -3625,7 +3657,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[42] Gilt für / applies to: font-types 0.12.7, read-fonts 0.41.0, skrifa 0.44.0
+[43] Gilt für / applies to: font-types 0.12.7, read-fonts 0.46.0, skrifa 0.49.0
 ------------------------------------------------------------------------------
 Copyright (c) 2019 Fontations Developers
 
@@ -3654,7 +3686,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[43] Gilt für / applies to: ndk-context 0.1.1, ndk-sys 0.5.0+25.2.9519653, ndk-sys 0.6.0+11769913
+[44] Gilt für / applies to: ndk-context 0.1.1, ndk-sys 0.5.0+25.2.9519653, ndk-sys 0.6.0+11769913
 ------------------------------------------------------------------------------
 MIT License
 
@@ -3679,7 +3711,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[44] Gilt für / applies to: foreign-types 0.5.0, foreign-types-macros 0.2.4, foreign-types-shared 0.3.1
+[45] Gilt für / applies to: foreign-types 0.5.0, foreign-types-macros 0.2.4, foreign-types-shared 0.3.1
 ------------------------------------------------------------------------------
 Copyright (c) 2017 The foreign-types Developers
 
@@ -3702,7 +3734,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[45] Gilt für / applies to: getrandom 0.2.17, getrandom 0.3.4, getrandom 0.4.3
+[46] Gilt für / applies to: getrandom 0.2.17, getrandom 0.3.4, getrandom 0.4.3
 ------------------------------------------------------------------------------
                               Apache License
                         Version 2.0, January 2004
@@ -3907,7 +3939,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[46] Gilt für / applies to: miniz_oxide 0.8.9, miniz_oxide 0.9.1
+[47] Gilt für / applies to: miniz_oxide 0.8.9, miniz_oxide 0.9.1
 ------------------------------------------------------------------------------
 MIT License
 
@@ -3936,7 +3968,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[47] Gilt für / applies to: zerocopy 0.8.64, zerocopy-derive 0.8.64
+[48] Gilt für / applies to: zerocopy 0.8.64, zerocopy-derive 0.8.64
 ------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -4141,7 +4173,7 @@ SOFTWARE.
    limitations under the License.
 
 ------------------------------------------------------------------------------
-[48] Gilt für / applies to: atomic-waker 1.1.2, futures-lite 2.6.1
+[49] Gilt für / applies to: atomic-waker 1.1.2, futures-lite 2.6.1
 ------------------------------------------------------------------------------
 ===============================================================================
 
@@ -4190,7 +4222,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[49] Gilt für / applies to: block2 0.5.1, objc2 0.5.3
+[50] Gilt für / applies to: block2 0.5.1, objc2 0.5.3
 ------------------------------------------------------------------------------
 MIT License
 
@@ -4215,7 +4247,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[50] Gilt für / applies to: nom 7.1.3, nom 8.0.0
+[51] Gilt für / applies to: nom 7.1.3, nom 8.0.0
 ------------------------------------------------------------------------------
 Copyright (c) 2014-2019 Geoffroy Couprie
 
@@ -4239,7 +4271,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[51] Gilt für / applies to: shlex 1.3.0, shlex 2.0.1
+[52] Gilt für / applies to: shlex 1.3.0, shlex 2.0.1
 ------------------------------------------------------------------------------
 Copyright 2015 Nicholas Allegra (comex).
 
@@ -4256,7 +4288,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[52] Gilt für / applies to: vswhom 0.1.0, vswhom-sys 0.1.3
+[53] Gilt für / applies to: vswhom 0.1.0, vswhom-sys 0.1.3
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -4281,7 +4313,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[53] Gilt für / applies to: miniz_oxide 0.8.9, miniz_oxide 0.9.1
+[54] Gilt für / applies to: miniz_oxide 0.8.9, miniz_oxide 0.9.1
 ------------------------------------------------------------------------------
 Copyright 2013-2014 RAD Game Tools and Valve Software
 Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
@@ -4299,7 +4331,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 
 ------------------------------------------------------------------------------
-[54] Gilt für / applies to: zerocopy 0.8.64, zerocopy-derive 0.8.64
+[55] Gilt für / applies to: zerocopy 0.8.64, zerocopy-derive 0.8.64
 ------------------------------------------------------------------------------
 Copyright 2019 The Fuchsia Authors.
 
@@ -4327,7 +4359,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-[55] Gilt für / applies to: zune-core 0.5.3, zune-jpeg 0.5.15
+[56] Gilt für / applies to: zune-core 0.5.3, zune-jpeg 0.5.15
 ------------------------------------------------------------------------------
 MIT License
 
@@ -4352,7 +4384,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[56] Gilt für / applies to: moxcms 0.8.1, pxfm 0.1.30
+[57] Gilt für / applies to: moxcms 0.8.1, pxfm 0.1.30
 ------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -4557,7 +4589,7 @@ SOFTWARE.
    limitations under the License.
 
 ------------------------------------------------------------------------------
-[57] Gilt für / applies to: dirs 7.0.0, dirs-sys 0.5.0
+[58] Gilt für / applies to: dirs 7.0.0, dirs-sys 0.5.0
 ------------------------------------------------------------------------------
 Copyright (c) 2018-2019 dirs-rs contributors
 
@@ -4580,7 +4612,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[58] Gilt für / applies to: objc2-app-kit 0.2.2, objc2-app-kit 0.3.2
+[59] Gilt für / applies to: objc2-app-kit 0.2.2, objc2-app-kit 0.3.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -4605,7 +4637,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[59] Gilt für / applies to: ndk 0.8.0, ndk 0.9.0
+[60] Gilt für / applies to: ndk 0.8.0, ndk 0.9.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -4630,7 +4662,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[60] Gilt für / applies to: dirs 7.0.0, dirs-sys 0.5.0
+[61] Gilt für / applies to: dirs 7.0.0, dirs-sys 0.5.0
 ------------------------------------------------------------------------------
                               Apache License
                         Version 2.0, January 2004
@@ -4808,7 +4840,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
    of your accepting any such warranty or additional liability.
 
 ------------------------------------------------------------------------------
-[61] Gilt für / applies to: foldhash 0.1.5, foldhash 0.2.0
+[62] Gilt für / applies to: foldhash 0.1.5, foldhash 0.2.0
 ------------------------------------------------------------------------------
 Copyright (c) 2024 Orson Peters
 
@@ -4831,7 +4863,7 @@ the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 
 ------------------------------------------------------------------------------
-[62] Gilt für / applies to: objc2-uniform-type-identifiers 0.2.2, objc2-uniform-type-identifiers 0.3.2
+[63] Gilt für / applies to: objc2-uniform-type-identifiers 0.2.2, objc2-uniform-type-identifiers 0.3.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -4856,7 +4888,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[63] Gilt für / applies to: bytemuck 1.25.2, bytemuck_derive 1.12.1
+[64] Gilt für / applies to: bytemuck 1.25.2, bytemuck_derive 1.12.1
 ------------------------------------------------------------------------------
 Copyright (c) 2019 Daniel "Lokathor" Gee.
 
@@ -4871,7 +4903,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 
 ------------------------------------------------------------------------------
-[64] Gilt für / applies to: bytemuck 1.25.2, bytemuck_derive 1.12.1
+[65] Gilt für / applies to: bytemuck 1.25.2, bytemuck_derive 1.12.1
 ------------------------------------------------------------------------------
 MIT License
 
@@ -4884,7 +4916,7 @@ The above copyright notice and this permission notice (including the next paragr
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[65] Gilt für / applies to: zune-core 0.5.3, zune-jpeg 0.5.15
+[66] Gilt für / applies to: zune-core 0.5.3, zune-jpeg 0.5.15
 ------------------------------------------------------------------------------
 zlib License
 
@@ -4907,7 +4939,7 @@ freely, subject to the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 
 ------------------------------------------------------------------------------
-[66] Gilt für / applies to: crossbeam-channel 0.5.17, crossbeam-utils 0.8.23
+[67] Gilt für / applies to: crossbeam-channel 0.5.17, crossbeam-utils 0.8.23
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -4938,7 +4970,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[67] Gilt für / applies to: zerocopy 0.8.64, zerocopy-derive 0.8.64
+[68] Gilt für / applies to: zerocopy 0.8.64, zerocopy-derive 0.8.64
 ------------------------------------------------------------------------------
 Copyright 2023 The Fuchsia Authors
 
@@ -4967,7 +4999,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[68] Gilt für / applies to: objc2-foundation 0.2.2, objc2-foundation 0.3.2
+[69] Gilt für / applies to: objc2-foundation 0.2.2, objc2-foundation 0.3.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -4992,7 +5024,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[69] Gilt für / applies to: jni-sys 0.3.1, jni-sys 0.4.1
+[70] Gilt für / applies to: jni-sys 0.3.1, jni-sys 0.4.1
 ------------------------------------------------------------------------------
 Copyright (c) 2015 The rust-jni-sys Developers
 
@@ -5015,7 +5047,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[70] Gilt für / applies to: num_enum 0.7.6, num_enum_derive 0.7.6
+[71] Gilt für / applies to: num_enum 0.7.6, num_enum_derive 0.7.6
 ------------------------------------------------------------------------------
 Copyright (c) 2018, Daniel Wagner-Hall
 All rights reserved.
@@ -5046,7 +5078,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-[71] Gilt für / applies to: hashbrown 0.15.5, hashbrown 0.17.1
+[72] Gilt für / applies to: hashbrown 0.15.5, hashbrown 0.17.1
 ------------------------------------------------------------------------------
 Copyright (c) 2016 Amanieu d'Antras
 
@@ -5075,7 +5107,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[72] Gilt für / applies to: moxcms 0.8.1, pxfm 0.1.30
+[73] Gilt für / applies to: moxcms 0.8.1, pxfm 0.1.30
 ------------------------------------------------------------------------------
 Copyright (c) Radzivon Bartoshyk. All rights reserved.
 
@@ -5105,7 +5137,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-[73] Gilt für / applies to: same-file 1.0.6, winapi-util 0.1.11
+[74] Gilt für / applies to: same-file 1.0.6, winapi-util 0.1.11
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -5130,7 +5162,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[74] Gilt für / applies to: vello_common 0.2.0, vello_cpu 0.2.0
+[75] Gilt für / applies to: vello_common 0.4.0, vello_cpu 0.4.0
 ------------------------------------------------------------------------------
 Copyright 2020 the Vello Authors
 
@@ -5159,7 +5191,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[75] Gilt für / applies to: r-efi 5.3.0, r-efi 6.0.0
+[76] Gilt für / applies to: r-efi 5.3.0, r-efi 6.0.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -5182,35 +5214,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-------------------------------------------------------------------------------
-[76] Gilt für / applies to: x11rb 0.13.2, x11rb-protocol 0.13.2
-------------------------------------------------------------------------------
-Copyright 2019 x11rb Contributers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
 [77] Gilt für / applies to: webpki-roots 0.26.11, webpki-roots 1.0.12
@@ -6405,7 +6408,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[96] Gilt für / applies to: ecolor 0.37.0
+[96] Gilt für / applies to: ecolor 0.38.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -6689,7 +6692,36 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[101] Gilt für / applies to: opus-decoder 0.1.1
+[101] Gilt für / applies to: fearless_simd_macros 0.1.0
+------------------------------------------------------------------------------
+Copyright (c) 2026 The Fearless SIMD authors
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+------------------------------------------------------------------------------
+[102] Gilt für / applies to: opus-decoder 0.1.1
 ------------------------------------------------------------------------------
 MIT License
 
@@ -6714,7 +6746,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[102] Gilt für / applies to: core_detect 1.0.0
+[103] Gilt für / applies to: core_detect 1.0.0
 ------------------------------------------------------------------------------
 Copyright (c) 2017-2020 The Rust Project Developers
 
@@ -6743,7 +6775,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[103] Gilt für / applies to: libredox 0.1.25
+[104] Gilt für / applies to: libredox 0.1.25
 ------------------------------------------------------------------------------
 MIT License
 
@@ -6768,7 +6800,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[104] Gilt für / applies to: glow 0.17.0
+[105] Gilt für / applies to: glow 0.17.0
 ------------------------------------------------------------------------------
 This software is provided 'as-is', without any express or implied
 warranty.  In no event will the authors be held liable for any damages
@@ -6787,7 +6819,7 @@ freely, subject to the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 
 ------------------------------------------------------------------------------
-[105] Gilt für / applies to: webbrowser 1.2.7
+[106] Gilt für / applies to: webbrowser 1.2.7
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -6818,7 +6850,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[106] Gilt für / applies to: midir 0.10.4
+[107] Gilt für / applies to: midir 0.10.4
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -6843,7 +6875,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[107] Gilt für / applies to: crypto-common 0.1.7
+[108] Gilt für / applies to: crypto-common 0.1.7
 ------------------------------------------------------------------------------
 Copyright (c) 2021 RustCrypto Developers
 
@@ -6872,7 +6904,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[108] Gilt für / applies to: arc-swap 1.9.5
+[109] Gilt für / applies to: arc-swap 1.9.5
 ------------------------------------------------------------------------------
 Copyright (c) 2017 arc-swap developers
 
@@ -6901,7 +6933,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[109] Gilt für / applies to: minimal-lexical 0.2.1
+[110] Gilt für / applies to: minimal-lexical 0.2.1
 ------------------------------------------------------------------------------
 Minimal-lexical is dual licensed under the Apache 2.0 license as well as the MIT
 license. See the LICENCE-MIT and the LICENCE-APACHE files for the licenses.
@@ -6942,7 +6974,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-[110] Gilt für / applies to: base64 0.22.1
+[111] Gilt für / applies to: base64 0.22.1
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -6967,7 +6999,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[111] Gilt für / applies to: objc2-contacts 0.2.2
+[112] Gilt für / applies to: objc2-contacts 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -6992,7 +7024,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[112] Gilt für / applies to: objc2-quartz-core 0.2.2
+[113] Gilt für / applies to: objc2-quartz-core 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -7017,7 +7049,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[113] Gilt für / applies to: tempfile 3.27.0
+[114] Gilt für / applies to: tempfile 3.27.0
 ------------------------------------------------------------------------------
 Copyright (c) 2015 Steven Allen
 
@@ -7046,7 +7078,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[114] Gilt für / applies to: xml-rs 0.8.29
+[115] Gilt für / applies to: xml-rs 0.8.29
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -7071,7 +7103,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[115] Gilt für / applies to: as-raw-xcb-connection 1.0.1
+[116] Gilt für / applies to: as-raw-xcb-connection 1.0.1
 ------------------------------------------------------------------------------
 Copyright 2019 as-raw-xcb-connection Contributers
 
@@ -7100,7 +7132,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[116] Gilt für / applies to: android_log-sys 0.3.2
+[117] Gilt für / applies to: android_log-sys 0.3.2
 ------------------------------------------------------------------------------
 Apache License
 Version 2.0, January 2004
@@ -7305,7 +7337,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[117] Gilt für / applies to: cpufeatures 0.2.17
+[118] Gilt für / applies to: cpufeatures 0.2.17
 ------------------------------------------------------------------------------
 Copyright (c) 2020-2025 The RustCrypto Project Developers
 
@@ -7334,7 +7366,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[118] Gilt für / applies to: cfg_aliases 0.2.2
+[119] Gilt für / applies to: cfg_aliases 0.2.2
 ------------------------------------------------------------------------------
 # 3rd Party Notices
 
@@ -7364,7 +7396,7 @@ The `cfg_aliases!` macro uses a lot of the code from [`tectonic_cfg_support::tar
 ---
 
 ------------------------------------------------------------------------------
-[119] Gilt für / applies to: fixedbitset 0.5.9
+[120] Gilt für / applies to: fixedbitset 0.5.9
 ------------------------------------------------------------------------------
 Copyright (c) 2015-2017
 
@@ -7393,7 +7425,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[120] Gilt für / applies to: indexmap 2.14.2
+[121] Gilt für / applies to: indexmap 2.14.2
 ------------------------------------------------------------------------------
 Copyright (c) 2016--2017
 
@@ -7422,7 +7454,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[121] Gilt für / applies to: uuid 1.29.3
+[122] Gilt für / applies to: uuid 1.29.3
 ------------------------------------------------------------------------------
 Copyright (c) 2014 The Rust Project Developers
 Copyright (c) 2018 Ashley Mannix, Christopher Armstrong, Dylan DPC, Hunar Roop Kahlon
@@ -7452,7 +7484,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[122] Gilt für / applies to: tree_magic_mini 3.2.2
+[123] Gilt für / applies to: tree_magic_mini 3.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -7477,7 +7509,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[123] Gilt für / applies to: objc2-symbols 0.2.2
+[124] Gilt für / applies to: objc2-symbols 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -7502,7 +7534,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[124] Gilt für / applies to: android_log-sys 0.3.2
+[125] Gilt für / applies to: android_log-sys 0.3.2
 ------------------------------------------------------------------------------
 Copyright (c) 2016 The android_log_sys Developers
 
@@ -7525,7 +7557,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[125] Gilt für / applies to: memoffset 0.9.1
+[126] Gilt für / applies to: memoffset 0.9.1
 ------------------------------------------------------------------------------
 Copyright (c) 2017 Gilad Naaman
 
@@ -7548,7 +7580,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[126] Gilt für / applies to: dpi 0.1.2
+[127] Gilt für / applies to: dpi 0.1.2
 ------------------------------------------------------------------------------
 rust-lang/libm as a whole is available for use under the MIT license:
 
@@ -7603,7 +7635,7 @@ have been licensed under extremely permissive terms.
 ------------------------------------------------------------------------------
 
 ------------------------------------------------------------------------------
-[127] Gilt für / applies to: mach2 0.4.3
+[128] Gilt für / applies to: mach2 0.4.3
 ------------------------------------------------------------------------------
 Copyright (c) 2019 Nick Fitzgerald, 2021 Yuki Okushi
 
@@ -7632,7 +7664,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[128] Gilt für / applies to: jni 0.21.1
+[129] Gilt für / applies to: jni 0.21.1
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -7657,7 +7689,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[129] Gilt für / applies to: mach2 0.4.3
+[130] Gilt für / applies to: mach2 0.4.3
 ------------------------------------------------------------------------------
 Copyright (c) 2019 Nick Fitzgerald, 2021 Yuki Okushi
 All rights reserved.
@@ -7684,7 +7716,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-[130] Gilt für / applies to: os_pipe 1.2.3
+[131] Gilt für / applies to: os_pipe 1.2.3
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -7707,7 +7739,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[131] Gilt für / applies to: xkeysym 0.2.1
+[132] Gilt für / applies to: xkeysym 0.2.1
 ------------------------------------------------------------------------------
 Copyright (c) 2022-2023 John Nunley
 
@@ -7722,12 +7754,12 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 
 ------------------------------------------------------------------------------
-[132] Gilt für / applies to: typenum 1.20.1
+[133] Gilt für / applies to: typenum 1.20.1
 ------------------------------------------------------------------------------
 MIT OR Apache-2.0
 
 ------------------------------------------------------------------------------
-[133] Gilt für / applies to: png 0.18.1
+[134] Gilt für / applies to: png 0.18.1
 ------------------------------------------------------------------------------
 Copyright (c) 2015 nwin
 
@@ -7756,7 +7788,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[134] Gilt für / applies to: ring 0.17.14
+[135] Gilt für / applies to: ring 0.17.14
 ------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -8031,7 +8063,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-[135] Gilt für / applies to: cexpr 0.6.0
+[136] Gilt für / applies to: cexpr 0.6.0
 ------------------------------------------------------------------------------
 (C) Copyright 2016 Jethro G. Beekman
 
@@ -8060,7 +8092,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[136] Gilt für / applies to: libc 0.2.191
+[137] Gilt für / applies to: libc 0.2.191
 ------------------------------------------------------------------------------
 Copyright (c) The Rust Project Developers
 
@@ -8089,7 +8121,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[137] Gilt für / applies to: downcast-rs 1.2.1
+[138] Gilt für / applies to: downcast-rs 1.2.1
 ------------------------------------------------------------------------------
 Copyright (c) 2020 Ashish Myles and contributors
 
@@ -8118,7 +8150,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[138] Gilt für / applies to: web-time 1.1.0
+[139] Gilt für / applies to: web-time 1.1.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -8143,7 +8175,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[139] Gilt für / applies to: digest 0.10.7
+[140] Gilt für / applies to: digest 0.10.7
 ------------------------------------------------------------------------------
 Copyright (c) 2017 Artyom Pavlov
 
@@ -8172,7 +8204,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[140] Gilt für / applies to: getrandom 0.3.4
+[141] Gilt für / applies to: getrandom 0.3.4
 ------------------------------------------------------------------------------
 Copyright (c) 2018-2025 The rust-random Project Developers
 Copyright (c) 2014 The Rust Project Developers
@@ -8202,7 +8234,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[141] Gilt für / applies to: bindgen 0.72.1
+[142] Gilt für / applies to: bindgen 0.72.1
 ------------------------------------------------------------------------------
 BSD 3-Clause License
 
@@ -8235,7 +8267,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-[142] Gilt für / applies to: harfrust 0.12.0
+[143] Gilt für / applies to: harfrust 0.15.0
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -8261,7 +8293,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[143] Gilt für / applies to: web-time 1.1.0
+[144] Gilt für / applies to: web-time 1.1.0
 ------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -8466,7 +8498,7 @@ SOFTWARE.
    limitations under the License.
 
 ------------------------------------------------------------------------------
-[144] Gilt für / applies to: objc2-core-graphics 0.3.2
+[145] Gilt für / applies to: objc2-core-graphics 0.3.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -8491,7 +8523,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[145] Gilt für / applies to: guillotiere 0.7.0
+[146] Gilt für / applies to: guillotiere 0.7.0
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -8515,7 +8547,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[146] Gilt für / applies to: wl-clipboard-rs 0.9.5
+[147] Gilt für / applies to: wl-clipboard-rs 0.9.5
 ------------------------------------------------------------------------------
 Copyright (c) 2019 Ivan Molodetskikh
 
@@ -8544,7 +8576,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[147] Gilt für / applies to: encoding_rs 0.8.44
+[148] Gilt für / applies to: encoding_rs 0.8.44
 ------------------------------------------------------------------------------
 Copyright © WHATWG (Apple, Google, Mozilla, Microsoft).
 
@@ -8574,7 +8606,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-[148] Gilt für / applies to: glifo 0.3.0
+[149] Gilt für / applies to: glifo 0.5.0
 ------------------------------------------------------------------------------
 Copyright 2025 the Vello Authors
 
@@ -8603,7 +8635,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[149] Gilt für / applies to: android-properties 0.2.2
+[150] Gilt für / applies to: android-properties 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -8628,7 +8660,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[150] Gilt für / applies to: document-features 0.2.12
+[151] Gilt für / applies to: document-features 0.2.12
 ------------------------------------------------------------------------------
 Copyright (c) 2020 Olivier Goffart <ogoffart@sixtyfps.io>
 
@@ -8651,7 +8683,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[151] Gilt für / applies to: tiff 0.11.3
+[152] Gilt für / applies to: tiff 0.11.3
 ------------------------------------------------------------------------------
 MIT License
 
@@ -8676,7 +8708,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[152] Gilt für / applies to: profiling 1.0.18
+[153] Gilt für / applies to: profiling 1.0.18
 ------------------------------------------------------------------------------
 MIT License
 
@@ -8701,7 +8733,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[153] Gilt für / applies to: objc2-io-surface 0.3.2
+[154] Gilt für / applies to: objc2-io-surface 0.3.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -8726,7 +8758,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[154] Gilt für / applies to: memmap2 0.9.12
+[155] Gilt für / applies to: memmap2 0.9.12
 ------------------------------------------------------------------------------
 Copyright (c) 2020 Yevhenii Reizner
 Copyright (c) 2015 Dan Burkert
@@ -8756,7 +8788,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[155] Gilt für / applies to: nohash-hasher 0.2.0
+[156] Gilt für / applies to: nohash-hasher 0.2.0
 ------------------------------------------------------------------------------
 Copyright 2018 Parity Technologies (UK) Ltd.
 
@@ -8778,7 +8810,7 @@ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[156] Gilt für / applies to: ureq 2.12.1
+[157] Gilt für / applies to: ureq 2.12.1
 ------------------------------------------------------------------------------
 MIT License
 
@@ -8803,7 +8835,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[157] Gilt für / applies to: xcursor 0.3.11
+[158] Gilt für / applies to: xcursor 0.3.11
 ------------------------------------------------------------------------------
 MIT License
 
@@ -8828,7 +8860,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[158] Gilt für / applies to: xkbcommon-dl 0.4.2
+[159] Gilt für / applies to: xkbcommon-dl 0.4.2
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -8853,7 +8885,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[159] Gilt für / applies to: bumpalo 3.20.4
+[160] Gilt für / applies to: bumpalo 3.20.4
 ------------------------------------------------------------------------------
 Copyright (c) 2019 Nick Fitzgerald
 
@@ -8882,7 +8914,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[160] Gilt für / applies to: zeroize 1.9.2
+[161] Gilt für / applies to: zeroize 1.9.2
 ------------------------------------------------------------------------------
 Copyright (c) 2018-2026 The RustCrypto Project Developers
 
@@ -8911,7 +8943,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[161] Gilt für / applies to: cgl 0.3.2
+[162] Gilt für / applies to: cgl 0.3.2
 ------------------------------------------------------------------------------
 Licensed under the Apache License, Version 2.0 <LICENSE-APACHE or
 http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
@@ -8920,7 +8952,7 @@ option. All files in the project carrying such notice may not be
 copied, modified, or distributed except according to those terms.
 
 ------------------------------------------------------------------------------
-[162] Gilt für / applies to: tokio 1.54.1
+[163] Gilt für / applies to: tokio 1.54.1
 ------------------------------------------------------------------------------
 MIT License
 
@@ -8945,7 +8977,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[163] Gilt für / applies to: version_check 0.9.5
+[164] Gilt für / applies to: version_check 0.9.5
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 Copyright (c) 2017-2018 Sergio Benitez
@@ -8968,7 +9000,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[164] Gilt für / applies to: enumflags2 0.7.12
+[165] Gilt für / applies to: enumflags2 0.7.12
 ------------------------------------------------------------------------------
 Copyright (c) 2017-2023 Maik Klein, Maja Kądziołka
 
@@ -8997,7 +9029,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[165] Gilt für / applies to: epaint_default_fonts 0.37.0
+[166] Gilt für / applies to: epaint_default_fonts 0.38.0
 ------------------------------------------------------------------------------
 egui-icons.ttf
 
@@ -9024,7 +9056,7 @@ Regenerate with:
 The license is that of emoji-icon-font.ttf: see emoji-icon-font-mit-license.txt.
 
 ------------------------------------------------------------------------------
-[166] Gilt für / applies to: unicode-properties 0.1.5
+[167] Gilt für / applies to: unicode-properties 0.1.5
 ------------------------------------------------------------------------------
 UNICODE LICENSE V3
 
@@ -9067,7 +9099,7 @@ dealings in these Data Files or Software without prior written
 authorization of the copyright holder.
 
 ------------------------------------------------------------------------------
-[167] Gilt für / applies to: unicode-ident 1.0.27
+[168] Gilt für / applies to: unicode-ident 1.0.27
 ------------------------------------------------------------------------------
 UNICODE LICENSE V3
 
@@ -9110,7 +9142,7 @@ dealings in these Data Files or Software without prior written
 authorization of the copyright holder.
 
 ------------------------------------------------------------------------------
-[168] Gilt für / applies to: arboard 3.7.0
+[169] Gilt für / applies to: arboard 3.7.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -9135,7 +9167,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[169] Gilt für / applies to: epaint_default_fonts 0.37.0
+[170] Gilt für / applies to: epaint_default_fonts 0.38.0
 ------------------------------------------------------------------------------
 This Font Software is licensed under the SIL Open Font License,
 Version 1.1.
@@ -9231,7 +9263,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ------------------------------------------------------------------------------
-[170] Gilt für / applies to: errno 0.3.15
+[171] Gilt für / applies to: errno 0.3.15
 ------------------------------------------------------------------------------
 Copyright (c) 2014 Chris Wong
 
@@ -9260,7 +9292,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[171] Gilt für / applies to: objc2-core-foundation 0.3.2
+[172] Gilt für / applies to: objc2-core-foundation 0.3.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -9285,7 +9317,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[172] Gilt für / applies to: rustls-pki-types 1.16.0
+[173] Gilt für / applies to: rustls-pki-types 1.16.0
 ------------------------------------------------------------------------------
 Copyright (c) 2023 Dirkjan Ochtman <dirkjan@ochtman.nl>
 
@@ -9314,7 +9346,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[173] Gilt für / applies to: sha2 0.10.9
+[174] Gilt für / applies to: sha2 0.10.9
 ------------------------------------------------------------------------------
 Copyright (c) 2006-2009 Graydon Hoare
 Copyright (c) 2009-2013 Mozilla Foundation
@@ -9345,7 +9377,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[174] Gilt für / applies to: objc2-link-presentation 0.2.2
+[175] Gilt für / applies to: objc2-link-presentation 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -9370,7 +9402,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[175] Gilt für / applies to: bytes 1.12.2
+[176] Gilt für / applies to: bytes 1.12.2
 ------------------------------------------------------------------------------
 Copyright (c) 2018 Carl Lerche
 
@@ -9399,7 +9431,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[176] Gilt für / applies to: crc32fast 1.5.5
+[177] Gilt für / applies to: crc32fast 1.5.6
 ------------------------------------------------------------------------------
 MIT License
 
@@ -9424,7 +9456,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[177] Gilt für / applies to: quick-xml 0.41.0
+[178] Gilt für / applies to: quick-xml 0.41.0
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -9451,7 +9483,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[178] Gilt für / applies to: ring 0.17.14
+[179] Gilt für / applies to: ring 0.17.14
 ------------------------------------------------------------------------------
 *ring* uses an "ISC" license, like BoringSSL used to use, for new code
 files. See LICENSE-other-bits for the text of that license.
@@ -9464,7 +9496,7 @@ See src/polyfill/once_cell/LICENSE-APACHE and src/polyfill/once_cell/LICENSE-MIT
 for the license to code that was sourced from the once_cell project.
 
 ------------------------------------------------------------------------------
-[179] Gilt für / applies to: hex 0.4.3
+[180] Gilt für / applies to: hex 0.4.3
 ------------------------------------------------------------------------------
 Copyright (c) 2013-2014 The Rust Project Developers.
 Copyright (c) 2015-2020 The rust-hex Developers
@@ -9488,7 +9520,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[180] Gilt für / applies to: autocfg 1.5.1
+[181] Gilt für / applies to: autocfg 1.5.1
 ------------------------------------------------------------------------------
 Copyright (c) 2018 Josh Stone
 
@@ -9517,7 +9549,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[181] Gilt für / applies to: egui-wgpu 0.37.0
+[182] Gilt für / applies to: egui-wgpu 0.38.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -9542,7 +9574,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[182] Gilt für / applies to: ring 0.17.14
+[183] Gilt für / applies to: ring 0.17.14
 ------------------------------------------------------------------------------
 Copyright 2015-2025 Brian Smith.
 
@@ -9559,7 +9591,7 @@ OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
 CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ------------------------------------------------------------------------------
-[183] Gilt für / applies to: webbrowser 1.2.7
+[184] Gilt für / applies to: webbrowser 1.2.7
 ------------------------------------------------------------------------------
                               Apache License
                         Version 2.0, January 2004
@@ -9753,7 +9785,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[184] Gilt für / applies to: untrusted 0.9.0
+[185] Gilt für / applies to: untrusted 0.9.0
 ------------------------------------------------------------------------------
 // Copyright 2015-2016 Brian Smith.
 //
@@ -9770,7 +9802,7 @@ limitations under the License.
 // OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ------------------------------------------------------------------------------
-[185] Gilt für / applies to: raw-window-handle 0.6.2
+[186] Gilt für / applies to: raw-window-handle 0.6.2
 ------------------------------------------------------------------------------
 Copyright (c) 2020 Osspial
 
@@ -9785,7 +9817,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 
 ------------------------------------------------------------------------------
-[186] Gilt für / applies to: parking 2.2.1
+[187] Gilt für / applies to: parking 2.2.1
 ------------------------------------------------------------------------------
 ===============================================================================
 
@@ -9798,7 +9830,7 @@ option. All files in the project carrying such notice may not be
 copied, modified, or distributed except according to those terms.
 
 ------------------------------------------------------------------------------
-[187] Gilt für / applies to: winreg 0.56.0
+[188] Gilt für / applies to: winreg 0.56.0
 ------------------------------------------------------------------------------
 Copyright (c) 2015 Igor Shaula
 
@@ -9821,7 +9853,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[188] Gilt für / applies to: litrs 1.0.1
+[189] Gilt für / applies to: litrs 1.0.1
 ------------------------------------------------------------------------------
 Copyright (c) 2020 Project Developers
 
@@ -9850,7 +9882,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[189] Gilt für / applies to: objc2-core-image 0.2.2
+[190] Gilt für / applies to: objc2-core-image 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -9875,7 +9907,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[190] Gilt für / applies to: cursor-icon 1.2.0
+[191] Gilt für / applies to: cursor-icon 1.2.0
 ------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -10080,7 +10112,7 @@ SOFTWARE.
    limitations under the License.
 
 ------------------------------------------------------------------------------
-[191] Gilt für / applies to: libloading 0.8.9
+[192] Gilt für / applies to: libloading 0.8.9
 ------------------------------------------------------------------------------
 Copyright © 2015, Simonas Kazlauskas
 
@@ -10096,7 +10128,7 @@ NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE US
 THIS SOFTWARE.
 
 ------------------------------------------------------------------------------
-[192] Gilt für / applies to: getrandom 0.4.3
+[193] Gilt für / applies to: getrandom 0.4.3
 ------------------------------------------------------------------------------
 Copyright (c) 2018-2026 The rust-random Project Developers
 Copyright (c) 2014 The Rust Project Developers
@@ -10126,7 +10158,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[193] Gilt für / applies to: dlib 0.5.3
+[194] Gilt für / applies to: dlib 0.5.3
 ------------------------------------------------------------------------------
 Copyright (c) 2015 Victor Berger
 
@@ -10149,7 +10181,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[194] Gilt für / applies to: xkeysym 0.2.1
+[195] Gilt für / applies to: xkeysym 0.2.1
 ------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -10354,7 +10386,7 @@ THE SOFTWARE.
    limitations under the License.
 
 ------------------------------------------------------------------------------
-[195] Gilt für / applies to: objc2-metal 0.2.2
+[196] Gilt für / applies to: objc2-metal 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10379,7 +10411,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[196] Gilt für / applies to: alsa 0.9.1
+[197] Gilt für / applies to: alsa 0.9.1
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10404,7 +10436,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[197] Gilt für / applies to: bit-vec 0.9.1
+[198] Gilt für / applies to: bit-vec 0.9.1
 ------------------------------------------------------------------------------
 Copyright (c) 2023 The Rust Project Developers
 
@@ -10433,7 +10465,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[198] Gilt für / applies to: alsa-sys 0.3.1
+[199] Gilt für / applies to: alsa-sys 0.3.1
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10458,7 +10490,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[199] Gilt für / applies to: raw-window-handle 0.6.2
+[200] Gilt für / applies to: raw-window-handle 0.6.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10483,7 +10515,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[200] Gilt für / applies to: epaint_default_fonts 0.37.0
+[201] Gilt für / applies to: epaint_default_fonts 0.38.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10496,7 +10528,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[201] Gilt für / applies to: subtle 2.6.1
+[202] Gilt für / applies to: subtle 2.6.1
 ------------------------------------------------------------------------------
 Copyright (c) 2016-2017 Isis Agora Lovecruft, Henry de Valence. All rights reserved.
 Copyright (c) 2016-2024 Isis Agora Lovecruft. All rights reserved.
@@ -10529,7 +10561,7 @@ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. 
 
 ------------------------------------------------------------------------------
-[202] Gilt für / applies to: jni 0.22.4
+[203] Gilt für / applies to: jni 0.22.4
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10554,7 +10586,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[203] Gilt für / applies to: simd-adler32 0.3.10
+[204] Gilt für / applies to: simd-adler32 0.3.10
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10579,7 +10611,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[204] Gilt für / applies to: objc2-cloud-kit 0.2.2
+[205] Gilt für / applies to: objc2-cloud-kit 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10604,7 +10636,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[205] Gilt für / applies to: idna_adapter 1.2.2
+[206] Gilt für / applies to: idna_adapter 1.2.2
 ------------------------------------------------------------------------------
 Copyright (c) The rust-url developers
 
@@ -10633,7 +10665,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[206] Gilt für / applies to: objc2-core-data 0.2.2
+[207] Gilt für / applies to: objc2-core-data 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10658,7 +10690,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[207] Gilt für / applies to: typenum 1.20.1
+[208] Gilt für / applies to: typenum 1.20.1
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -10683,7 +10715,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[208] Gilt für / applies to: rustls 0.23.46
+[209] Gilt für / applies to: rustls 0.23.46
 ------------------------------------------------------------------------------
 Copyright (c) 2016 Joseph Birr-Pixton <jpixton@gmail.com>
 
@@ -10712,7 +10744,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[209] Gilt für / applies to: cesu8 1.1.0
+[210] Gilt für / applies to: cesu8 1.1.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -10737,7 +10769,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[210] Gilt für / applies to: getrandom 0.2.17
+[211] Gilt für / applies to: getrandom 0.2.17
 ------------------------------------------------------------------------------
 Copyright (c) 2018-2024 The rust-random Project Developers
 Copyright (c) 2014 The Rust Project Developers
@@ -10767,7 +10799,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[211] Gilt für / applies to: memmap2 0.9.12
+[212] Gilt für / applies to: memmap2 0.9.12
 ------------------------------------------------------------------------------
                               Apache License
                         Version 2.0, January 2004
@@ -10972,7 +11004,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[212] Gilt für / applies to: pollster 1.0.3
+[213] Gilt für / applies to: pollster 1.0.3
 ------------------------------------------------------------------------------
 Copyright (c) 2020-2021 Joshua Barretto
 
@@ -11001,7 +11033,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[213] Gilt für / applies to: embed-resource 3.0.12
+[214] Gilt für / applies to: embed-resource 3.0.12
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -11026,7 +11058,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[214] Gilt für / applies to: async-broadcast 0.7.2
+[215] Gilt für / applies to: async-broadcast 0.7.2
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -11051,7 +11083,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[215] Gilt für / applies to: crossbeam-channel 0.5.17
+[216] Gilt für / applies to: crossbeam-channel 0.5.17
 ------------------------------------------------------------------------------
 ===============================================================================
 
@@ -11648,7 +11680,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[216] Gilt für / applies to: bit-set 0.10.0
+[217] Gilt für / applies to: bit-set 0.10.0
 ------------------------------------------------------------------------------
 Copyright (c) 2026 The Rust Project Developers
 
@@ -11677,7 +11709,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[217] Gilt für / applies to: slab 0.4.12
+[218] Gilt für / applies to: slab 0.4.12
 ------------------------------------------------------------------------------
 Copyright (c) 2019 Carl Lerche
 
@@ -11706,7 +11738,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[218] Gilt für / applies to: enumflags2_derive 0.7.12
+[219] Gilt für / applies to: enumflags2_derive 0.7.12
 ------------------------------------------------------------------------------
 Apache License
 
@@ -11778,7 +11810,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[219] Gilt für / applies to: dispatch 0.2.0
+[220] Gilt für / applies to: dispatch 0.2.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -11803,7 +11835,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[220] Gilt für / applies to: typenum 1.20.1
+[221] Gilt für / applies to: typenum 1.20.1
 ------------------------------------------------------------------------------
                               Apache License
                         Version 2.0, January 2004
@@ -12008,7 +12040,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[221] Gilt für / applies to: xkeysym 0.2.1
+[222] Gilt für / applies to: xkeysym 0.2.1
 ------------------------------------------------------------------------------
 Copyright (c) 2022-2023 John Nunley
 
@@ -12031,7 +12063,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[222] Gilt für / applies to: slotmap 1.1.1
+[223] Gilt für / applies to: slotmap 1.1.1
 ------------------------------------------------------------------------------
 Copyright (c) 2021 Orson Peters <orsonpeters@gmail.com>
 
@@ -12054,7 +12086,7 @@ the following restrictions:
  3. This notice may not be removed or altered from any source distribution.
 
 ------------------------------------------------------------------------------
-[223] Gilt für / applies to: epaint_default_fonts 0.37.0
+[224] Gilt für / applies to: epaint_default_fonts 0.38.0
 ------------------------------------------------------------------------------
 -------------------------------
 UBUNTU FONT LICENCE Version 1.0
@@ -12154,7 +12186,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER
 DEALINGS IN THE FONT SOFTWARE.
 
 ------------------------------------------------------------------------------
-[224] Gilt für / applies to: redox_users 0.5.3
+[225] Gilt für / applies to: redox_users 0.5.3
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -12179,7 +12211,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[225] Gilt für / applies to: glutin-winit 0.5.0
+[226] Gilt für / applies to: glutin-winit 0.5.0
 ------------------------------------------------------------------------------
 Copyright © 2022 Kirill Chibisov
 
@@ -12202,7 +12234,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[226] Gilt für / applies to: arrayvec 0.7.8
+[227] Gilt für / applies to: arrayvec 0.7.8
 ------------------------------------------------------------------------------
 Copyright (c) Ulrik Sverdrup "bluss" 2015-2023
 
@@ -12231,7 +12263,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[227] Gilt für / applies to: rfd 0.18.0
+[228] Gilt für / applies to: rfd 0.18.0
 ------------------------------------------------------------------------------
 MIT License
 
@@ -12256,7 +12288,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[228] Gilt für / applies to: signal-hook-registry 1.4.8
+[229] Gilt für / applies to: signal-hook-registry 1.4.8
 ------------------------------------------------------------------------------
 Copyright (c) 2017 tokio-jsonrpc developers
 
@@ -12285,7 +12317,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[229] Gilt für / applies to: cfg_aliases 0.2.2
+[230] Gilt für / applies to: cfg_aliases 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -12298,7 +12330,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[230] Gilt für / applies to: android_logger 0.14.1
+[231] Gilt für / applies to: android_logger 0.14.1
 ------------------------------------------------------------------------------
 Copyright (c) 2016 The android_logger Developers
 
@@ -12321,7 +12353,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[231] Gilt für / applies to: fax 0.2.7
+[232] Gilt für / applies to: fax 0.2.7
 ------------------------------------------------------------------------------
 Copyright © 2021 The pdf-rs contributers.
 
@@ -12332,7 +12364,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[232] Gilt für / applies to: block-buffer 0.10.4
+[233] Gilt für / applies to: block-buffer 0.10.4
 ------------------------------------------------------------------------------
 Copyright (c) 2018-2019 The RustCrypto Project Developers
 
@@ -12361,7 +12393,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[233] Gilt für / applies to: zlib-rs 0.6.8
+[234] Gilt für / applies to: zlib-rs 0.6.8
 ------------------------------------------------------------------------------
 (C) 2024 Trifecta Tech Foundation 
 
@@ -12384,7 +12416,7 @@ freely, subject to the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 
 ------------------------------------------------------------------------------
-[234] Gilt für / applies to: type-map 0.5.1
+[235] Gilt für / applies to: type-map 0.5.1
 ------------------------------------------------------------------------------
 Copyright (c) 2022 Jacob Brown
 
@@ -12467,7 +12499,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[235] Gilt für / applies to: renderdoc-sys 1.1.0
+[236] Gilt für / applies to: renderdoc-sys 1.1.0
 ------------------------------------------------------------------------------
 Copyright (c) 2022 Eyal Kalderon
 
@@ -12496,7 +12528,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[236] Gilt für / applies to: ron 0.12.3
+[237] Gilt für / applies to: ron 0.12.3
 ------------------------------------------------------------------------------
 Copyright (c) 2017 RON developers
 
@@ -12525,7 +12557,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[237] Gilt für / applies to: libm 0.2.16
+[238] Gilt für / applies to: libm 0.2.16
 ------------------------------------------------------------------------------
 rust-lang/libm as a whole is available for use under the MIT license:
 
@@ -12787,7 +12819,7 @@ have been licensed under extremely permissive terms.
 Copyright notices are retained in src/* files where relevant.
 
 ------------------------------------------------------------------------------
-[238] Gilt für / applies to: orbclient 0.3.55
+[239] Gilt für / applies to: orbclient 0.3.55
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -12812,7 +12844,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[239] Gilt für / applies to: Schrift Inter
+[240] Gilt für / applies to: Schrift Inter
 ------------------------------------------------------------------------------
 Inter (Inter-Regular.otf, Inter-SemiBold.otf)
 Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
@@ -12909,7 +12941,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ------------------------------------------------------------------------------
-[240] Gilt für / applies to: quick-error 2.0.1
+[241] Gilt für / applies to: quick-error 2.0.1
 ------------------------------------------------------------------------------
 Copyright (c) 2015 The quick-error Developers
 
@@ -12932,7 +12964,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[241] Gilt für / applies to: epaint_default_fonts 0.37.0
+[242] Gilt für / applies to: epaint_default_fonts 0.38.0
 ------------------------------------------------------------------------------
 The work in the Hack project is Copyright 2018 Source Foundry Authors and licensed under the MIT License
 
@@ -12967,7 +12999,7 @@ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
 Except as contained in this notice, the names of Gnome, the Gnome Foundation, and Bitstream Inc., shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior written authorization from the Gnome Foundation or Bitstream Inc., respectively. For further information, contact: fonts at gnome dot org.
 
 ------------------------------------------------------------------------------
-[242] Gilt für / applies to: enumflags2_derive 0.7.12
+[243] Gilt für / applies to: enumflags2_derive 0.7.12
 ------------------------------------------------------------------------------
 Copyright (c) 2017 Maik Klein
 
@@ -12996,7 +13028,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[243] Gilt für / applies to: synstructure 0.14.0
+[244] Gilt für / applies to: synstructure 0.14.0
 ------------------------------------------------------------------------------
 Copyright 2016 Nika Layzell
 
@@ -13007,7 +13039,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[244] Gilt für / applies to: stable_deref_trait 1.2.1
+[245] Gilt für / applies to: stable_deref_trait 1.2.1
 ------------------------------------------------------------------------------
 Copyright (c) 2017 Robert Grosse
 
@@ -13036,7 +13068,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[245] Gilt für / applies to: objc2-core-location 0.2.2
+[246] Gilt für / applies to: objc2-core-location 0.2.2
 ------------------------------------------------------------------------------
 MIT License
 
@@ -13061,7 +13093,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[246] Gilt für / applies to: rustls-webpki 0.103.17
+[247] Gilt für / applies to: rustls-webpki 0.103.17
 ------------------------------------------------------------------------------
 Except as otherwise noted, this project is licensed under the following
 (ISC-style) terms:
@@ -13084,7 +13116,7 @@ The files under third-party/chromium are licensed as described in
 third-party/chromium/LICENSE.
 
 ------------------------------------------------------------------------------
-[247] Gilt für / applies to: rustls 0.23.46
+[248] Gilt für / applies to: rustls 0.23.46
 ------------------------------------------------------------------------------
 ISC License (ISC)
 Copyright (c) 2016, Joseph Birr-Pixton <jpixton@gmail.com>
@@ -13103,7 +13135,7 @@ ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 ------------------------------------------------------------------------------
-[248] Gilt für / applies to: zcheapstr 1.4.0
+[249] Gilt für / applies to: zcheapstr 1.4.0
 ------------------------------------------------------------------------------
 Copyright (c) 2026 Zeeshan Ali Khan & zcheapstr contributors
 
@@ -13132,7 +13164,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[249] Gilt für / applies to: flate2 1.1.11
+[250] Gilt für / applies to: flate2 1.1.11
 ------------------------------------------------------------------------------
 Copyright (c) 2014-2026 Alex Crichton
 
@@ -13161,7 +13193,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[250] Gilt für / applies to: equivalent 1.0.3
+[251] Gilt für / applies to: equivalent 1.0.3
 ------------------------------------------------------------------------------
 Copyright (c) 2016--2023
 
@@ -13190,7 +13222,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[251] Gilt für / applies to: Schrift DejaVu Sans
+[252] Gilt für / applies to: Schrift DejaVu Sans
 ------------------------------------------------------------------------------
 Fonts are (c) Bitstream (see below). DejaVu changes are in public domain.
 Glyphs imported from Arev fonts are (c) Tavmjong Bah (see below)
@@ -13293,7 +13325,7 @@ from Tavmjong Bah. For further information, contact: tavmjong @ free
 $Id: LICENSE 2133 2007-11-28 02:46:28Z lechimp $
 
 ------------------------------------------------------------------------------
-[252] Gilt für / applies to: smallvec 1.16.6
+[253] Gilt für / applies to: smallvec 1.16.6
 ------------------------------------------------------------------------------
 Copyright (c) 2018 The Servo Project Developers
 
@@ -13322,7 +13354,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[253] Gilt für / applies to: combine 4.6.9
+[254] Gilt für / applies to: combine 4.6.9
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -13347,7 +13379,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[254] Gilt für / applies to: jni-macros 0.22.4
+[255] Gilt für / applies to: jni-macros 0.22.4
 ------------------------------------------------------------------------------
 MIT License
 
@@ -13372,7 +13404,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[255] Gilt für / applies to: plain 0.2.3
+[256] Gilt für / applies to: plain 0.2.3
 ------------------------------------------------------------------------------
 Copyright (c) 2017 Plain contributors
 
@@ -13401,7 +13433,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[256] Gilt für / applies to: extended 0.1.0
+[257] Gilt für / applies to: extended 0.1.0
 ------------------------------------------------------------------------------
 Copyright 2022 Dietrich Epp
 
@@ -13424,7 +13456,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[257] Gilt für / applies to: guillotiere 0.7.0
+[258] Gilt für / applies to: guillotiere 0.7.0
 ------------------------------------------------------------------------------
 Copyright 2019 Nicolas Silva
 
@@ -13441,7 +13473,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[258] Gilt für / applies to: type-map 0.5.1
+[259] Gilt für / applies to: type-map 0.5.1
 ------------------------------------------------------------------------------
                               Apache License
                         Version 2.0, January 2004
@@ -13850,7 +13882,7 @@ limitations under the License.
    limitations under the License.
 
 ------------------------------------------------------------------------------
-[259] Gilt für / applies to: enumflags2 0.7.12
+[260] Gilt für / applies to: enumflags2 0.7.12
 ------------------------------------------------------------------------------
 Apache License
 
@@ -13922,7 +13954,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ------------------------------------------------------------------------------
-[260] Gilt für / applies to: siphasher 1.0.4
+[261] Gilt für / applies to: siphasher 1.0.4
 ------------------------------------------------------------------------------
 Copyright 2012-2016 The Rust Project Developers.
 Copyright 2016-2026 Frank Denis.
@@ -13933,7 +13965,7 @@ http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
 option.
 
 ------------------------------------------------------------------------------
-[261] Gilt für / applies to: coremidi 0.9.2
+[262] Gilt für / applies to: coremidi 0.9.2
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -13958,7 +13990,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-[262] Gilt für / applies to: android-activity 0.6.1
+[263] Gilt für / applies to: android-activity 0.6.1
 ------------------------------------------------------------------------------
 # License
 
@@ -13986,7 +14018,7 @@ All other code is dual-licensed under either
 at your option.
 
 ------------------------------------------------------------------------------
-[263] Gilt für / applies to: dispatch2 0.3.1
+[264] Gilt für / applies to: dispatch2 0.3.1
 ------------------------------------------------------------------------------
 MIT License
 
@@ -14011,7 +14043,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-[264] Gilt für / applies to: form_urlencoded 1.2.3
+[265] Gilt für / applies to: form_urlencoded 1.2.3
 ------------------------------------------------------------------------------
 Copyright (c) 2013-2016 The rust-url developers
 

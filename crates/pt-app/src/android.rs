@@ -184,20 +184,25 @@ mod imp {
     /// call a method of `MainActivity` (return value ignored). `args` are strings.
     fn call_activity(method: &str, args: &[&str]) -> bool {
         use jni::objects::{JObject, JValue};
+        use jni::signature::RuntimeMethodSignature;
+        use jni::strings::JNIString;
         let Some(app) = APP.get() else { return false };
         let run = || -> jni::errors::Result<()> {
-            let vm = unsafe { jni::JavaVM::from_raw(app.vm_as_ptr().cast())? };
-            let mut env = vm.attach_current_thread()?;
-            let activity = unsafe { JObject::from_raw(app.activity_as_ptr() as jni::sys::jobject) };
-            let jargs: Vec<_> = args.iter().map(|a| env.new_string(a)).collect::<Result<_, _>>()?;
-            let vals: Vec<JValue> = jargs.iter().map(|j| JValue::Object(j)).collect();
-            let sig = format!("({})V", "Ljava/lang/String;".repeat(args.len()));
-            let res = env.call_method(&activity, method, &sig, &vals);
-            // a Java exception MUST be cleared before another JNI call follows (otherwise abort under CheckJNI/undefined, E-12).
-            // So check before the `?` – otherwise `call_method` only reports it as an error and leaves it pending on the thread.
-            if env.exception_check()? { env.exception_describe()?; env.exception_clear()?; }
-            res?;
-            Ok(())
+            // jni 0.22: `from_raw` returns the process-wide JavaVM singleton (android-activity may have set it already)
+            let vm = unsafe { jni::JavaVM::from_raw(app.vm_as_ptr().cast()) };
+            vm.attach_current_thread(|env| -> jni::errors::Result<()> {
+                let activity = unsafe { JObject::from_raw(env, app.activity_as_ptr() as jni::sys::jobject) };
+                let jargs: Vec<_> = args.iter().map(|a| env.new_string(a)).collect::<Result<_, _>>()?;
+                let vals: Vec<JValue> = jargs.iter().map(|j| JValue::Object(j)).collect();
+                let sig = RuntimeMethodSignature::from_str(format!("({})V", "Ljava/lang/String;".repeat(args.len())))?;
+                let name = JNIString::from(method);
+                let res = env.call_method(&activity, &name, sig.method_signature(), &vals);
+                // a Java exception MUST be cleared before another JNI call follows (otherwise abort under CheckJNI/undefined, E-12).
+                // So check before the `?` – otherwise `call_method` only reports it as an error and leaves it pending on the thread.
+                if env.exception_check() { env.exception_describe(); env.exception_clear(); }
+                res?;
+                Ok(())
+            })
         };
         match run() { Ok(()) => true, Err(e) => { log::warn!("JNI {method}: {e}"); false } }
     }

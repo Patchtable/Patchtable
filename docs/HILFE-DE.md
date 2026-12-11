@@ -1,6 +1,6 @@
 # Patchtable (Rust) – Benutzerhandbuch
 
-Dieses Handbuch beschreibt Patchtable Version 0.1.1 so, wie es im Programm vorhanden ist. Was noch fehlt, steht als **geplant** dabei (Zusammenfassung im letzten Kapitel). Die englische Fassung ist [HILFE-EN.md](HILFE-EN.md). Im Programm selbst öffnet `F1` (oder `H`, `?`) die Kurzhilfe, `Strg+K` die Befehlspalette.
+Dieses Handbuch beschreibt Patchtable Version 0.1.2 so, wie es im Programm vorhanden ist. Was noch fehlt, steht als **geplant** dabei (Zusammenfassung im letzten Kapitel). Die englische Fassung ist [HILFE-EN.md](HILFE-EN.md). Im Programm selbst öffnet `F1` (oder `H`, `?`) die Kurzhilfe, `Strg+K` die Befehlspalette.
 
 Hinweis: Die Oberfläche wurde unter Linux (X11, virtueller Bildschirm, ohne Audiogerät) gestartet und per Bildschirmfoto geprüft; auf Windows und macOS lief sie noch nicht. Namen von Knöpfen und Menüpunkten sind dem Programmtext entnommen; Anordnung und Aussehen können im Detail abweichen.
 
@@ -327,7 +327,7 @@ Bereich **Eigenschaften** (ab Fortgeschritten): *Name*, *Farbe*, *Gruppe* (1–8
 ## 11. Szenen, Song, Bewegungen, Bank, Mixer, Bühne
 
 ### Szenen und Song
-Acht Szenen speichern Reglerstände, Stumm- und Bypass-Zustand und Muster. Tasten: `1`…`8` rufen eine Szene ab, `Umschalt+1`…`8` speichern. Im Reiter **Szenen** (ab Fortgeschritten): jede Szene hat „Speichern“, Klick ruft sie ab, Doppelklick benennt um, ✕ leert sie; **Überblenden** sofort oder über einige Takte (die Regler gleiten). Der **Song** (ab Fortgeschritten) reiht Szenen mit Längen (Takte) hintereinander, optional als Schleife; „Song abspielen“ startet ihn. Ohne Haken bei „Schleife“ hält die Wiedergabe nach dem letzten Takt von selbst an und springt zum Anfang; eine laufende WAV-Aufnahme, Notenaufnahme oder Bewegungsaufnahme wird dabei beendet (die WAV-Datei wird gespeichert).
+Acht Szenen speichern Reglerstände, Stumm- und Bypass-Zustand und Muster. Tasten: `1`…`8` rufen eine Szene ab, `Umschalt+1`…`8` speichern. Im Reiter **Szenen** (ab Fortgeschritten): jede Szene hat „Speichern“, Klick ruft sie ab, Doppelklick benennt um, ✕ leert sie; **Überblenden** sofort oder über einige Takte (die Regler gleiten). Der **Song** (ab Fortgeschritten) reiht Szenen mit Längen (Takte) hintereinander, optional als Schleife; „Song abspielen“ startet ihn, „Song aufnehmen“ (darunter) spielt ihn von vorn und nimmt ihn zugleich als WAV auf. Ohne Haken bei „Schleife“ hält die Wiedergabe nach dem letzten Takt von selbst an und springt zum Anfang; eine laufende WAV-Aufnahme, Notenaufnahme oder Bewegungsaufnahme wird dabei beendet (die WAV-Datei wird gespeichert). Mit Schleife läuft die Aufnahme, bis du „Song-Aufnahme stoppen“ drückst.
 
 ### Bewegungen
 **Bewegung aufnehmen** (`A`, ab Fortgeschritten; oder Reiter Bewegung → „● Aufnehmen“): Drehe während der Aufnahme an Reglern; nach der gewählten Länge (1–8 Takte) werden die Bewegungen als Schleife weitergespielt. In der Liste schaltet das Häkchen eine Bewegung an oder aus, ✕ löscht sie; ein Klick auf den Namen öffnet den **Kurven-Editor**: Klick fügt einen Punkt ein, Ziehen verschiebt, Rechtsklick löscht. Von Bewegungen gesteuerte Regler wirken beim Szenen-Abruf nicht mit.

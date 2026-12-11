@@ -47,6 +47,7 @@ impl App {
                     EngineEvent::DeviceLost(m) => toasts.push((format!("{}: {m}", tr("Audio-Gerät weg")), ToastKind::Warn)),
                     EngineEvent::RecordingFinished(r) => {
                         self.recording_wav = false;
+                        self.song_rec = false;
                         match r { Ok(p) => {
                             if let Some((scene, t0)) = self.rec_scene.take() {
                                 if let Some(pl) = crate::wav_scene::payload(&scene, &crate::app::now_iso(), (self.now - t0) as f32) { if let Err(e) = crate::wav_scene::append_chunk(&p, &pl) { log::warn!("Szene in Aufnahme: {e}"); } }

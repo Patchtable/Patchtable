@@ -1,6 +1,6 @@
 # Patchtable (Rust) – User Manual
 
-This manual describes Patchtable version 0.1.1 as it exists in the program. Anything still missing is marked **planned** (summary in the last chapter). The German version is [HILFE-DE.md](HILFE-DE.md). Inside the program, `F1` (or `H`, `?`) opens the short help and `Ctrl+K` the command palette.
+This manual describes Patchtable version 0.1.2 as it exists in the program. Anything still missing is marked **planned** (summary in the last chapter). The German version is [HILFE-DE.md](HILFE-DE.md). Inside the program, `F1` (or `H`, `?`) opens the short help and `Ctrl+K` the command palette.
 
 Note: the interface has been started on Linux (X11, virtual screen, no audio device) and checked by screenshots; it has not yet run on Windows or macOS. Names of buttons and menu entries are taken from the program text (English catalog); layout and look may differ in detail. Where the English catalog has no translation yet, the program shows the German text.
 
@@ -327,7 +327,7 @@ Section **Properties** (from Advanced): *name*, *colour*, *group* (1–8, for th
 ## 11. Scenes, song, motions, bank, mixer, stage
 
 ### Scenes and song
-Eight scenes store knob positions, mute and bypass state and patterns. Keys: `1`…`8` recall a scene, `Shift+1`…`8` store one. In the **Scenes** tab (from Advanced): each scene has "Save", a click recalls it, a double click renames, ✕ empties it; **Crossfade** immediately or over a few bars (the knobs glide). The **song** (from Advanced) chains scenes with lengths (bars), optionally as a loop; "Play song" starts it. With "Loop" switched off, playback stops by itself after the last bar and jumps back to the start; a running WAV, note or motion recording is ended at that moment (the WAV file is saved).
+Eight scenes store knob positions, mute and bypass state and patterns. Keys: `1`…`8` recall a scene, `Shift+1`…`8` store one. In the **Scenes** tab (from Advanced): each scene has "Save", a click recalls it, a double click renames, ✕ empties it; **Crossfade** immediately or over a few bars (the knobs glide). The **song** (from Advanced) chains scenes with lengths (bars), optionally as a loop; "Play song" starts it, and "Record song" (below it) plays it from the start while recording it as a WAV file. With "Loop" switched off, playback stops by itself after the last bar and jumps back to the start; a running WAV, note or motion recording is ended at that moment (the WAV file is saved). With the loop on, the recording runs until you press "Stop song recording".
 
 ### Motions
 **Record motion** (`A`, from Advanced; or Motion tab → "● Record"): turn knobs during the recording; after the chosen length (1–8 bars) the movements keep playing as a loop. In the list a tick switches a motion on or off and ✕ deletes it; clicking the name opens the **curve editor**: click adds a point, dragging moves it, right-click deletes. Knobs driven by motions are not changed by scene recall.

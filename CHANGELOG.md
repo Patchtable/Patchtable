@@ -2,6 +2,14 @@
 
 Changes by version, newest first.
 
+## 0.1.2 – 2026-12-11 – Beta update
+
+- **Record song:** the Song section has a "Record song" button below "Play song". It plays the song from the start and records it as a WAV file at the same time (the normal record button always starts the default playback, so recording a song was not possible). With "Loop" off, the recording ends together with the song; with the loop on, "Stop song recording" ends both.
+- **Dependencies:** egui/eframe 0.38 (code adapted: `Visuals::code.bg_color`, `ColorImage::size()`/`pixels()`), x11rb 0.14, jni 0.22 on Android (`android.rs`: `JavaVM::attach_current_thread` with a closure; now the same jni version that android-activity uses), serde 1.0.230 (1.0.229 was yanked), serde_json 1.0.157 (RUSTSEC-2026-0649/-0650), anyhow 1.0.105, crc32fast 1.5.6; Android: kotlin-bom 2.5.0. `THIRD-PARTY-LICENSES.txt` regenerated.
+- **Dependabot:** eframe and egui are now updated together in one group; major updates of the Android Gradle plugin are ignored (AGP 9.5 needs Gradle 9.6 and a DSL migration, which the CI does not test).
+- **Build script:** `tools/build-all.ps1` read the finished Windows exe through .NET with a relative path, which .NET resolves against the process directory instead of the PowerShell location; started from another folder (e.g. the user profile), packing failed with "part of the path not found" although the build had succeeded. The exe path is now absolute and comes from Cargo's real target folder (`cargo metadata`, so `CARGO_TARGET_DIR` is honoured too).
+- **Version:** 0.1.2 (Android `versionCode` 3).
+
 ## 0.1.1 – 2026-12-03 – First public release (beta)
 
 First release of the native Patchtable application (Windows, Linux, macOS, Android) with its own audio engine.

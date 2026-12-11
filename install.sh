@@ -17,7 +17,7 @@
 #                     without a matching package: archive to /usr/local
 #   --deb | --rpm | --pacman | --tar | --appimage | --bin
 #                     use exactly this format (--appimage and --bin end up in ~/.local/bin)
-#   --version X       version X instead of the latest (e.g. 0.1.1)
+#   --version X       version X instead of the latest (e.g. 0.1.2)
 #   --install-deps    install missing system libraries through the package manager (archive only)
 #   --uninstall       remove Patchtable again (user installation; with --system also the system package)
 #   --yes, -y         no confirmation prompt
@@ -61,7 +61,7 @@ Patchtable - Installer fuer Linux / Installer for Linux
   --system        systemweit mit dem Paket der Distribution (.deb/.rpm/Arch), sonst /usr/local (sudo)
   --deb --rpm --pacman --tar --appimage --bin
                   genau dieses Format nehmen / use exactly this format
-  --version X     Version X statt der neuesten (z. B. 0.1.1) / version X instead of the latest
+  --version X     Version X statt der neuesten (z. B. 0.1.2) / version X instead of the latest
   --install-deps  fehlende Systembibliotheken nachinstallieren (Archiv) / install missing system libraries (archive)
   --uninstall     Patchtable entfernen (Einstellungen und Tische bleiben) / remove Patchtable (settings and tables stay)
   -y, --yes       keine Rueckfrage / no confirmation prompt

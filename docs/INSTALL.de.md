@@ -1,6 +1,6 @@
 # Patchtable installieren
 
-Diese Anleitung gilt für **Patchtable 0.1.1 (Beta)** auf Windows, macOS, Linux und Android. English: [INSTALL.md](INSTALL.md).
+Diese Anleitung gilt für **Patchtable 0.1.2 (Beta)** auf Windows, macOS, Linux und Android. English: [INSTALL.md](INSTALL.md).
 
 Die fertigen Programme liegen bei den **[GitHub-Releases](https://github.com/Patchtable/Patchtable/releases/latest)** und auf der Download-Seite von [patchtable.net](https://patchtable.net). Wer selbst bauen möchte, findet alles in [BUILD.md](../BUILD.md) (englisch).
 
@@ -29,7 +29,7 @@ Weitere Hinweise: Ein festes Mindest-Prozessormodell wurde nicht gemessen; die A
 
 ## Welche Datei passt zu mir?
 
-Alle Dateien heißen `patchtable-<Version>-<System>-<Architektur>.<Endung>`, zum Beispiel `patchtable-0.1.1-windows-x86_64.exe`.
+Alle Dateien heißen `patchtable-<Version>-<System>-<Architektur>.<Endung>`, zum Beispiel `patchtable-0.1.2-windows-x86_64.exe`.
 
 | System | Datei | Hinweis |
 |---|---|---|
@@ -41,7 +41,7 @@ Alle Dateien heißen `patchtable-<Version>-<System>-<Architektur>.<Endung>`, zum
 
 ## Windows
 
-1. Lade `patchtable-0.1.1-windows-x86_64.exe` (oder die `.zip`) von der Download-Seite.
+1. Lade `patchtable-0.1.2-windows-x86_64.exe` (oder die `.zip`) von der Download-Seite.
 2. Lege die Datei in einen Ordner, in dem sie bleiben darf, zum Beispiel `C:\Programme\Patchtable` oder `C:\Users\<Name>\Patchtable`. Bei der `.zip`: Rechtsklick → *Alle extrahieren …*.
 3. Starte `patchtable.exe` per Doppelklick. Optional: Rechtsklick → *An Start anheften* oder eine Verknüpfung auf den Desktop legen.
 4. **SmartScreen:** Beim ersten Start kann Windows „Der Computer wurde durch Windows geschützt“ melden, weil die Datei neu und selten heruntergeladen ist. Klicke auf *Weitere Informationen* → *Trotzdem ausführen*. Wer vorher prüfen möchte, vergleicht die Prüfsumme (siehe unten).
@@ -50,7 +50,7 @@ Alle Dateien heißen `patchtable-<Version>-<System>-<Architektur>.<Endung>`, zum
 
 ## macOS
 
-1. Lade `patchtable-0.1.1-macos-universal.dmg`.
+1. Lade `patchtable-0.1.2-macos-universal.dmg`.
 2. Öffne die `.dmg` per Doppelklick und ziehe **Patchtable** in den Ordner *Programme*.
 3. **Erster Start:** Das Programm ist nicht von Apple notarisiert, deshalb blockiert macOS den ersten Start („kann nicht geöffnet werden“). So gibst du es frei:
    - **macOS 14 und älter:** Rechtsklick (oder Ctrl+Klick) auf *Patchtable* → *Öffnen* → im Dialog nochmals *Öffnen*. Das genügt einmal.
@@ -90,7 +90,7 @@ curl -fsSL https://raw.githubusercontent.com/Patchtable/Patchtable/main/install.
 |---|---|
 | `--system` | systemweit mit dem Paket der Distribution (`.deb` auf Debian/Ubuntu/Mint, `.rpm` auf Fedora/openSUSE, Paket auf Arch/Manjaro); fragt per `sudo`. Ohne passendes Paket: Archiv nach `/usr/local`. |
 | `--deb`, `--rpm`, `--pacman`, `--tar`, `--appimage`, `--bin` | genau dieses Format nehmen. `--appimage` und `--bin` legen die Datei nach `~/.local/bin`. |
-| `--version 0.1.1` | eine bestimmte Version statt der neuesten |
+| `--version 0.1.2` | eine bestimmte Version statt der neuesten |
 | `--install-deps` | fehlende Systembibliotheken über den Paketmanager nachinstallieren |
 | `--uninstall` | Patchtable wieder entfernen (mit `--system` auch das Systempaket) |
 | `--dry-run` | nur anzeigen, was passieren würde |
@@ -104,14 +104,14 @@ Danach: Patchtable im Anwendungsmenü suchen oder `patchtable` im Terminal einge
 
 | Distribution | Datei | Installieren |
 |---|---|---|
-| Debian, Ubuntu, Linux Mint, Pop!_OS … | `patchtable-0.1.1-linux-x86_64.deb` | `sudo apt install ./patchtable-0.1.1-linux-x86_64.deb` |
-| Fedora, RHEL, Rocky, Alma, Nobara | `patchtable-0.1.1-linux-x86_64.rpm` | `sudo dnf install ./patchtable-0.1.1-linux-x86_64.rpm` |
-| openSUSE | `patchtable-0.1.1-linux-x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./patchtable-0.1.1-linux-x86_64.rpm` |
-| Arch, Manjaro, EndeavourOS, CachyOS | `patchtable-0.1.1-linux-x86_64.pkg.tar.zst` | `sudo pacman -U patchtable-0.1.1-linux-x86_64.pkg.tar.zst` |
-| jede andere Distribution | `patchtable-0.1.1-linux-x86_64.tar.gz` | `tar xzf patchtable-0.1.1-linux-x86_64.tar.gz && cd patchtable-0.1.1-linux-x86_64 && ./install.sh` |
-| ohne Installation | `patchtable-0.1.1-linux-x86_64.AppImage` | `chmod +x patchtable-0.1.1-linux-x86_64.AppImage && ./patchtable-0.1.1-linux-x86_64.AppImage` |
-| Flatpak (auch ChromeOS) | `patchtable-0.1.1-linux-x86_64.flatpak` | `flatpak install --user ./patchtable-0.1.1-linux-x86_64.flatpak`, starten mit `flatpak run net.patchtable.Patchtable` |
-| nur das Programm | `patchtable-0.1.1-linux-x86_64.bin` | `chmod +x patchtable-0.1.1-linux-x86_64.bin && ./patchtable-0.1.1-linux-x86_64.bin` |
+| Debian, Ubuntu, Linux Mint, Pop!_OS … | `patchtable-0.1.2-linux-x86_64.deb` | `sudo apt install ./patchtable-0.1.2-linux-x86_64.deb` |
+| Fedora, RHEL, Rocky, Alma, Nobara | `patchtable-0.1.2-linux-x86_64.rpm` | `sudo dnf install ./patchtable-0.1.2-linux-x86_64.rpm` |
+| openSUSE | `patchtable-0.1.2-linux-x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./patchtable-0.1.2-linux-x86_64.rpm` |
+| Arch, Manjaro, EndeavourOS, CachyOS | `patchtable-0.1.2-linux-x86_64.pkg.tar.zst` | `sudo pacman -U patchtable-0.1.2-linux-x86_64.pkg.tar.zst` |
+| jede andere Distribution | `patchtable-0.1.2-linux-x86_64.tar.gz` | `tar xzf patchtable-0.1.2-linux-x86_64.tar.gz && cd patchtable-0.1.2-linux-x86_64 && ./install.sh` |
+| ohne Installation | `patchtable-0.1.2-linux-x86_64.AppImage` | `chmod +x patchtable-0.1.2-linux-x86_64.AppImage && ./patchtable-0.1.2-linux-x86_64.AppImage` |
+| Flatpak (auch ChromeOS) | `patchtable-0.1.2-linux-x86_64.flatpak` | `flatpak install --user ./patchtable-0.1.2-linux-x86_64.flatpak`, starten mit `flatpak run net.patchtable.Patchtable` |
+| nur das Programm | `patchtable-0.1.2-linux-x86_64.bin` | `chmod +x patchtable-0.1.2-linux-x86_64.bin && ./patchtable-0.1.2-linux-x86_64.bin` |
 
 Auf ARM-Rechnern (Raspberry Pi 4/5 mit 64-Bit-System, ARM-Notebooks) steht statt `x86_64` das Wort `aarch64` im Dateinamen; das Arch-Paket gibt es nur für x86_64.
 
@@ -123,12 +123,12 @@ Auf einem normalen Desktop ist alles schon da. Fest gebunden sind nur die C-Bibl
 
 ## Android
 
-1. Lade `patchtable-0.1.1-android-universal.apk` auf das Tablet (oder lade sie am Rechner herunter und kopiere sie hinüber).
+1. Lade `patchtable-0.1.2-android-universal.apk` auf das Tablet (oder lade sie am Rechner herunter und kopiere sie hinüber).
 2. Öffne die Datei im Dateimanager oder im Browser-Download. Android fragt nach der Erlaubnis, **Apps aus dieser Quelle zu installieren** (je nach Version: *Einstellungen → Apps → Besondere App-Zugriffe → Unbekannte Apps installieren*). Erlaube es für den Browser bzw. Dateimanager, den du benutzt.
 3. Tippe auf *Installieren*. Wenn „Google Play Protect“ vor einer unbekannten App warnt, ist das normal bei Apps außerhalb des Play Store; wähle *Trotzdem installieren*.
 4. Starte *Patchtable* aus der App-Liste.
 
-Per USB mit `adb` (Entwickleroptionen → USB-Debugging): `adb install -r patchtable-0.1.1-android-universal.apk`.
+Per USB mit `adb` (Entwickleroptionen → USB-Debugging): `adb install -r patchtable-0.1.2-android-universal.apk`.
 
 Die Oberfläche ist für Tablets gedacht (kürzeste Bildschirmseite ab 600 dp); auf Chromebooks läuft dieselbe APK. Ordner und Besonderheiten unter Android: [ANDROID.md](ANDROID.md) (englisch). Die Android-Fassung hat keine VST3-Plugins.
 
@@ -137,7 +137,7 @@ Die Oberfläche ist für Tablets gedacht (kürzeste Bildschirmseite ab 600 dp); 
 Zu jedem Release gehört die Datei `SHA256SUMS`. So vergleichst du einen Download:
 
 - **Linux, macOS:** `sha256sum -c SHA256SUMS --ignore-missing` (macOS: `shasum -a 256 -c SHA256SUMS --ignore-missing`), im Ordner mit der Datei.
-- **Windows (PowerShell):** `Get-FileHash .\patchtable-0.1.1-windows-x86_64.exe -Algorithm SHA256`; der Wert muss mit der Zeile in `SHA256SUMS` übereinstimmen.
+- **Windows (PowerShell):** `Get-FileHash .\patchtable-0.1.2-windows-x86_64.exe -Algorithm SHA256`; der Wert muss mit der Zeile in `SHA256SUMS` übereinstimmen.
 
 Die Pakete sind nicht von einer Zertifizierungsstelle signiert; die Prüfsumme zeigt, dass die Datei vollständig und unverändert ist. Das Linux-Skript `install.sh` prüft sie automatisch.
 

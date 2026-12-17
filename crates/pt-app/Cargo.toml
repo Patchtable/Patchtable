@@ -56,4 +56,4 @@ midir = "0.10"
 eframe = { version = "0.38", default-features = false, features = ["android-game-activity"] }
 android-activity = { version = "0.6", features = ["game-activity"] }
 jni = "0.22"
-android_logger = "0.14"
+android_logger = "0.15"

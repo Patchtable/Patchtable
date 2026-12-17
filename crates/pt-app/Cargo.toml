@@ -16,7 +16,7 @@ pt-audio = { path = "../pt-audio" }
 pt-vst = { path = "../pt-vst" }
 pt-net = { path = "../pt-net" }
 opus-decoder = "=0.1.1" # pinned (security review E-19): young decoder for foreign Opus packets, update only after review
-parking_lot = "0.12"
+parking_lot = "0.13"
 serde.workspace = true
 serde_json.workspace = true
 anyhow.workspace = true
